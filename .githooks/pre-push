@@ -1,0 +1,12 @@
+#!/bin/sh
+# Runs before every push. Enabled by `npm install` (the "prepare" script sets core.hooksPath).
+if [ -n "$(git status --porcelain -- CLAUDE.md AGENTS.md)" ]; then
+  echo "pre-push blocked: CLAUDE.md or AGENTS.md has uncommitted edits (another session may be writing them)."
+  echo "Commit them first, or coordinate: one writer per rule file."
+  exit 1
+fi
+echo "pre-push: running npm run check"
+if ! npm run check; then
+  echo "pre-push blocked: fix the failures above. Bypass with 'git push --no-verify' only with the owner's OK."
+  exit 1
+fi

@@ -1,0 +1,2758 @@
+var CATALOG = {
+  "version": "2026-10-09.1",
+  "QUIZ_VERSION": 2,
+  "SUBJECT_GROUPS": [
+    {
+      "id": "bio_math",
+      "label": "Biology and Maths"
+    },
+    {
+      "id": "bio",
+      "label": "Biology, without Maths"
+    },
+    {
+      "id": "math",
+      "label": "Maths or Computer Science, without Biology"
+    },
+    {
+      "id": "commerce",
+      "label": "Commerce"
+    },
+    {
+      "id": "humanities",
+      "label": "Humanities"
+    }
+  ],
+  "ACTIVITY_SCALE": [
+    {
+      "v": 0,
+      "label": "Not for me"
+    },
+    {
+      "v": 1,
+      "label": "Maybe"
+    },
+    {
+      "v": 2,
+      "label": "Like it"
+    },
+    {
+      "v": 3,
+      "label": "Love it"
+    }
+  ],
+  "ACTIVITIES": [
+    {
+      "id": "code",
+      "label": "Writing code or building an app or website"
+    },
+    {
+      "id": "data",
+      "label": "Solving maths problems or finding patterns in numbers and data"
+    },
+    {
+      "id": "body",
+      "label": "Learning how the human body and living things work"
+    },
+    {
+      "id": "care",
+      "label": "Taking care of people who are sick or injured"
+    },
+    {
+      "id": "listen",
+      "label": "Listening to someone's problems and helping them feel better"
+    },
+    {
+      "id": "visual",
+      "label": "Drawing, designing, or editing photos and videos"
+    },
+    {
+      "id": "lead",
+      "label": "Leading a team or organising an event"
+    },
+    {
+      "id": "money",
+      "label": "Planning how a business can make money"
+    },
+    {
+      "id": "debate",
+      "label": "Reading, debating, or writing about society, law or politics"
+    },
+    {
+      "id": "build",
+      "label": "Building, fixing, or taking apart machines and gadgets"
+    },
+    {
+      "id": "b_body",
+      "label": "Learning how the human body works"
+    },
+    {
+      "id": "b_care",
+      "label": "Taking care of people who are sick or injured"
+    },
+    {
+      "id": "b_people",
+      "label": "Listening to someone's problems and helping them feel better"
+    },
+    {
+      "id": "b_fitness",
+      "label": "Exercise, sport and helping people recover from injuries"
+    },
+    {
+      "id": "b_food",
+      "label": "Planning healthy meals and learning about nutrition"
+    },
+    {
+      "id": "b_lab",
+      "label": "Doing lab experiments, like testing medicines or samples"
+    },
+    {
+      "id": "b_digital",
+      "label": "Working on computers: software, security or digital evidence"
+    },
+    {
+      "id": "b_design",
+      "label": "Drawing, designing or editing photos and videos"
+    },
+    {
+      "id": "b_business",
+      "label": "Running a business, an event or a team"
+    },
+    {
+      "id": "b_society",
+      "label": "Debating news, law or how the government works"
+    },
+    {
+      "id": "m_code",
+      "label": "Writing code or building an app or website"
+    },
+    {
+      "id": "m_maths",
+      "label": "Solving tricky maths or physics problems"
+    },
+    {
+      "id": "m_design",
+      "label": "Designing buildings, app screens, clothes or animations"
+    },
+    {
+      "id": "m_security",
+      "label": "Finding security holes and protecting computers from hackers"
+    },
+    {
+      "id": "m_machines",
+      "label": "Building or fixing machines, engines or gadgets"
+    },
+    {
+      "id": "m_money",
+      "label": "Managing money, accounts or investments"
+    },
+    {
+      "id": "m_travel",
+      "label": "Travelling and working outdoors, even at sea"
+    },
+    {
+      "id": "m_chem",
+      "label": "Doing chemistry experiments"
+    },
+    {
+      "id": "m_people",
+      "label": "Helping people, or debating how society should work"
+    },
+    {
+      "id": "m_runbiz",
+      "label": "Running a business, an event or a team"
+    },
+    {
+      "id": "c_code",
+      "label": "Writing code or building an app or website"
+    },
+    {
+      "id": "c_numbers",
+      "label": "Working with numbers, charts and statistics"
+    },
+    {
+      "id": "c_markets",
+      "label": "Following the stock market, banking or digital payments"
+    },
+    {
+      "id": "c_accounts",
+      "label": "Keeping accounts, checking bills or managing a budget"
+    },
+    {
+      "id": "c_runbiz",
+      "label": "Starting or running a business"
+    },
+    {
+      "id": "c_sell",
+      "label": "Selling to customers or growing a brand"
+    },
+    {
+      "id": "c_host",
+      "label": "Welcoming guests, or planning events and travel"
+    },
+    {
+      "id": "c_design",
+      "label": "Designing posters, videos or clothes"
+    },
+    {
+      "id": "c_listen",
+      "label": "Listening to someone's problems and helping them feel better"
+    },
+    {
+      "id": "c_society",
+      "label": "Debating news, law or how the government works"
+    },
+    {
+      "id": "h_draw",
+      "label": "Drawing, sketching or designing posters"
+    },
+    {
+      "id": "h_film",
+      "label": "Shooting and editing videos or photos"
+    },
+    {
+      "id": "h_mind",
+      "label": "Understanding why people think and act the way they do"
+    },
+    {
+      "id": "h_style",
+      "label": "Putting together outfits and following fashion"
+    },
+    {
+      "id": "h_help",
+      "label": "Supporting families or communities through hard times"
+    },
+    {
+      "id": "h_debate",
+      "label": "Debating or arguing a point in front of others"
+    },
+    {
+      "id": "h_news",
+      "label": "Following news, history or how the government works"
+    },
+    {
+      "id": "h_host",
+      "label": "Welcoming guests, or planning events and travel"
+    },
+    {
+      "id": "h_runbiz",
+      "label": "Running a business, a club or a sports team"
+    },
+    {
+      "id": "h_accounts",
+      "label": "Keeping accounts or managing a budget"
+    }
+  ],
+  "FIELD_PICKER": {
+    "question": "Which of these areas interests you most?",
+    "options": [
+      {
+        "id": "tech",
+        "text": "Technology, science and engineering"
+      },
+      {
+        "id": "health",
+        "text": "Health and medicine"
+      },
+      {
+        "id": "creative",
+        "text": "Art, design and media"
+      },
+      {
+        "id": "business",
+        "text": "Business, money and management"
+      },
+      {
+        "id": "society",
+        "text": "People, society and law"
+      }
+    ]
+  },
+  "TIEBREAKERS": {
+    "health": [
+      {
+        "id": "H1",
+        "question": "Which would you want to do every day?",
+        "options": [
+          {
+            "id": "H1_med",
+            "text": "Work out what's wrong with a patient and treat it",
+            "w": {
+              "med": 3
+            }
+          },
+          {
+            "id": "H1_nursing",
+            "text": "Look after patients on a hospital ward, day and night",
+            "w": {
+              "nursing": 3
+            }
+          },
+          {
+            "id": "H1_bpt",
+            "text": "Help people move again after an injury or stroke",
+            "w": {
+              "bpt": 3
+            }
+          },
+          {
+            "id": "H1_nutr",
+            "text": "Plan diets that prevent and manage illness",
+            "w": {
+              "nutr": 3
+            }
+          },
+          {
+            "id": "H1_bpharm",
+            "text": "Find out how medicines are made and how they work",
+            "w": {
+              "bpharm": 3
+            }
+          },
+          {
+            "id": "H1_biotech",
+            "text": "Research cells, genes and microbes in a lab",
+            "w": {
+              "biotech": 3
+            }
+          }
+        ]
+      },
+      {
+        "id": "H2",
+        "question": "How do you feel about blood, injuries and long hospital shifts?",
+        "options": [
+          {
+            "id": "H2_hospital",
+            "text": "That's where I want to be",
+            "w": {
+              "med": 2,
+              "nursing": 2,
+              "bpt": 1
+            }
+          },
+          {
+            "id": "H2_clinic",
+            "text": "Fine sometimes, but I'd prefer a clinic or lab",
+            "w": {
+              "nutr": 2,
+              "bpharm": 1,
+              "biotech": 1,
+              "bpt": 1
+            }
+          },
+          {
+            "id": "H2_avoid",
+            "text": "I'd rather avoid it",
+            "w": {
+              "bpharm": 2,
+              "biotech": 2,
+              "nutr": 1
+            }
+          }
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "id": "T1",
+        "question": "Which project would you pick?",
+        "options": [
+          {
+            "id": "T1_bca",
+            "text": "Build an app that people use every day",
+            "w": {
+              "bca": 3
+            }
+          },
+          {
+            "id": "T1_aiml",
+            "text": "Teach a computer to recognise faces or predict results",
+            "w": {
+              "aiml": 3
+            }
+          },
+          {
+            "id": "T1_cyber",
+            "text": "Trace a hacker and recover deleted evidence",
+            "w": {
+              "cyber": 3
+            }
+          },
+          {
+            "id": "T1_coreeng",
+            "text": "Design a robot, an engine or an electric vehicle",
+            "w": {
+              "coreeng": 3
+            }
+          },
+          {
+            "id": "T1_stats",
+            "text": "Find out what the numbers really say in a survey or in cricket stats",
+            "w": {
+              "stats": 3
+            }
+          },
+          {
+            "id": "T1_puresci",
+            "text": "Work out how the universe works through physics or pure maths",
+            "w": {
+              "puresci": 3
+            }
+          },
+          {
+            "id": "T1_marine",
+            "text": "Navigate and run a ship at sea",
+            "w": {
+              "marine": 3
+            }
+          }
+        ]
+      },
+      {
+        "id": "T2",
+        "question": "Where would you rather work?",
+        "options": [
+          {
+            "id": "T2_desk",
+            "text": "At a desk, building software",
+            "w": {
+              "bca": 2,
+              "aiml": 1,
+              "cyber": 1
+            }
+          },
+          {
+            "id": "T2_workshop",
+            "text": "In a workshop with real machines",
+            "w": {
+              "coreeng": 2,
+              "marine": 1
+            }
+          },
+          {
+            "id": "T2_data",
+            "text": "On data and research problems",
+            "w": {
+              "aiml": 2,
+              "stats": 2,
+              "puresci": 2
+            }
+          },
+          {
+            "id": "T2_move",
+            "text": "On the move: travelling, at sea or on site",
+            "w": {
+              "marine": 3,
+              "coreeng": 1
+            }
+          }
+        ]
+      }
+    ],
+    "creative": [
+      {
+        "id": "C1",
+        "question": "What would you rather make?",
+        "options": [
+          {
+            "id": "C1_vfx",
+            "text": "Animated characters and visual effects",
+            "w": {
+              "vfx": 3
+            }
+          },
+          {
+            "id": "C1_vc",
+            "text": "A short film, ad or photo story",
+            "w": {
+              "vc": 3
+            }
+          },
+          {
+            "id": "C1_uiux",
+            "text": "An app screen that's easy to use",
+            "w": {
+              "uiux": 3
+            }
+          },
+          {
+            "id": "C1_barch",
+            "text": "A building or a room layout",
+            "w": {
+              "barch": 3
+            }
+          },
+          {
+            "id": "C1_fashion",
+            "text": "A clothing collection",
+            "w": {
+              "fashion": 3
+            }
+          }
+        ]
+      },
+      {
+        "id": "C2",
+        "question": "What matters most to you in your work?",
+        "options": [
+          {
+            "id": "C2_story",
+            "text": "Telling a story people feel",
+            "w": {
+              "vc": 2,
+              "vfx": 1
+            }
+          },
+          {
+            "id": "C2_useful",
+            "text": "Making something useful and easy to use",
+            "w": {
+              "uiux": 2,
+              "barch": 1
+            }
+          },
+          {
+            "id": "C2_beautiful",
+            "text": "Making something beautiful to wear or live in",
+            "w": {
+              "fashion": 2,
+              "barch": 2
+            }
+          },
+          {
+            "id": "C2_craft",
+            "text": "The technical craft: 3D, lighting, software",
+            "w": {
+              "vfx": 2,
+              "uiux": 1
+            }
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "B1",
+        "question": "In a business, which job is yours?",
+        "options": [
+          {
+            "id": "B1_bba",
+            "text": "Run it and grow it",
+            "w": {
+              "bba": 3
+            }
+          },
+          {
+            "id": "B1_bcom",
+            "text": "Manage the accounts and taxes",
+            "w": {
+              "bcom": 3
+            }
+          },
+          {
+            "id": "B1_fintech",
+            "text": "Handle the money tech: payments, investing, banking apps",
+            "w": {
+              "fintech": 3
+            }
+          },
+          {
+            "id": "B1_bhm",
+            "text": "Look after guests, food and events",
+            "w": {
+              "bhm": 3
+            }
+          },
+          {
+            "id": "B1_aviation",
+            "text": "Make sure goods and flights move on time",
+            "w": {
+              "aviation": 3
+            }
+          },
+          {
+            "id": "B1_sports",
+            "text": "Run a sports team or a tournament",
+            "w": {
+              "sports": 3
+            }
+          }
+        ]
+      },
+      {
+        "id": "B2",
+        "question": "Which sounds like a good day?",
+        "options": [
+          {
+            "id": "B2_meetings",
+            "text": "Meetings, plans and decisions",
+            "w": {
+              "bba": 2,
+              "sports": 1,
+              "aviation": 1
+            }
+          },
+          {
+            "id": "B2_spreadsheets",
+            "text": "Spreadsheets, with every number exactly right",
+            "w": {
+              "bcom": 2,
+              "fintech": 2
+            }
+          },
+          {
+            "id": "B2_hospitality",
+            "text": "On my feet with customers and guests",
+            "w": {
+              "bhm": 2,
+              "aviation": 1,
+              "sports": 1
+            }
+          },
+          {
+            "id": "B2_stadium",
+            "text": "At a stadium, an event or an airport",
+            "w": {
+              "sports": 2,
+              "aviation": 2
+            }
+          }
+        ]
+      }
+    ],
+    "society": [
+      {
+        "id": "S1",
+        "question": "Which problem would you want to work on?",
+        "options": [
+          {
+            "id": "S1_psych",
+            "text": "Why people think and feel the way they do",
+            "w": {
+              "psych": 3
+            }
+          },
+          {
+            "id": "S1_bsw",
+            "text": "Supporting families and communities through hard times",
+            "w": {
+              "bsw": 3
+            }
+          },
+          {
+            "id": "S1_law",
+            "text": "Defending someone's rights in court",
+            "w": {
+              "law": 3
+            }
+          },
+          {
+            "id": "S1_civilservices",
+            "text": "Making government policies that work for everyone",
+            "w": {
+              "civilservices": 3
+            }
+          }
+        ]
+      },
+      {
+        "id": "S2",
+        "question": "How would you rather help?",
+        "options": [
+          {
+            "id": "S2_conversations",
+            "text": "One person at a time, in private conversations",
+            "w": {
+              "psych": 2,
+              "bsw": 1
+            }
+          },
+          {
+            "id": "S2_community",
+            "text": "Out in the community",
+            "w": {
+              "bsw": 2,
+              "civilservices": 1
+            }
+          },
+          {
+            "id": "S2_arguing",
+            "text": "By arguing and writing a strong case",
+            "w": {
+              "law": 2,
+              "civilservices": 1
+            }
+          },
+          {
+            "id": "S2_data",
+            "text": "By studying data and writing reports that change decisions",
+            "w": {
+              "civilservices": 2,
+              "psych": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "SCORING": {
+    "W1": 0.6,
+    "SECOND_FIELD_MARGIN": 0.1,
+    "AMBIGUITY_SPREAD": 5
+  },
+  "COURSES": [
+    {
+      "id": "aiml",
+      "abbr": "AI & Data Science",
+      "name": "B.Sc / B.Tech AI & Data Science",
+      "field": "tech",
+      "eligibleGroups": [
+        "bio_math",
+        "math"
+      ],
+      "eligibilitySource": "https://www.aicte-india.org/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "code": 3,
+        "data": 3,
+        "m_code": 3,
+        "m_maths": 2
+      },
+      "blurb": "Learn to build intelligent algorithms, neural networks, and automated systems powering the modern world.",
+      "colleges": [
+        "IIT Madras / IIT Hyderabad",
+        "NIT Calicut",
+        "Model Engineering College (MEC Kochi)"
+      ],
+      "collegeLinks": [
+        {
+          "name": "NIT Calicut",
+          "url": "https://nitc.ac.in/admissions-ug",
+          "source": "https://nitc.ac.in/admissions-ug",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Model Engineering College (MEC Kochi)",
+          "url": "https://www.mec.ac.in/admissions",
+          "source": "https://www.mec.ac.in/admissions",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "JEE Main / KEAM / Direct University Merit",
+      "careers": [
+        {
+          "title": "Machine Learning Engineer",
+          "hot": true,
+          "desc": "Train predictive neural networks and computer vision systems"
+        },
+        {
+          "title": "Data Scientist",
+          "hot": true,
+          "desc": "Extract high-value business insights from massive enterprise datasets"
+        },
+        {
+          "title": "MLOps Specialist",
+          "hot": true,
+          "desc": "Deploy and monitor AI models in high-scale cloud production"
+        }
+      ],
+      "studyCore": "Foundational mathematics, programming in Python, data structures, algorithms, and introductory statistical machine learning models.",
+      "workDay": "Developing code, training algorithms, preparing datasets, and evaluating model accuracy for software applications.",
+      "profileSource": "https://www.aicte-india.org/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "cyber",
+      "abbr": "Cybersecurity",
+      "name": "B.Sc Cyber Forensics & Ethical Hacking",
+      "field": "tech",
+      "eligibleGroups": [
+        "bio_math",
+        "bio",
+        "math"
+      ],
+      "eligibilitySource": "https://cap.mgu.ac.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "code": 3,
+        "data": 1,
+        "debate": 1,
+        "build": 1,
+        "b_lab": 2,
+        "b_digital": 3,
+        "m_code": 2,
+        "m_security": 3
+      },
+      "blurb": "Investigate digital crimes, hunt vulnerabilities, and protect critical cloud infrastructure from cyber attacks.",
+      "colleges": [
+        "National Forensic Sciences University (NFSU)",
+        "Amrita Vishwa Vidyapeetham",
+        "CUSAT Kochi"
+      ],
+      "collegeLinks": [
+        {
+          "name": "National Forensic Sciences University (NFSU)",
+          "url": "https://www.nfsu.ac.in/",
+          "source": "https://www.nfsu.ac.in/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Amrita Vishwa Vidyapeetham",
+          "url": "https://www.amrita.edu/academics/?dgr=undergraduate",
+          "source": "https://www.amrita.edu/academics/?dgr=undergraduate",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "NFSU Entrance Test / MG University Merit",
+      "careers": [
+        {
+          "title": "Cyber Forensic Investigator",
+          "hot": true,
+          "desc": "Recover encrypted evidence and trace malicious hacker attacks"
+        },
+        {
+          "title": "SOC Security Analyst",
+          "hot": true,
+          "desc": "Defend corporate networks against live intrusions in real-time"
+        },
+        {
+          "title": "Ethical Hacker",
+          "hot": true,
+          "desc": "Get paid to penetrate systems and discover critical vulnerabilities"
+        }
+      ],
+      "studyCore": "Computer networks, operating systems, digital forensics procedures, network security protocols, and secure scripting fundamentals.",
+      "workDay": "Monitoring network traffic, investigating security incidents, identifying system vulnerabilities, and documenting security audit reports.",
+      "profileSource": "https://cap.mgu.ac.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "bca",
+      "abbr": "BCA Software Dev",
+      "name": "BCA — Software Engineering & Cloud Dev",
+      "field": "tech",
+      "eligibleGroups": [
+        "bio_math",
+        "math",
+        "commerce"
+      ],
+      "eligibilitySource": "https://cap.mgu.ac.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "code": 3,
+        "data": 1,
+        "visual": 1,
+        "m_code": 3,
+        "m_design": 2,
+        "c_code": 3,
+        "c_numbers": 2
+      },
+      "blurb": "Hands-on software development: build full-stack web applications, mobile platforms, and database architectures.",
+      "colleges": [
+        "Christ University (Bangalore)",
+        "Loyola College (Chennai)",
+        "St. Joseph's University (Bangalore)"
+      ],
+      "collegeLinks": [
+        {
+          "name": "Christ University (Bangalore)",
+          "url": "https://christuniversity.in/",
+          "source": "https://christuniversity.in/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Loyola College (Chennai)",
+          "url": "https://www.loyolacollege.edu/admission/courses-offered",
+          "source": "https://www.loyolacollege.edu/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "St. Joseph's University (Bangalore)",
+          "url": "https://www.sju.edu.in/admissions/all-programmes.php",
+          "source": "https://www.sju.edu.in/admissions/all-programmes.php",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "College Entrance Test / Direct 12th Merit",
+      "careers": [
+        {
+          "title": "Full-Stack Web Developer",
+          "hot": true,
+          "desc": "Build scalable modern web applications from frontend to database"
+        },
+        {
+          "title": "Cloud Solutions Engineer",
+          "hot": true,
+          "desc": "Architect enterprise systems on AWS, Azure, and Google Cloud"
+        },
+        {
+          "title": "Mobile App Developer",
+          "hot": false,
+          "desc": "Build native iOS and Android apps used by millions"
+        }
+      ],
+      "studyCore": "Software design, object-oriented programming, relational databases, web architecture, and cloud computing principles.",
+      "workDay": "Writing and testing application code, maintaining database schemas, fixing software bugs, and collaborating on sprint tasks.",
+      "profileSource": "https://cap.mgu.ac.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "vfx",
+      "abbr": "Animation & VFX",
+      "name": "B.A / B.Sc 3D Animation, VFX & Game Art",
+      "field": "creative",
+      "eligibleGroups": [
+        "bio_math",
+        "bio",
+        "math",
+        "commerce",
+        "humanities"
+      ],
+      "eligibilitySource": "https://cap.mgu.ac.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "visual": 3,
+        "code": 1,
+        "b_digital": 2,
+        "b_design": 3,
+        "m_code": 2,
+        "m_design": 3,
+        "c_code": 2,
+        "c_design": 3,
+        "h_draw": 3,
+        "h_film": 2
+      },
+      "blurb": "Bring imagination to life through 3D character modeling, Hollywood-grade visual effects, and game assets.",
+      "colleges": [
+        "National Institute of Design (NID)",
+        "Whistling Woods (Mumbai)",
+        "Srishti Institute (Bangalore)"
+      ],
+      "collegeLinks": [
+        {
+          "name": "National Institute of Design (NID)",
+          "url": "https://www.nid.edu/academics/programmes.html",
+          "source": "https://www.nid.edu/academics/programmes.html",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Whistling Woods (Mumbai)",
+          "url": "https://www.whistlingwoods.net/programmes/",
+          "source": "https://www.whistlingwoods.net/programmes/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Srishti Institute (Bangalore)",
+          "url": "https://srishtimanipalinstitute.in/academics-overview/programs-courses/",
+          "source": "https://srishtimanipalinstitute.in/academics-overview/programs-courses/",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "DAT / College Creative Aptitude & Portfolio",
+      "careers": [
+        {
+          "title": "3D Character Animator",
+          "hot": true,
+          "desc": "Animate characters for global feature films and AAA games"
+        },
+        {
+          "title": "VFX Compositor",
+          "hot": true,
+          "desc": "Seamlessly integrate CGI explosions and fantasy environments into live action"
+        },
+        {
+          "title": "Game Environment Artist",
+          "hot": true,
+          "desc": "Design interactive 3D worlds for PC, console, and mobile gaming"
+        }
+      ],
+      "studyCore": "3D modelling fundamentals, texturing, digital lighting, character animation, and visual effects compositing techniques.",
+      "workDay": "Creating 3D digital assets, rendering visual effects, animating characters, and integrating visual elements with filmed footage.",
+      "profileSource": "https://cap.mgu.ac.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "vc",
+      "abbr": "VisCom & Media",
+      "name": "B.A Visual Communication & Filmmaking",
+      "field": "creative",
+      "eligibleGroups": [
+        "bio_math",
+        "bio",
+        "math",
+        "commerce",
+        "humanities"
+      ],
+      "eligibilitySource": "https://cap.mgu.ac.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "visual": 3,
+        "debate": 1,
+        "lead": 1,
+        "b_people": 2,
+        "b_design": 3,
+        "m_design": 3,
+        "m_people": 2,
+        "c_sell": 2,
+        "c_design": 3,
+        "h_draw": 2,
+        "h_film": 3
+      },
+      "blurb": "Master the art of storytelling through cinematography, digital filmmaking, advertising, and UI/UX design.",
+      "colleges": [
+        "Loyola College (Chennai)",
+        "St. Xavier's (Mumbai)",
+        "Madras Christian College (MCC)"
+      ],
+      "collegeLinks": [
+        {
+          "name": "Loyola College (Chennai)",
+          "url": "https://www.loyolacollege.edu/admission/courses-offered",
+          "source": "https://www.loyolacollege.edu/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "St. Xavier's (Mumbai)",
+          "url": "https://xaviers.ac/admissions",
+          "source": "https://xaviers.ac/admissions",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Madras Christian College (MCC)",
+          "url": "https://mcc.edu.in/",
+          "source": "https://mcc.edu.in/",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "Interview & Creative Aptitude Test",
+      "careers": [
+        {
+          "title": "UI/UX Designer",
+          "hot": true,
+          "desc": "Design intuitive app interfaces and user journeys for tech giants"
+        },
+        {
+          "title": "Cinematographer / Director",
+          "hot": true,
+          "desc": "Direct narrative films, OTT series, and commercial brand ads"
+        },
+        {
+          "title": "Creative Content Producer",
+          "hot": true,
+          "desc": "Lead high-growth digital media channels and corporate campaigns"
+        }
+      ],
+      "studyCore": "Visual design principles, photography techniques, screenwriting, audio recording, and digital video editing workflows.",
+      "workDay": "Filming footage, recording audio, editing video sequences, preparing storyboards, and assembling multimedia creative assets.",
+      "profileSource": "https://cap.mgu.ac.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "bba",
+      "abbr": "BBA Startups",
+      "name": "BBA — Management, Startups & Operations",
+      "field": "business",
+      "eligibleGroups": [
+        "bio_math",
+        "bio",
+        "math",
+        "commerce",
+        "humanities"
+      ],
+      "eligibilitySource": "https://cap.mgu.ac.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "money": 3,
+        "lead": 3,
+        "b_people": 2,
+        "b_business": 3,
+        "m_money": 2,
+        "m_runbiz": 3,
+        "c_runbiz": 3,
+        "c_sell": 2,
+        "h_runbiz": 3,
+        "h_accounts": 2
+      },
+      "blurb": "Develop business acumen, corporate strategy, leadership, and startup management fundamentals.",
+      "colleges": [
+        "IIM Indore (IPM)",
+        "Shaheed Sukhdev College (SSCBS Delhi)",
+        "Christ University"
+      ],
+      "collegeLinks": [
+        {
+          "name": "IIM Indore (IPM)",
+          "url": "https://www.iimidr.ac.in/",
+          "source": "https://www.iimidr.ac.in/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Shaheed Sukhdev College (SSCBS Delhi)",
+          "url": "https://sscbs.du.ac.in/",
+          "source": "https://sscbs.du.ac.in/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Christ University",
+          "url": "https://christuniversity.in/",
+          "source": "https://christuniversity.in/",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "IPMAT / CUET / 12th Merit",
+      "careers": [
+        {
+          "title": "Product Operations Manager",
+          "hot": true,
+          "desc": "Oversee execution and growth in high-growth companies"
+        },
+        {
+          "title": "Startup Founder / Entrepreneur",
+          "hot": true,
+          "desc": "Build, fund, and scale your own commercial venture"
+        },
+        {
+          "title": "Management Consultant",
+          "hot": false,
+          "desc": "Advise corporations on efficiency, expansion, and strategy"
+        }
+      ],
+      "studyCore": "Principles of management, marketing fundamentals, organizational behavior, business communication, and financial accounting.",
+      "workDay": "Coordinating team schedules, tracking project deliverables, communicating with suppliers, and reviewing operational performance reports.",
+      "profileSource": "https://cap.mgu.ac.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "bcom",
+      "abbr": "B.Com Finance",
+      "name": "B.Com — Corporate Finance & Taxation",
+      "field": "business",
+      "eligibleGroups": [
+        "bio_math",
+        "bio",
+        "math",
+        "commerce",
+        "humanities"
+      ],
+      "eligibilitySource": "https://cap.mgu.ac.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "money": 3,
+        "data": 2,
+        "b_business": 3,
+        "m_maths": 2,
+        "m_money": 3,
+        "c_numbers": 2,
+        "c_accounts": 3,
+        "h_runbiz": 2,
+        "h_accounts": 3
+      },
+      "blurb": "Master corporate accounting, international financial reporting, tax regulations, and auditing frameworks.",
+      "colleges": [
+        "SRCC (Delhi)",
+        "St. Joseph's (Bangalore)",
+        "Sacred Heart College (Thevara, Kochi)"
+      ],
+      "collegeLinks": [
+        {
+          "name": "SRCC (Delhi)",
+          "url": "https://www.srcc.edu/",
+          "source": "https://www.srcc.edu/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Sacred Heart College (Thevara, Kochi)",
+          "url": "https://www.shcollege.ac.in/ug-admissions/",
+          "source": "https://www.shcollege.ac.in/ug-admissions/",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "CUET / MG University Centralized Allotment (CAP)",
+      "careers": [
+        {
+          "title": "Financial Analyst",
+          "hot": true,
+          "desc": "Model company valuations and analyze stock portfolio investments"
+        },
+        {
+          "title": "Chartered Accountant (CA/ACCA)",
+          "hot": true,
+          "desc": "Top tier auditing, financial controllership, and CFO pathways"
+        },
+        {
+          "title": "Corporate Tax Consultant",
+          "hot": false,
+          "desc": "Guide multinational corporations through complex tax regulations"
+        }
+      ],
+      "studyCore": "Financial accounting, mercantile law, direct taxation, cost accounting, and business statistics fundamentals.",
+      "workDay": "Reconciling accounts, preparing ledger entries, calculating tax liabilities, and assisting with financial audits.",
+      "profileSource": "https://cap.mgu.ac.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "bsw",
+      "abbr": "BSW Social Work",
+      "name": "BSW — Social Work, Mental Health & CSR",
+      "field": "society",
+      "eligibleGroups": [
+        "bio_math",
+        "bio",
+        "math",
+        "commerce",
+        "humanities"
+      ],
+      "eligibilitySource": "https://cap.mgu.ac.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "listen": 3,
+        "care": 1,
+        "lead": 1,
+        "debate": 1,
+        "b_care": 2,
+        "b_people": 3,
+        "m_people": 3,
+        "c_listen": 3,
+        "c_society": 2,
+        "h_mind": 2,
+        "h_help": 3
+      },
+      "blurb": "Lead grassroots community development, psychiatric counseling, disaster response, and corporate CSR initiatives.",
+      "colleges": [
+        "Tata Institute of Social Sciences (TISS)",
+        "Rajagiri College of Social Sciences (Kochi)",
+        "Madras School of Social Work"
+      ],
+      "collegeLinks": [
+        {
+          "name": "Tata Institute of Social Sciences (TISS)",
+          "url": "https://tiss.ac.in/",
+          "source": "https://tiss.ac.in/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Rajagiri College of Social Sciences (Kochi)",
+          "url": "https://rajagiri.edu/",
+          "source": "https://rajagiri.edu/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Madras School of Social Work",
+          "url": "https://mssw.in/admissions",
+          "source": "https://mssw.in/admissions",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "TISS-BAT / CUET / University Merit",
+      "careers": [
+        {
+          "title": "Mental Health Counselor",
+          "hot": true,
+          "desc": "Help youth and families manage anxiety, depression, and trauma"
+        },
+        {
+          "title": "Corporate CSR Specialist",
+          "hot": true,
+          "desc": "Manage multi-crore corporate social responsibility foundations"
+        },
+        {
+          "title": "NGO Project Director",
+          "hot": false,
+          "desc": "Lead humanitarian operations for UNICEF, Red Cross, or local initiatives"
+        }
+      ],
+      "studyCore": "Social work history, sociology, human growth, community organization methods, and supervised field practicum.",
+      "workDay": "Meeting clients, documenting case histories, connecting individuals with welfare resources, and conducting community outreach visits.",
+      "profileSource": "https://cap.mgu.ac.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "nutr",
+      "abbr": "Clinical Nutrition",
+      "name": "B.Sc Clinical Nutrition & Dietetics",
+      "field": "health",
+      "eligibleGroups": [
+        "bio_math",
+        "bio"
+      ],
+      "eligibilitySource": "https://cap.mgu.ac.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "body": 3,
+        "care": 1,
+        "listen": 1,
+        "b_body": 2,
+        "b_food": 3
+      },
+      "blurb": "Study clinical food science, medical biochemistry, and diet planning to treat and prevent chronic diseases.",
+      "colleges": [
+        "Mount Carmel College (Bangalore)",
+        "SNDT Women's University (Mumbai)",
+        "Christian Medical College (CMC Vellore)"
+      ],
+      "collegeLinks": [
+        {
+          "name": "SNDT Women's University (Mumbai)",
+          "url": "https://sndt.ac.in/",
+          "source": "https://sndt.ac.in/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Christian Medical College (CMC Vellore)",
+          "url": "https://www.cmch-vellore.edu/",
+          "source": "https://www.cmch-vellore.edu/wp-content/uploads/sites/14/2026/03/CMC-Vellore-Admission-Notice-2026-revised-13-03-2026.pdf",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "University Merit / College Entrance",
+      "careers": [
+        {
+          "title": "Hospital Clinical Dietitian",
+          "hot": true,
+          "desc": "Prescribe precision therapeutic diets for ICU, cancer, and cardiac patients"
+        },
+        {
+          "title": "Sports Nutritionist",
+          "hot": true,
+          "desc": "Optimize performance and recovery for national athletes and teams"
+        },
+        {
+          "title": "Lifestyle & Wellness Coach",
+          "hot": true,
+          "desc": "Counsel clients on reversing diabetes, obesity, and gut disorders"
+        }
+      ],
+      "studyCore": "Human nutritional biochemistry, therapeutic meal planning, food microbiology, and clinical dietetic assessment methods.",
+      "workDay": "Calculating calorie requirements, preparing clinical diet sheets for patients, evaluating nutritional intake, and consulting on hospital menus.",
+      "profileSource": "https://cap.mgu.ac.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "bpharm",
+      "abbr": "B.Pharm Pharmacy",
+      "name": "B.Pharm — Pharmacy & Pharmaceutical Sciences",
+      "field": "health",
+      "eligibleGroups": [
+        "bio_math",
+        "bio",
+        "math"
+      ],
+      "eligibilitySource": "https://www.pci.gov.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "body": 2,
+        "data": 1,
+        "b_body": 2,
+        "b_lab": 3,
+        "m_maths": 2,
+        "m_chem": 3
+      },
+      "blurb": "Study drug discovery, pharmacology, chemical formulation, and pharmaceutical manufacturing.",
+      "colleges": [
+        "NIPER (National)",
+        "Govt Medical College Kottayam (Pharmacy Dept)",
+        "Manipal College of Pharmaceutical Sciences (MCOPS)",
+        "Jamia Hamdard (Delhi)"
+      ],
+      "collegeLinks": [
+        {
+          "name": "Govt Medical College Kottayam (Pharmacy Dept)",
+          "url": "https://www.kottayammedicalcollege.org/",
+          "source": "https://www.kottayammedicalcollege.org/",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "KEAM (Kerala) / GPAT / College Merit",
+      "careers": [
+        {
+          "title": "Pharmaceutical Formulator",
+          "hot": true,
+          "desc": "Develop new medicinal drug formulations and clinical testing"
+        },
+        {
+          "title": "Drug Safety Specialist (Pharmacovigilance)",
+          "hot": true,
+          "desc": "Monitor adverse drug reactions for global pharma companies"
+        }
+      ],
+      "studyCore": "Pharmaceutics, pharmaceutical chemistry, human anatomy, pharmacology, and drug analysis laboratory assays.",
+      "workDay": "Compounding formulations, conducting quality-control assays on tablet batches, checking prescription dosages, and logging drug inventory.",
+      "profileSource": "https://www.pci.nic.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "barch",
+      "abbr": "B.Arch Architecture",
+      "name": "B.Arch — Architecture & Spatial Planning",
+      "field": "creative",
+      "eligibleGroups": [
+        "bio_math",
+        "math"
+      ],
+      "eligibilitySource": "https://www.coa.gov.in/index1.php?lang=1&level=1&sublinkid=262&lid=224",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "visual": 3,
+        "build": 2,
+        "data": 1,
+        "m_design": 3,
+        "m_machines": 2
+      },
+      "blurb": "Design buildings, sustainable urban masterplans, interior spaces, and futuristic structural concepts.",
+      "colleges": [
+        "School of Planning & Architecture (SPA New Delhi)",
+        "College of Engineering Trivandrum (CET)",
+        "CEPT University (Ahmedabad)",
+        "NIT Calicut"
+      ],
+      "collegeLinks": [
+        {
+          "name": "School of Planning & Architecture (SPA New Delhi)",
+          "url": "https://spa.ac.in/",
+          "source": "https://spa.ac.in/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "CEPT University (Ahmedabad)",
+          "url": "https://cept.ac.in/",
+          "source": "https://cept.ac.in/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "NIT Calicut",
+          "url": "https://nitc.ac.in/admissions-ug",
+          "source": "https://nitc.ac.in/admissions-ug",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "NATA (National Aptitude Test in Architecture) / JEE Paper 2",
+      "careers": [
+        {
+          "title": "Chartered Architect",
+          "hot": true,
+          "desc": "Design residential towers, hospitals, airports, and civic spaces"
+        },
+        {
+          "title": "Sustainable Urban Designer",
+          "hot": true,
+          "desc": "Plan climate-resilient green townships and smart city layouts"
+        }
+      ],
+      "studyCore": "Architectural drawing, history of architecture, building construction materials, structural design, and spatial studio drafting.",
+      "workDay": "Drafting building plans, coordinating with structural consultants, reviewing site measurements, and preparing planning application documents.",
+      "profileSource": "https://www.coa.gov.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "nursing",
+      "abbr": "B.Sc Nursing",
+      "name": "B.Sc Nursing — Healthcare & Global Migration",
+      "field": "health",
+      "eligibleGroups": [
+        "bio_math",
+        "bio"
+      ],
+      "eligibilitySource": "https://www.indiannursingcouncil.org/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "care": 3,
+        "body": 2,
+        "listen": 2,
+        "b_care": 3,
+        "b_people": 2
+      },
+      "blurb": "Deliver direct patient bedside care, intensive care nursing, and medical interventions in hospitals worldwide.",
+      "colleges": [
+        "Christian Medical College (CMC Vellore)",
+        "Govt College of Nursing (Kottayam / Trivandrum)",
+        "AIIMS New Delhi",
+        "St. John's National Academy (Bangalore)"
+      ],
+      "collegeLinks": [
+        {
+          "name": "Christian Medical College (CMC Vellore)",
+          "url": "https://www.cmch-vellore.edu/",
+          "source": "https://www.cmch-vellore.edu/wp-content/uploads/sites/14/2026/03/CMC-Vellore-Admission-Notice-2026-revised-13-03-2026.pdf",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "AIIMS New Delhi",
+          "url": "https://www.aiims.edu/",
+          "source": "https://www.aiims.edu/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "St. John's National Academy (Bangalore)",
+          "url": "https://www.stjohns.in/",
+          "source": "https://www.stjohns.in/",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "NEET / LBS Kerala Nursing Allotment",
+      "careers": [
+        {
+          "title": "ICU / Critical Care Nurse",
+          "hot": true,
+          "desc": "Provide life-saving patient care in specialized hospital ICUs"
+        },
+        {
+          "title": "International Nursing Specialist",
+          "hot": true,
+          "desc": "Registered Nurse (RN) opportunities across Europe, UK, and Middle East"
+        }
+      ],
+      "studyCore": "Foundations of nursing, human anatomy, microbiology, medical-surgical nursing care, and hospital bedside clinical rotations.",
+      "workDay": "Administering prescribed medications, monitoring intravenous lines, recording patient vitals, and updating clinical nursing charts.",
+      "profileSource": "https://www.indiannursingcouncil.org/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "bpt",
+      "abbr": "Physiotherapy (BPT)",
+      "name": "BPT — Bachelor of Physiotherapy & Sports Rehab",
+      "field": "health",
+      "eligibleGroups": [
+        "bio_math",
+        "bio"
+      ],
+      "eligibilitySource": "https://lbscentre.kerala.gov.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "body": 3,
+        "care": 2,
+        "b_body": 2,
+        "b_fitness": 3
+      },
+      "blurb": "Diagnose movement disorders and restore physical mobility through physical therapy, kinesiology, and electrotherapy.",
+      "colleges": [
+        "Manipal College of Health Professions (MCHP)",
+        "Govt Medical College (Trivandrum)",
+        "Sri Ramachandra (Chennai)",
+        "KMC Mangalore"
+      ],
+      "collegeLinks": [
+        {
+          "name": "Govt Medical College (Trivandrum)",
+          "url": "https://www.tmc.kerala.gov.in/",
+          "source": "https://www.tmc.kerala.gov.in/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Sri Ramachandra (Chennai)",
+          "url": "https://sriramachandra.edu/",
+          "source": "https://sriramachandra.edu/",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "LBS Kerala Allotment / NEET / University Entrance",
+      "careers": [
+        {
+          "title": "Sports Team Physiotherapist",
+          "hot": true,
+          "desc": "Rehabilitate high-performance athletes in football, cricket, and athletics"
+        },
+        {
+          "title": "Neuro-Rehabilitation Specialist",
+          "hot": true,
+          "desc": "Help stroke and spinal trauma patients regain movement"
+        }
+      ],
+      "studyCore": "Human biomechanics, kinesiology, exercise therapy, electrotherapy modalities, and musculoskeletal assessment.",
+      "workDay": "Assisting patients through therapeutic exercises, applying ultrasound modalities, tracking joint mobility progress, and designing home exercise plans.",
+      "profileSource": "https://cap.mgu.ac.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "bhm",
+      "abbr": "Hotel Management",
+      "name": "BHM — Hotel Management & Culinary Arts",
+      "field": "business",
+      "eligibleGroups": [
+        "bio_math",
+        "bio",
+        "math",
+        "commerce",
+        "humanities"
+      ],
+      "eligibilitySource": "https://nchm.gov.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "lead": 2,
+        "money": 1,
+        "care": 1,
+        "listen": 1,
+        "b_food": 2,
+        "b_business": 3,
+        "m_travel": 2,
+        "m_runbiz": 3,
+        "c_sell": 2,
+        "c_host": 3,
+        "h_host": 3,
+        "h_runbiz": 2
+      },
+      "blurb": "Master 5-star hotel operations, international culinary arts, food and beverage management, and luxury hospitality.",
+      "colleges": [
+        "Institute of Hotel Management (IHM Pusa Delhi)",
+        "IHM Kovalam (Trivandrum)",
+        "Welcomgroup Graduate School (WGSHA Manipal)",
+        "IHM Mumbai"
+      ],
+      "collegeLinks": [
+        {
+          "name": "Institute of Hotel Management (IHM Pusa Delhi)",
+          "url": "https://ihmpusa.net/",
+          "source": "https://ihmpusa.net/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "IHM Kovalam (Trivandrum)",
+          "url": "https://www.ihmctkovalam.ac.in/",
+          "source": "https://www.ihmctkovalam.ac.in/",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "NCHMCT JEE (National Council for Hotel Management)",
+      "careers": [
+        {
+          "title": "5-Star General Manager",
+          "hot": true,
+          "desc": "Direct operations, guest experience, and revenue of luxury resorts"
+        },
+        {
+          "title": "Executive Head Chef",
+          "hot": true,
+          "desc": "Lead Michelin-star and luxury restaurant kitchen operations"
+        }
+      ],
+      "studyCore": "Front office operations, food production principles, food and beverage service, and housekeeping management.",
+      "workDay": "Supervising dining rooms, coordinating guest check-ins, managing kitchen prep stations, and reviewing room cleanliness standards.",
+      "profileSource": "https://www.nchm.gov.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "coreeng",
+      "abbr": "Core Engineering",
+      "name": "B.Tech — Core Engineering (Robotics / Mech / EV)",
+      "field": "tech",
+      "eligibleGroups": [
+        "bio_math",
+        "math"
+      ],
+      "eligibilitySource": "https://www.aicte-india.org/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "build": 3,
+        "data": 1,
+        "m_maths": 2,
+        "m_machines": 3
+      },
+      "blurb": "Design mechanical systems, automated manufacturing robotics, electric vehicles, and renewable power grids.",
+      "colleges": [
+        "IIT Madras / IIT Bombay",
+        "NIT Calicut",
+        "College of Engineering Trivandrum (CET)",
+        "Government Engineering College Thrissur (GEC)"
+      ],
+      "collegeLinks": [
+        {
+          "name": "NIT Calicut",
+          "url": "https://nitc.ac.in/admissions-ug",
+          "source": "https://nitc.ac.in/admissions-ug",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "JEE Advanced / JEE Main / KEAM Kerala",
+      "careers": [
+        {
+          "title": "Robotics Automation Engineer",
+          "hot": true,
+          "desc": "Program industrial robotic arms and automated warehouse bots"
+        },
+        {
+          "title": "EV Powertrain Engineer",
+          "hot": true,
+          "desc": "Design battery management and electric drive systems for vehicles"
+        }
+      ],
+      "studyCore": "Engineering mechanics, thermodynamics, circuit analysis, materials science, and computer-aided design drafting.",
+      "workDay": "Inspecting mechanical systems, testing electrical components, drafting technical drawings, and troubleshooting manufacturing equipment on site.",
+      "profileSource": "https://www.aicte-india.org/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "med",
+      "abbr": "Clinical Medicine",
+      "name": "MBBS / BDS — Clinical Medicine & Surgery",
+      "field": "health",
+      "eligibleGroups": [
+        "bio_math",
+        "bio"
+      ],
+      "eligibilitySource": "https://neet.nta.nic.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "body": 3,
+        "care": 3,
+        "listen": 1,
+        "b_body": 3,
+        "b_care": 2
+      },
+      "blurb": "Diagnose illnesses, perform life-saving surgeries, and manage clinical treatment protocols in hospitals.",
+      "colleges": [
+        "AIIMS New Delhi",
+        "Christian Medical College (CMC Vellore)",
+        "Govt Medical College Kottayam",
+        "JIPMER Puducherry"
+      ],
+      "collegeLinks": [
+        {
+          "name": "AIIMS New Delhi",
+          "url": "https://www.aiims.edu/",
+          "source": "https://www.aiims.edu/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Christian Medical College (CMC Vellore)",
+          "url": "https://www.cmch-vellore.edu/",
+          "source": "https://www.cmch-vellore.edu/wp-content/uploads/sites/14/2026/03/CMC-Vellore-Admission-Notice-2026-revised-13-03-2026.pdf",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Govt Medical College Kottayam",
+          "url": "https://www.kottayammedicalcollege.org/",
+          "source": "https://www.kottayammedicalcollege.org/",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "NEET-UG (National Eligibility cum Entrance Test)",
+      "careers": [
+        {
+          "title": "Physician / Surgeon",
+          "hot": true,
+          "desc": "Diagnose patient diseases and perform life-saving surgical treatments"
+        },
+        {
+          "title": "Super-Specialist Consultant",
+          "hot": true,
+          "desc": "Cardiology, Oncology, Neurology, and Pediatrics leadership"
+        }
+      ],
+      "studyCore": "Human anatomy dissection, clinical physiology, biochemistry, pathology, pharmacology, and introductory patient history taking.",
+      "workDay": "Examining hospital patients, recording vital signs, reviewing diagnostic test results, and administering treatments under consultant supervision.",
+      "profileSource": "https://www.nmc.org.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "law",
+      "abbr": "Law & Legal Studies",
+      "name": "BA LLB / BBA LLB (Corporate & Cyber Law)",
+      "field": "society",
+      "eligibleGroups": [
+        "bio_math",
+        "bio",
+        "math",
+        "commerce",
+        "humanities"
+      ],
+      "eligibilitySource": "http://www.barcouncilofindia.org/about/legal-education/education-rules-2008/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "debate": 3,
+        "lead": 1,
+        "b_people": 2,
+        "b_society": 3,
+        "m_people": 3,
+        "c_listen": 2,
+        "c_society": 3,
+        "h_debate": 3,
+        "h_news": 2
+      },
+      "blurb": "Master the Constitution, criminal justice, corporate contracts, arbitration, and cyber law.",
+      "colleges": [
+        "National Law School of India (NLSIU Bangalore)",
+        "NUALS (Kochi)",
+        "ILS Law College (Pune)",
+        "Govt Law College (GLC Ernakulam)"
+      ],
+      "collegeLinks": [
+        {
+          "name": "National Law School of India (NLSIU Bangalore)",
+          "url": "https://www.nls.ac.in/programmes/",
+          "source": "https://www.nls.ac.in/programmes/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "NUALS (Kochi)",
+          "url": "https://www.nuals.ac.in/",
+          "source": "https://www.nuals.ac.in/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "ILS Law College (Pune)",
+          "url": "https://ilslaw.edu/",
+          "source": "https://ilslaw.edu/",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "CLAT (Common Law Admission Test) / KLEE Kerala",
+      "careers": [
+        {
+          "title": "Corporate Legal Counsel",
+          "hot": true,
+          "desc": "Draft and negotiate multi-crore commercial contracts for enterprises"
+        },
+        {
+          "title": "Cyber Law Specialist",
+          "hot": true,
+          "desc": "Defend companies in data breach litigation and digital privacy cases"
+        }
+      ],
+      "studyCore": "Constitutional law, legal methods, contract law, criminal law doctrines, and formal legal research writing.",
+      "workDay": "Reviewing contracts, researching case precedents, drafting legal memos, and preparing court filings under senior counsel guidance.",
+      "profileSource": "https://www.barcouncilofindia.org/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "uiux",
+      "abbr": "UI/UX Design",
+      "name": "B.Des — UI/UX Design & Product Innovation",
+      "field": "creative",
+      "eligibleGroups": [
+        "bio_math",
+        "bio",
+        "math",
+        "commerce",
+        "humanities"
+      ],
+      "eligibilitySource": "https://www.uceed.iitb.ac.in/2024/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "visual": 3,
+        "code": 1,
+        "b_digital": 2,
+        "b_design": 3,
+        "m_code": 2,
+        "m_design": 3,
+        "c_code": 3,
+        "c_design": 2,
+        "h_draw": 3,
+        "h_mind": 2
+      },
+      "blurb": "Design mobile app experiences, user interfaces, design systems, and digital interactive products.",
+      "colleges": [
+        "National Institute of Design (NID Ahmedabad)",
+        "IDC School of Design (IIT Bombay)",
+        "Srishti Manipal (Bangalore)",
+        "MIT Institute of Design (Pune)"
+      ],
+      "collegeLinks": [
+        {
+          "name": "National Institute of Design (NID Ahmedabad)",
+          "url": "https://www.nid.edu/academics/programmes.html",
+          "source": "https://www.nid.edu/academics/programmes.html",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "IDC School of Design (IIT Bombay)",
+          "url": "https://www.idc.iitb.ac.in/",
+          "source": "https://www.idc.iitb.ac.in/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Srishti Manipal (Bangalore)",
+          "url": "https://srishtimanipalinstitute.in/academics-overview/programs-courses/",
+          "source": "https://srishtimanipalinstitute.in/academics-overview/programs-courses/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "MIT Institute of Design (Pune)",
+          "url": "https://www.mitid.edu.in/",
+          "source": "https://www.mitid.edu.in/",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "NID DAT / UCEED (IIT Design Entrance)",
+      "careers": [
+        {
+          "title": "Product Designer (UI/UX)",
+          "hot": true,
+          "desc": "Architect user flows and visual design for apps used by millions"
+        },
+        {
+          "title": "Design Systems Architect",
+          "hot": true,
+          "desc": "Maintain component libraries and UX guidelines across tech teams"
+        }
+      ],
+      "studyCore": "Design thinking methodologies, user research, wireframing, interface typography, and interactive digital prototyping.",
+      "workDay": "Interviewing users, designing interface wireframes, testing interactive prototypes, and collaborating with software developers on user flows.",
+      "profileSource": "https://www.aicte-india.org/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "psych",
+      "abbr": "Psychology",
+      "name": "B.A / B.Sc Psychology & Behavioral Health",
+      "field": "society",
+      "eligibleGroups": [
+        "bio_math",
+        "bio",
+        "math",
+        "commerce",
+        "humanities"
+      ],
+      "eligibilitySource": "https://cap.mgu.ac.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "listen": 3,
+        "debate": 1,
+        "b_body": 2,
+        "b_people": 3,
+        "m_people": 3,
+        "c_listen": 3,
+        "c_society": 2,
+        "h_mind": 3,
+        "h_help": 2
+      },
+      "blurb": "Explore human cognition, child development, emotional therapy, and clinical mental healthcare.",
+      "colleges": [
+        "Christ University (Bangalore)",
+        "St. Teresa's College (Ernakulam)",
+        "Fergusson College (Pune)",
+        "NIMHANS (for post-grad clinical)"
+      ],
+      "collegeLinks": [
+        {
+          "name": "Christ University (Bangalore)",
+          "url": "https://christuniversity.in/",
+          "source": "https://christuniversity.in/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "St. Teresa's College (Ernakulam)",
+          "url": "https://teresas.ac.in/admissions/",
+          "source": "https://teresas.ac.in/admissions/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Fergusson College (Pune)",
+          "url": "https://www.fergusson.edu/",
+          "source": "https://fergusson.edu/application-forms",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "CUET / College Entrance & Interview",
+      "careers": [
+        {
+          "title": "School / Adolescent Counselor",
+          "hot": true,
+          "desc": "Guide students through emotional, career, and social challenges"
+        },
+        {
+          "title": "Corporate Wellness Specialist",
+          "hot": true,
+          "desc": "Design mental health programs for employees in high-stress companies"
+        }
+      ],
+      "studyCore": "Cognitive processes, developmental psychology, physiological foundations, research methodology, and psychological testing experiments.",
+      "workDay": "Administering standardized assessments, conducting behavioral observations, compiling assessment records, and supporting structured client counseling sessions.",
+      "profileSource": "https://cap.mgu.ac.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "biotech",
+      "abbr": "Biotechnology",
+      "name": "B.Sc Biotechnology & Genetic Science",
+      "field": "health",
+      "eligibleGroups": [
+        "bio_math",
+        "bio"
+      ],
+      "eligibilitySource": "https://cap.mgu.ac.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "body": 3,
+        "data": 1,
+        "b_body": 2,
+        "b_lab": 3
+      },
+      "blurb": "Work at the frontier of biology: genetic engineering, vaccine synthesis, and microbial biotechnology.",
+      "colleges": [
+        "St. Xavier's College (Mumbai)",
+        "Loyola College (Chennai)",
+        "CUSAT Kochi",
+        "Fergusson College (Pune)"
+      ],
+      "collegeLinks": [
+        {
+          "name": "St. Xavier's College (Mumbai)",
+          "url": "https://xaviers.ac/admissions",
+          "source": "https://xaviers.ac/admissions",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Loyola College (Chennai)",
+          "url": "https://www.loyolacollege.edu/admission/courses-offered",
+          "source": "https://www.loyolacollege.edu/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Fergusson College (Pune)",
+          "url": "https://www.fergusson.edu/",
+          "source": "https://fergusson.edu/application-forms",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "CUSAT CAT / CUET / University Merit",
+      "careers": [
+        {
+          "title": "Bio-Pharmaceutical Scientist",
+          "hot": true,
+          "desc": "Develop new therapeutic drugs and biological treatments"
+        },
+        {
+          "title": "Genetic Research Associate",
+          "hot": true,
+          "desc": "Analyze DNA sequencing for disease prevention"
+        }
+      ],
+      "studyCore": "Cell biology, molecular genetics, microbiology, immunology, and recombinant DNA laboratory procedures.",
+      "workDay": "Culturing bacterial samples, running gel electrophoresis, analyzing DNA sequences, and recording experimental data in laboratory notebooks.",
+      "profileSource": "https://cap.mgu.ac.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "puresci",
+      "abbr": "Pure Sciences",
+      "name": "B.Sc Physics / Mathematics / Space Tech",
+      "field": "tech",
+      "eligibleGroups": [
+        "bio_math",
+        "math"
+      ],
+      "eligibilitySource": "https://cap.mgu.ac.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "data": 3,
+        "build": 1,
+        "m_maths": 3,
+        "m_machines": 2
+      },
+      "blurb": "Solve foundational mathematical theorems, quantum mechanics problems, and astronomical data models.",
+      "colleges": [
+        "Indian Institute of Science (IISc Bangalore)",
+        "IISER Thiruvananthapuram",
+        "St. Stephen's College (Delhi)",
+        "Loyola College (Chennai)"
+      ],
+      "collegeLinks": [
+        {
+          "name": "Indian Institute of Science (IISc Bangalore)",
+          "url": "https://iisc.ac.in/",
+          "source": "https://iisc.ac.in/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "IISER Thiruvananthapuram",
+          "url": "https://www.iisertvm.ac.in/",
+          "source": "https://www.iisertvm.ac.in/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "St. Stephen's College (Delhi)",
+          "url": "https://www.ststephens.edu/",
+          "source": "https://www.ststephens.edu/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Loyola College (Chennai)",
+          "url": "https://www.loyolacollege.edu/admission/courses-offered",
+          "source": "https://www.loyolacollege.edu/",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "IISER Aptitude Test (IAT) / JEE Advanced / CUET",
+      "careers": [
+        {
+          "title": "Quantitative Research Analyst",
+          "hot": true,
+          "desc": "Apply complex mathematical models to finance and physics"
+        },
+        {
+          "title": "Scientific Computing Specialist",
+          "hot": false,
+          "desc": "Simulate physics models and space trajectories using code"
+        }
+      ],
+      "studyCore": "Classical mechanics, calculus, linear algebra, electromagnetism, and precision experimental laboratory measurement techniques.",
+      "workDay": "Setting up laboratory apparatus, recording experimental measurements, mathematical modeling of physical data, and drafting scientific reports.",
+      "profileSource": "https://cap.mgu.ac.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "stats",
+      "abbr": "Statistics & Analytics",
+      "name": "B.Sc Statistics & Actuarial Science",
+      "field": "tech",
+      "eligibleGroups": [
+        "bio_math",
+        "math",
+        "commerce"
+      ],
+      "eligibilitySource": "https://cap.mgu.ac.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "data": 3,
+        "code": 1,
+        "money": 1,
+        "m_maths": 3,
+        "m_money": 2,
+        "c_numbers": 3,
+        "c_markets": 2
+      },
+      "blurb": "Master probability theory, statistical inference, financial actuarial tables, and big data analysis.",
+      "colleges": [
+        "Indian Statistical Institute (ISI Kolkata/Bangalore)",
+        "Hindu College (Delhi)",
+        "Madras Christian College (MCC)",
+        "St. Xavier's (Mumbai)"
+      ],
+      "collegeLinks": [
+        {
+          "name": "Indian Statistical Institute (ISI Kolkata/Bangalore)",
+          "url": "https://www.isical.ac.in/",
+          "source": "https://www.isical.ac.in/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Hindu College (Delhi)",
+          "url": "https://hinducollege.ac.in/",
+          "source": "https://hinducollege.ac.in/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Madras Christian College (MCC)",
+          "url": "https://mcc.edu.in/",
+          "source": "https://mcc.edu.in/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "St. Xavier's (Mumbai)",
+          "url": "https://xaviers.ac/admissions",
+          "source": "https://xaviers.ac/admissions",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "ISI Admission Test / CUET",
+      "careers": [
+        {
+          "title": "Actuarial Analyst",
+          "hot": true,
+          "desc": "Calculate risk premiums and mathematical probabilities for global insurance"
+        },
+        {
+          "title": "Quantitative Trading Strategist",
+          "hot": true,
+          "desc": "Build mathematical models for algorithmic financial market trading"
+        }
+      ],
+      "studyCore": "Probability theory, statistical inference, linear models, calculus, and financial mathematics for risk estimation.",
+      "workDay": "Analyzing numerical data, calculating financial probabilities, building demographic models, and preparing statistical summaries for decision-makers.",
+      "profileSource": "https://cap.mgu.ac.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "marine",
+      "abbr": "Merchant Navy",
+      "name": "B.Sc Nautical Science / Marine Engineering",
+      "field": "tech",
+      "eligibleGroups": [
+        "bio_math",
+        "math"
+      ],
+      "eligibilitySource": "https://www.imu.edu.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "build": 2,
+        "lead": 2,
+        "m_machines": 2,
+        "m_travel": 3
+      },
+      "blurb": "Command international cargo ships, oil tankers, and navigate global maritime routes.",
+      "colleges": [
+        "Indian Maritime University (IMU Kochi / Chennai)",
+        "Tolani Maritime Institute (Pune)",
+        "Anglo-Eastern Maritime Academy"
+      ],
+      "collegeLinks": [
+        {
+          "name": "Tolani Maritime Institute (Pune)",
+          "url": "https://tmi.tolani.edu/",
+          "source": "https://tmi.tolani.edu/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Anglo-Eastern Maritime Academy",
+          "url": "https://www.aema.edu.in/",
+          "source": "https://www.aema.edu.in/",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "IMU-CET (Indian Maritime University Entrance Test)",
+      "careers": [
+        {
+          "title": "Deck Officer / Ship Captain",
+          "hot": true,
+          "desc": "Navigate and command ocean-going container vessels globally"
+        },
+        {
+          "title": "Marine Chief Engineer",
+          "hot": true,
+          "desc": "Maintain heavy marine diesel propulsion engines at sea"
+        }
+      ],
+      "studyCore": "Terrestrial navigation, ship construction, cargo handling, marine meteorology, and emergency sea survival training.",
+      "workDay": "Standing navigational bridge watches, inspecting shipboard deck safety gear, monitoring cargo loading, and maintaining vessel logbooks.",
+      "profileSource": "https://www.dgshipping.gov.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "aviation",
+      "abbr": "Aviation & Logistics",
+      "name": "BBA in Aviation & Supply Chain Management",
+      "field": "business",
+      "eligibleGroups": [
+        "bio_math",
+        "bio",
+        "math",
+        "commerce",
+        "humanities"
+      ],
+      "eligibilitySource": "https://cap.mgu.ac.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "lead": 2,
+        "money": 2,
+        "b_business": 3,
+        "m_travel": 3,
+        "m_runbiz": 2,
+        "c_runbiz": 2,
+        "c_host": 3,
+        "h_host": 3,
+        "h_runbiz": 2
+      },
+      "blurb": "Direct airport terminal operations, international airline schedules, and global supply chain logistics.",
+      "colleges": [
+        "UPES (Dehradun)",
+        "Indian Institute of Logistics (Chennai)",
+        "National Institute of Aviation (Kochi)",
+        "Amity Aviation Academy"
+      ],
+      "collegeLinks": [
+        {
+          "name": "UPES (Dehradun)",
+          "url": "https://www.upes.ac.in/admissions",
+          "source": "https://www.upes.ac.in/admissions",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Indian Institute of Logistics (Chennai)",
+          "url": "https://www.iil.edu.in/",
+          "source": "https://www.iil.edu.in/",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "College Entrance Test / Direct 12th Merit",
+      "careers": [
+        {
+          "title": "Airport Operations Officer",
+          "hot": true,
+          "desc": "Manage ground handling, passenger safety, and terminal logistics"
+        },
+        {
+          "title": "Global Supply Chain Lead",
+          "hot": true,
+          "desc": "Coordinate air and sea freight for international commerce"
+        }
+      ],
+      "studyCore": "Aviation regulations, airport ground operations, airline ticketing, cargo logistics, and passenger handling procedures.",
+      "workDay": "Monitoring flight turnaround times, managing ground passenger services, tracking freight manifests, and enforcing aviation safety guidelines.",
+      "profileSource": "https://cap.mgu.ac.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "fashion",
+      "abbr": "Fashion Design",
+      "name": "B.Des — Fashion Design & Apparel Technology",
+      "field": "creative",
+      "eligibleGroups": [
+        "bio_math",
+        "bio",
+        "math",
+        "commerce",
+        "humanities"
+      ],
+      "eligibilitySource": "https://www.nift.ac.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "visual": 3,
+        "money": 1,
+        "b_design": 3,
+        "b_business": 2,
+        "m_design": 3,
+        "m_runbiz": 2,
+        "c_sell": 2,
+        "c_design": 3,
+        "h_draw": 2,
+        "h_style": 3
+      },
+      "blurb": "Create apparel collections, forecast fashion trends, and master garment construction and textile science.",
+      "colleges": [
+        "National Institute of Fashion Technology (NIFT Kannur / Delhi)",
+        "Pearl Academy (Mumbai)",
+        "Srishti (Bangalore)"
+      ],
+      "collegeLinks": [
+        {
+          "name": "National Institute of Fashion Technology (NIFT Kannur / Delhi)",
+          "url": "https://www.nift.ac.in/",
+          "source": "https://www.nift.ac.in/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Pearl Academy (Mumbai)",
+          "url": "https://pearlacademy.com/programs",
+          "source": "https://pearlacademy.com/programs",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Srishti (Bangalore)",
+          "url": "https://srishtimanipalinstitute.in/academics-overview/programs-courses/",
+          "source": "https://srishtimanipalinstitute.in/academics-overview/programs-courses/",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "NIFT Entrance Exam (CAT/GAT)",
+      "careers": [
+        {
+          "title": "Fashion Apparel Designer",
+          "hot": true,
+          "desc": "Design apparel collections for export houses, brands, and couture labels"
+        },
+        {
+          "title": "Fashion Merchandiser & Buyer",
+          "hot": true,
+          "desc": "Select and purchase seasonal collections for retail chains"
+        }
+      ],
+      "studyCore": "Pattern drafting, garment construction, textile science, fashion illustration, and computer-aided apparel design.",
+      "workDay": "Selecting fabric swatches, creating garment patterns, inspecting sample fits, and liaising with textile manufacturers.",
+      "profileSource": "https://www.nift.ac.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "fintech",
+      "abbr": "FinTech Finance",
+      "name": "B.Com FinTech & International Finance (ACCA)",
+      "field": "business",
+      "eligibleGroups": [
+        "bio_math",
+        "math",
+        "commerce"
+      ],
+      "eligibilitySource": "https://cap.mgu.ac.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "money": 3,
+        "data": 2,
+        "code": 1,
+        "m_code": 2,
+        "m_money": 3,
+        "c_code": 2,
+        "c_markets": 3
+      },
+      "blurb": "Combine corporate accounting with digital payments, blockchain assets, and automated financial modeling.",
+      "colleges": [
+        "St. Joseph's (Bangalore)",
+        "Christ University",
+        "Loyola College (Chennai)"
+      ],
+      "collegeLinks": [
+        {
+          "name": "Christ University",
+          "url": "https://christuniversity.in/",
+          "source": "https://christuniversity.in/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Loyola College (Chennai)",
+          "url": "https://www.loyolacollege.edu/admission/courses-offered",
+          "source": "https://www.loyolacollege.edu/",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "College Entrance / MG University CAP",
+      "careers": [
+        {
+          "title": "FinTech Risk Analyst",
+          "hot": true,
+          "desc": "Assess risk and fraud for digital banking and payment apps"
+        },
+        {
+          "title": "Investment Portfolio Manager",
+          "hot": true,
+          "desc": "Manage mutual funds, stocks, and algorithmic trading strategies"
+        }
+      ],
+      "studyCore": "Financial accounting, corporate reporting, digital payment systems, financial analytics, and regulatory compliance standards.",
+      "workDay": "Analyzing transaction data, auditing digital ledgers, evaluating compliance workflows, and supporting automated financial processes.",
+      "profileSource": "https://cap.mgu.ac.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "civilservices",
+      "abbr": "Public Policy & UPSC",
+      "name": "B.A Economics & Public Administration",
+      "field": "society",
+      "eligibleGroups": [
+        "bio_math",
+        "bio",
+        "math",
+        "commerce",
+        "humanities"
+      ],
+      "eligibilitySource": "https://cap.mgu.ac.in/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "debate": 3,
+        "lead": 2,
+        "b_business": 2,
+        "b_society": 3,
+        "m_people": 3,
+        "c_listen": 2,
+        "c_society": 3,
+        "h_debate": 2,
+        "h_news": 3
+      },
+      "blurb": "Prepare for Civil Services (UPSC/Kerala PSC), economic policy research, and public administration.",
+      "colleges": [
+        "St. Stephen's College (Delhi)",
+        "Loyola College (Chennai)",
+        "Madras Christian College (MCC)",
+        "Hindu College (Delhi)"
+      ],
+      "collegeLinks": [
+        {
+          "name": "St. Stephen's College (Delhi)",
+          "url": "https://www.ststephens.edu/",
+          "source": "https://www.ststephens.edu/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Loyola College (Chennai)",
+          "url": "https://www.loyolacollege.edu/admission/courses-offered",
+          "source": "https://www.loyolacollege.edu/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Madras Christian College (MCC)",
+          "url": "https://mcc.edu.in/",
+          "source": "https://mcc.edu.in/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Hindu College (Delhi)",
+          "url": "https://hinducollege.ac.in/",
+          "source": "https://hinducollege.ac.in/",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "CUET / University Merit",
+      "careers": [
+        {
+          "title": "Civil Servant (IAS / IPS / IFS track)",
+          "hot": true,
+          "desc": "Lead government administration, districts, and foreign policy"
+        },
+        {
+          "title": "Policy Think Tank Researcher",
+          "hot": true,
+          "desc": "Analyze economic and social data to draft government policy recommendations"
+        }
+      ],
+      "studyCore": "Microeconomics, macroeconomics, public administration theory, Indian political system, and public finance policy analysis.",
+      "workDay": "Analyzing socio-economic survey data, drafting administrative briefing notes, reviewing government schemes, and evaluating policy program outcomes.",
+      "profileSource": "https://cap.mgu.ac.in/",
+      "profileVerifiedOn": "2026-09-26"
+    },
+    {
+      "id": "sports",
+      "abbr": "Sports Management",
+      "name": "BBA Sports Management & Entertainment",
+      "field": "business",
+      "eligibleGroups": [
+        "bio_math",
+        "bio",
+        "math",
+        "commerce",
+        "humanities"
+      ],
+      "eligibilitySource": "https://www.iismworld.com/school-of-sports-management/",
+      "eligibilityVerifiedOn": "2026-09-26",
+      "activityW": {
+        "lead": 3,
+        "money": 2,
+        "b_fitness": 3,
+        "b_business": 2,
+        "m_travel": 2,
+        "m_runbiz": 3,
+        "c_runbiz": 3,
+        "c_host": 2,
+        "h_host": 2,
+        "h_runbiz": 3
+      },
+      "blurb": "Manage sports teams, stadium logistics, athletic sponsorship deals, and major tournament broadcasting.",
+      "colleges": [
+        "International Institute of Sports Management (IISM Mumbai)",
+        "National Sports University (Imphal)",
+        "Symbiosis (Pune)"
+      ],
+      "collegeLinks": [
+        {
+          "name": "International Institute of Sports Management (IISM Mumbai)",
+          "url": "https://www.iismworld.com/",
+          "source": "https://www.iismworld.com/",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "National Sports University (Imphal)",
+          "url": "https://www.nsu.ac.in/admission-process",
+          "source": "https://www.nsu.ac.in/admission-process",
+          "verifiedOn": "2026-10-09"
+        },
+        {
+          "name": "Symbiosis (Pune)",
+          "url": "https://www.ssss.edu.in/",
+          "source": "https://www.ssss.edu.in/",
+          "verifiedOn": "2026-10-09"
+        }
+      ],
+      "entrance": "SMAT / University Entrance",
+      "careers": [
+        {
+          "title": "Sports Franchise Operations Lead",
+          "hot": true,
+          "desc": "Coordinate athlete logistics, venues, and team operations"
+        },
+        {
+          "title": "Sports Marketing & Sponsorship Manager",
+          "hot": true,
+          "desc": "Negotiate commercial brand endorsements and rights"
+        }
+      ],
+      "studyCore": "Sports marketing, facility operations, event planning, sports governance, and athlete sponsorship management.",
+      "workDay": "Coordinating matchday schedules, managing venue vendor logistics, tracking sponsorship contracts, and organizing sporting tournaments.",
+      "profileSource": "https://cap.mgu.ac.in/",
+      "profileVerifiedOn": "2026-09-26"
+    }
+  ],
+  "ACTIVITY_SETS": {
+    "bio_math": [
+      "code",
+      "data",
+      "body",
+      "care",
+      "listen",
+      "visual",
+      "lead",
+      "money",
+      "debate",
+      "build"
+    ],
+    "math": [
+      "m_code",
+      "m_security",
+      "m_machines",
+      "m_maths",
+      "m_travel",
+      "m_design",
+      "m_chem",
+      "m_money",
+      "m_runbiz",
+      "m_people"
+    ],
+    "bio": [
+      "b_body",
+      "b_care",
+      "b_fitness",
+      "b_food",
+      "b_lab",
+      "b_digital",
+      "b_design",
+      "b_people",
+      "b_society",
+      "b_business"
+    ],
+    "commerce": [
+      "c_accounts",
+      "c_markets",
+      "c_numbers",
+      "c_code",
+      "c_runbiz",
+      "c_host",
+      "c_sell",
+      "c_design",
+      "c_listen",
+      "c_society"
+    ],
+    "humanities": [
+      "h_draw",
+      "h_film",
+      "h_style",
+      "h_mind",
+      "h_help",
+      "h_debate",
+      "h_news",
+      "h_host",
+      "h_runbiz",
+      "h_accounts"
+    ]
+  },
+  "FIELD_JOINS": {
+    "math": {
+      "bpharm": "tech"
+    },
+    "bio": {
+      "cyber": "health"
+    }
+  },
+  "JOIN_OPTIONS": {
+    "math": {
+      "T1": [
+        {
+          "id": "T1_bpharm",
+          "text": "Find out how medicines are made and how they work",
+          "w": {
+            "bpharm": 3
+          }
+        }
+      ],
+      "T2": {
+        "T2_data": {
+          "bpharm": 2
+        }
+      }
+    },
+    "bio": {
+      "H1": [
+        {
+          "id": "H1_cyber",
+          "text": "Trace a hacker and recover deleted evidence",
+          "w": {
+            "cyber": 3
+          }
+        }
+      ]
+    }
+  },
+  "PATHWAYS": [
+    {
+      "id": "mgu_fyugp_bcom_to_bca",
+      "scope": "mgu_kerala",
+      "scopeLabel": "MG University / Kerala",
+      "title": "Switch from B.Com to BCA after Year 1",
+      "badge": "MG University 1-Year Switch",
+      "fromStreams": ["commerce", "humanities"],
+      "fromCourses": ["bcom"],
+      "targetCourse": "bca",
+      "timing": "End of 1st Year (Semester 2)",
+      "summary": "If you join B.Com in Kerala and discover you prefer coding or software, MG University rules officially let you switch your major to BCA at the end of your 1st year without losing any time. Colleges have extra reserved seats specifically for this switch.",
+      "prerequisite": "Pick Computer Applications or Data Analytics as your minor subject in Year 1.",
+      "authority": "MG University FYUGP Regulations 2024 (Official University Rule)",
+      "authorityUrl": "https://cap.mgu.ac.in/"
+    },
+    {
+      "id": "mgu_fyugp_tech_minor",
+      "scope": "mgu_kerala",
+      "scopeLabel": "MG University / Kerala",
+      "title": "Add an AI or Coding Minor to your Degree",
+      "badge": "Tech on the Side",
+      "fromStreams": ["commerce", "humanities"],
+      "fromCourses": ["bcom", "english", "psych", "bba", "economics"],
+      "targetCourse": "aiml",
+      "timing": "Starts from Semester 1",
+      "summary": "Want the safety of a Commerce or Arts degree while also learning tech? You can study B.Com, English, or Psychology as your main subject while taking university-certified classes in AI, Cyber Security, or Web Development on the side.",
+      "prerequisite": "Choose tech as your minor subject when you pick classes in Semester 1.",
+      "authority": "MG University Four-Year Undergraduate Regulations",
+      "authorityUrl": "https://cap.mgu.ac.in/"
+    },
+    {
+      "id": "national_christ_bca",
+      "scope": "national",
+      "scopeLabel": "Nationwide / Out of Kerala",
+      "title": "Study BCA Directly (No Class 12 Maths Needed)",
+      "badge": "Direct National Admission",
+      "fromStreams": ["commerce", "humanities"],
+      "fromCourses": ["all"],
+      "targetCourse": "bca",
+      "timing": "Immediate Admission after Class 12",
+      "summary": "Didn't take Maths in Plus Two but still want a BCA degree? Top national universities outside Kerala (like Christ University Bangalore and Symbiosis Pune) admit Commerce and Humanities students directly into BCA through an aptitude test and interview.",
+      "prerequisite": "Apply for the university's entrance test and skill interview.",
+      "authority": "Christ University & Symbiosis Admissions Guidelines",
+      "authorityUrl": "https://christuniversity.in"
+    },
+    {
+      "id": "national_aicte_mca_bridge",
+      "scope": "national",
+      "scopeLabel": "Nationwide / Out of Kerala",
+      "title": "Switch to Tech Later with an MCA Master's Degree",
+      "badge": "Master's Degree Switch",
+      "fromStreams": ["commerce", "humanities", "bio"],
+      "fromCourses": ["all"],
+      "targetCourse": "aiml",
+      "timing": "After finishing any 3 or 4-year Degree",
+      "summary": "Even if you do B.Com, B.A, or B.Sc now, national rules allow any graduate to do a Master in Computer Applications (MCA) later. Colleges offer a beginner math and coding class in your first semester so you can catch up easily.",
+      "prerequisite": "Any bachelor's degree with 50% marks + Kerala MCA Entrance or NIMCET.",
+      "authority": "AICTE India National Regulations (NEP Aligned)",
+      "authorityUrl": "https://www.aicte-india.org"
+    },
+    {
+      "id": "national_uceed_design",
+      "scope": "national",
+      "scopeLabel": "Nationwide / Out of Kerala",
+      "title": "High-Paying App & Tech Design (B.Des) — Open to All Streams",
+      "badge": "Creative Tech Career",
+      "fromStreams": ["commerce", "humanities", "bio_math", "math"],
+      "fromCourses": ["all"],
+      "targetCourse": "uiux",
+      "timing": "Immediate Admission after Class 12",
+      "summary": "Love creative ideas, apps, and gaming? Students from ANY stream (Science, Commerce, or Humanities) can join top institutes like IIT Bombay (UCEED) or NID to build high-paying careers designing apps, games, and digital products.",
+      "prerequisite": "Appear for the national design entrance exam (UCEED or NID DAT).",
+      "authority": "UCEED / IIT Bombay Guidelines",
+      "authorityUrl": "https://www.uceed.iitb.ac.in/"
+    }
+  ]
+};
+
+// Build fast lookup index maps
+CATALOG.courses = {};
+for (var _c = 0; _c < CATALOG.COURSES.length; _c++) {
+  CATALOG.courses[CATALOG.COURSES[_c].id] = CATALOG.COURSES[_c];
+}
+CATALOG.activities = {};
+if (CATALOG.ACTIVITIES) {
+  for (var _a = 0; _a < CATALOG.ACTIVITIES.length; _a++) {
+    CATALOG.activities[CATALOG.ACTIVITIES[_a].id] = CATALOG.ACTIVITIES[_a];
+  }
+}
+CATALOG.subjectGroups = {};
+if (CATALOG.SUBJECT_GROUPS) {
+  for (var _g = 0; _g < CATALOG.SUBJECT_GROUPS.length; _g++) {
+    CATALOG.subjectGroups[CATALOG.SUBJECT_GROUPS[_g].id] = CATALOG.SUBJECT_GROUPS[_g];
+  }
+}
+
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = CATALOG;
+}

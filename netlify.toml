@@ -1,0 +1,33 @@
+[build]
+  publish = "dist"
+  functions = "netlify/functions"
+  command = "node scripts/build-dist.js"
+
+[functions]
+  included_files = [
+    "backend/src/*.gs",
+    "local/stubs/fetch-helper.js",
+    "data/seed-responses.json",
+    "data/stream-thinking-questions.json",
+    "data/research/exams-after12.json",
+    "data/research/eligibility-rules.json",
+    "stream-lists-data.js",
+    "question-trees-data.js"
+  ]
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[redirects]]
+  from = "/exec"
+  to = "/.netlify/functions/exec"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/admin"
+  to = "/.netlify/functions/admin-page"
+  status = 200
+  force = true

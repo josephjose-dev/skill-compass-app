@@ -1,0 +1,855 @@
+[
+  {
+    "id": "upsc-cse",
+    "name": "UPSC Civil Services Examination",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "Union Public Service Commission",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": null,
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": "Published calendar: Preliminary 24 May; Main starts 21 August 2026.",
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.upsc.gov.in/sites/default/files/Calendar-2026-Engl-150525_0.pdf",
+    "sources": [
+      {
+        "url": "https://www.upsc.gov.in/sites/default/files/Calendar-2026-Engl-150525_0.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Official calendar PDF downloaded and read locally. Calendar dates are explicitly tentative; later notification/amendment controls. Educational, age, nationality and physical conditions are not inferred from the exam name. Unverified: eligibility, eligibleGroups, usualTiming.registration, applicationFeeINR.general, leadsTo, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "upsc-ese",
+    "name": "UPSC Engineering Services Examination",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "Union Public Service Commission",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": null,
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": "Published calendar: Preliminary 8 February; Main 21 June 2026.",
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.upsc.gov.in/sites/default/files/Calendar-2026-Engl-150525_0.pdf",
+    "sources": [
+      {
+        "url": "https://www.upsc.gov.in/sites/default/files/Calendar-2026-Engl-150525_0.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Official calendar PDF downloaded and read locally. Calendar dates are explicitly tentative; later notification/amendment controls. Educational, age, nationality and physical conditions are not inferred from the exam name. Unverified: eligibility, eligibleGroups, usualTiming.registration, applicationFeeINR.general, leadsTo, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "upsc-cds",
+    "name": "UPSC Combined Defence Services Examination",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "Union Public Service Commission",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": null,
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": "Published calendar: 12 April (I); 13 September (II), 2026.",
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.upsc.gov.in/sites/default/files/Calendar-2026-Engl-150525_0.pdf",
+    "sources": [
+      {
+        "url": "https://www.upsc.gov.in/sites/default/files/Calendar-2026-Engl-150525_0.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Official calendar PDF downloaded and read locally. Calendar dates are explicitly tentative; later notification/amendment controls. Educational, age, nationality and physical conditions are not inferred from the exam name. Unverified: eligibility, eligibleGroups, usualTiming.registration, applicationFeeINR.general, leadsTo, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "upsc-capf",
+    "name": "UPSC CAPF Assistant Commandants Examination",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "Union Public Service Commission",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": null,
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": "Published calendar: 19 July 2026.",
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.upsc.gov.in/sites/default/files/Calendar-2026-Engl-150525_0.pdf",
+    "sources": [
+      {
+        "url": "https://www.upsc.gov.in/sites/default/files/Calendar-2026-Engl-150525_0.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Official calendar PDF downloaded and read locally. Calendar dates are explicitly tentative; later notification/amendment controls. Educational, age, nationality and physical conditions are not inferred from the exam name. Unverified: eligibility, eligibleGroups, usualTiming.registration, applicationFeeINR.general, leadsTo, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "upsc-ifos",
+    "name": "UPSC Indian Forest Service Examination",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "Union Public Service Commission",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": null,
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": "Published calendar: Preliminary through CS(P), 24 May; Main starts 22 November 2026.",
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.upsc.gov.in/sites/default/files/Calendar-2026-Engl-150525_0.pdf",
+    "sources": [
+      {
+        "url": "https://www.upsc.gov.in/sites/default/files/Calendar-2026-Engl-150525_0.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Official calendar PDF downloaded and read locally. Calendar dates are explicitly tentative; later notification/amendment controls. Educational, age, nationality and physical conditions are not inferred from the exam name. Unverified: eligibility, eligibleGroups, usualTiming.registration, applicationFeeINR.general, leadsTo, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "upsc-ies-iss",
+    "name": "UPSC Indian Economic Service / Indian Statistical Service Examination",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "Union Public Service Commission",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": null,
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": "Published calendar: starts 19 June 2026.",
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.upsc.gov.in/sites/default/files/Calendar-2026-Engl-150525_0.pdf",
+    "sources": [
+      {
+        "url": "https://www.upsc.gov.in/sites/default/files/Calendar-2026-Engl-150525_0.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Official calendar PDF downloaded and read locally. Calendar dates are explicitly tentative; later notification/amendment controls. Educational, age, nationality and physical conditions are not inferred from the exam name. Unverified: eligibility, eligibleGroups, usualTiming.registration, applicationFeeINR.general, leadsTo, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "afcat",
+    "name": "Air Force Common Admission Test",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "Indian Air Force",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": null,
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": "AFCAT 01/2026: revised to 17 November–14 December 2025.",
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://careerairforce.gov.in/hi/iaf-news-and-updates",
+    "sources": [
+      {
+        "url": "https://careerairforce.gov.in/hi/iaf-news-and-updates",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Official news item verifies this revised window only. Cycle 02/2026 and branch-specific qualification/medical rules not established. Unverified: eligibility, eligibleGroups, usualTiming.exam, applicationFeeINR.general, leadsTo, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "kerala-kas",
+    "name": "Kerala Administrative Service examination",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "Kerala Public Service Commission",
+    "scope": "kerala",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": null,
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": null
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.keralapsc.gov.in/kas-officer-junior-time-scale-trainee-kerala-administrative-service-3",
+    "sources": [
+      {
+        "url": "https://www.keralapsc.gov.in/kas-officer-junior-time-scale-trainee-kerala-administrative-service-3",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "low",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Source shows KAS advice activity in 2026, not a fresh 2026 examination notification. Do not invent an annual exam cycle or merge Stream I/II/III service conditions. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, usualTiming.cycle, applicationFeeINR.general, leadsTo, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "kerala-psc-degree",
+    "name": "Kerala PSC degree-level common preliminary examination",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "Kerala Public Service Commission",
+    "scope": "kerala",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": null,
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": "2 May, 16 May and 6 June 2026 (stages identified in the official update).",
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.keralapsc.gov.in/psc-examination-updates",
+    "sources": [
+      {
+        "url": "https://www.keralapsc.gov.in/psc-examination-updates",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. A common preliminary screening is not a separate job/post. Post-specific qualification and main-stage notices remain necessary. Unverified: eligibility, eligibleGroups, usualTiming.registration, applicationFeeINR.general, leadsTo, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "ssc-cgl",
+    "name": "SSC Combined Graduate Level Examination",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "Staff Selection Commission",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": null,
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": "Tier I revised to 30 September–30 October 2026 by notice dated 12 September 2026.",
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://ssc.gov.in/for-candidates/cgl-exam/xsd91hjkshdk92xk",
+    "sources": [
+      {
+        "url": "https://ssc.gov.in/for-candidates/cgl-exam/xsd91hjkshdk92xk",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      },
+      {
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20Notice%202026_cgle_2026_12092026.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "Revised Tier-I examination date range"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Revised official notice overrides the earlier August–September tentative schedule. Latest registration extensions and post-specific qualifications not confirmed. Unverified: eligibility, eligibleGroups, usualTiming.registration, applicationFeeINR.general, leadsTo, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "ibps-po",
+    "name": "IBPS CRP PO/MT XVI",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "Institute of Banking Personnel Selection",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "Probationary Officer / Management Trainee recruitment"
+    ],
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.ibps.in/index.php/management-trainees-xvi/",
+    "sources": [
+      {
+        "url": "https://www.ibps.in/index.php/management-trainees-xvi/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. 2026 process identified by official notice index; the notification details were not read. Direct main-host robots request timed out; Exa indexed excerpts only. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "ibps-clerk-csa",
+    "name": "IBPS CRP CSA XVI (clerical cadre)",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "Institute of Banking Personnel Selection",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "Customer Service Associate recruitment"
+    ],
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://ibpsreg.ibps.in/csaxvijul26/",
+    "sources": [
+      {
+        "url": "https://ibpsreg.ibps.in/csaxvijul26/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Current official name is CSA, not an unchanged Clerk label. Public landing-page text only; no application form was submitted. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "sbi-po",
+    "name": "SBI Probationary Officer recruitment",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "State Bank of India",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "SBI Probationary Officer"
+    ],
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://sbi.co.in/web/careers/current-openings",
+    "sources": [
+      {
+        "url": "https://sbi.co.in/web/careers/current-openings",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Jina Reader, SBI current-openings page. CRPD/PO/2026-27/09 observed; eligibility, fees and stage dates need the actual advertisement. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "sbi-clerk",
+    "name": "SBI Junior Associate (clerical cadre) recruitment",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "State Bank of India",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": null,
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": null
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://sbi.co.in/web/careers/current-openings",
+    "sources": [
+      {
+        "url": "https://sbi.co.in/web/careers/current-openings",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "low",
+    "notes": "Retrieval: Jina Reader, SBI current-openings page. No current Junior Associate notification was established in the inspected current-openings text. Requested research candidate; current-cycle fields remain null. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, usualTiming.cycle, applicationFeeINR.general, leadsTo, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "rbi-grade-b",
+    "name": "RBI Officer Grade B recruitment",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "Reserve Bank of India Services Board",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "RBI Grade B (DR) General cadre"
+    ],
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": "Phase I (General cadre): 13 June 2026.",
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.rbi.org.in/scripts/Result_Officers_Grade_B_General_DR_PY_2026.aspx",
+    "sources": [
+      {
+        "url": "https://www.rbi.org.in/scripts/Result_Officers_Grade_B_General_DR_PY_2026.aspx",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. General-cadre result page verifies the date. DEPR/DSIM are separate educational tracks; their conditions are not inferred. Unverified: eligibility, eligibleGroups, usualTiming.registration, applicationFeeINR.general, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "rbi-assistant",
+    "name": "RBI Assistant recruitment",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "Reserve Bank of India",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": null,
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": null
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://rbi.org.in/scripts/bs_viewcontent.aspx?Id=2453",
+    "sources": [
+      {
+        "url": "https://rbi.org.in/scripts/bs_viewcontent.aspx?Id=2453",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "low",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Official historical content only; searches did not establish a 2026/2027 Assistant notification. All current-cycle facts remain null; non-CSG assistant-manager posts are not substituted. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, usualTiming.cycle, applicationFeeINR.general, leadsTo, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "nabard-grade-a",
+    "name": "NABARD Assistant Manager Grade A recruitment",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "National Bank for Agriculture and Rural Development",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": null,
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": null
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.nabard.org/auth/writereaddata/CareerNotices/2707240233final-advertisement-grade-a-rdbs-rajbhasha-2024.pdf",
+    "sources": [
+      {
+        "url": "https://www.nabard.org/auth/writereaddata/CareerNotices/2707240233final-advertisement-grade-a-rdbs-rajbhasha-2024.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "low",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Official 2024 Grade A notice establishes the route only. No 2026/2027 notice confirmed; old marks, dates and fees are not transferred. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, usualTiming.cycle, applicationFeeINR.general, leadsTo, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "sebi-grade-a",
+    "name": "SEBI Officer Grade A recruitment",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "Securities and Exchange Board of India",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": null,
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": null
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.sebi.gov.in/department/human-resources-department-37/opportunity.html",
+    "sources": [
+      {
+        "url": "https://www.sebi.gov.in/department/human-resources-department-37/opportunity.html",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "low",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Official standing opportunities page gives stream-dependent qualifications. Fresh 2026/2027 recruitment cycle not confirmed; 2025 advertisement and 2026 handout are not relabelled as a new cycle. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, usualTiming.cycle, applicationFeeINR.general, leadsTo, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "lic-aao",
+    "name": "LIC Assistant Administrative Officer recruitment",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "Life Insurance Corporation of India",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": null,
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": null
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://licindia.in/careers",
+    "sources": [
+      {
+        "url": "https://licindia.in/careers",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "low",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Official careers page lists recruitment titled 2025. No fresh 2026/2027 AAO notification confirmed; old graduate eligibility, dates and fees are not carried forward. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, usualTiming.cycle, applicationFeeINR.general, leadsTo, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "gate",
+    "name": "Graduate Aptitude Test in Engineering (GATE)",
+    "level": "afterDegree",
+    "kind": "postgrad-entrance",
+    "conductingBody": "IISc and IITs; GATE 2027 organising institute IIT Madras",
+    "scope": "national",
+    "eligibility": "Currently in third or higher undergraduate year, or completed a government-approved degree in Engineering/Technology/Architecture/Science/Commerce/Arts/Humanities.",
+    "eligibleGroups": null,
+    "leadsTo": [
+      "Postgraduate/doctoral admission; selected PSU recruitment where separately notified"
+    ],
+    "relevantDegrees": [
+      "Government-approved undergraduate degrees in the listed disciplines"
+    ],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2027"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://gate2027.iitm.ac.in/eligibility_criteria",
+    "sources": [
+      {
+        "url": "https://gate2027.iitm.ac.in/eligibility_criteria",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      },
+      {
+        "url": "https://gate2027.iitm.ac.in/",
+        "fetchedOn": "2026-10-10",
+        "supports": "Conducting institutions and admissions/recruitment use of scores"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Eligibility to sit GATE does not establish admission eligibility for every paper/programme or a PSU job. Initially investigated iitr host was not the official 2027 host and is excluded. Unverified: eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "ugc-net",
+    "name": "UGC-NET",
+    "level": "afterDegree",
+    "kind": "aptitude",
+    "conductingBody": "National Testing Agency for University Grants Commission",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": null,
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.nta.ac.in/",
+    "sources": [
+      {
+        "url": "https://www.nta.ac.in/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Jina Reader, NTA notice board. December 2026 registration notice dated 8 October identified. Official eligibility landing page returned no documents in Exa; current degree/marks/age exceptions not inferred. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, leadsTo, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "csir-net",
+    "name": "Joint CSIR-UGC NET",
+    "level": "afterDegree",
+    "kind": "aptitude",
+    "conductingBody": "National Testing Agency for CSIR",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": null,
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.nta.ac.in/",
+    "sources": [
+      {
+        "url": "https://www.nta.ac.in/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Jina Reader, NTA notice board. December 2026 application notice dated 8 October identified. Fellowship/lectureship/PhD eligibility and marks exceptions need the current bulletin. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, leadsTo, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "cat",
+    "name": "Common Admission Test (CAT)",
+    "level": "afterDegree",
+    "kind": "postgrad-entrance",
+    "conductingBody": "Indian Institutes of Management",
+    "scope": "national",
+    "eligibility": "Recognised bachelor’s degree with 50% or equivalent CGPA (45% SC/ST/PwBD); final-year or awaiting-result candidates may apply conditionally.",
+    "eligibleGroups": null,
+    "leadsTo": [
+      "IIM and participating management postgraduate admission"
+    ],
+    "relevantDegrees": [
+      "Recognised bachelor’s degree or equivalent"
+    ],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://iimcat.ac.in/per/g06/pub/32842/EForms/image/CAT2026/CAT_2026_Eligibility_26-07-26.pdf",
+    "sources": [
+      {
+        "url": "https://iimcat.ac.in/per/g06/pub/32842/EForms/image/CAT2026/CAT_2026_Eligibility_26-07-26.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. 2026 eligibility document inspected via Exa. The returned 2025 advertisement is not used for 2026 fees/dates. Unverified: eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "rrb-ntpc-graduate",
+    "name": "RRB NTPC graduate-category recruitment",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "Railway Recruitment Boards",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": null,
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": null
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.rrbcdg.gov.in/uploads/2024/05-NTPCG/052024-CBTST_RescheduleDate.pdf",
+    "sources": [
+      {
+        "url": "https://www.rrbcdg.gov.in/uploads/2024/05-NTPCG/052024-CBTST_RescheduleDate.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "low",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Official retrieved graduate-stage notice refers to CEN 05/2024; fresh 2026/2027 cycle not established. Undergraduate CEN 06/2024 and ALP notices are excluded. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, usualTiming.cycle, applicationFeeINR.general, leadsTo, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "kerala-judicial",
+    "name": "Kerala Judicial Service Examination",
+    "level": "afterDegree",
+    "kind": "recruitment",
+    "conductingBody": "High Court of Kerala",
+    "scope": "kerala",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "Civil Judge (Junior Division) recruitment"
+    ],
+    "relevantDegrees": null,
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://ghconline.gov.in/index.php/the-high-court-of-kerala-brief-notification-dated-01-04-2026-regarding-kerala-judicial-service-examination-2026-recruitment-of-civil-judge-junior-division/",
+    "sources": [
+      {
+        "url": "https://ghconline.gov.in/index.php/the-high-court-of-kerala-brief-notification-dated-01-04-2026-regarding-kerala-judicial-service-examination-2026-recruitment-of-civil-judge-junior-division/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Official Gauhati High Court republishes the Kerala High Court’s brief 2026 notice. Kerala recruitment portal exposed no useful reader text; law/practice/age conditions require the detailed notice. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, relevantDegrees, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  }
+]

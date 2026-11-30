@@ -1,0 +1,23 @@
+*.png
+!handoffs/evidence/*.png
+.clasp*.json
+node_modules/
+.env*
+local/.env
+analysis/batches/
+local/data/
+dist/
+.netlify/
+scratch/
+
+# research contact candidates may contain individual numbers (W5/W11)
+*.PRIVATE.json
+# raw crawl dumps contain names of individuals; temporary, never commit (W11)
+research/*/pages/
+.playwright-mcp/
+tests/tmp_*/
+
+# Skill Compass only: survey, form and college documents live in ../BVM (W14)
+*.docx
+*.xlsx
+analysis/women-*

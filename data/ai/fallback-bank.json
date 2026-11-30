@@ -1,0 +1,352 @@
+{
+  "version": "2026-10-10.4",
+  "status": "DRAFT: owner review (HANDOFF-20 Part B), revised after the 4-student test",
+  "design": "The fixed quiz's TIEBREAKERS ask WHAT a student would like to do; this bank is the counsellor's reality check and never repeats them. Every question is set in a Class 11-12 student's own world, in short plain English, with one idea per option and no option that looks like the 'right' answer. A served section is at most 4 choice + 2 written: 3 cluster questions, the open question N0, the cluster's story question N7, and the shared whose-choice question N8.",
+  "selection": [
+    "Close Courses = the student's eligible Courses whose Match score is within AMBIGUITY_SPREAD of the leader, at least the top 3.",
+    "Pick the cluster with the most close Courses in its courses list; ties go to the cluster containing the leader, then file order. Every catalog Course is in at least one cluster.",
+    "Strip every weight key whose Course is not open to the student's Subject group. Keep every option visible (an option left with no weight is an honest \"not this\" answer). Skip a choice question if fewer than 2 of its options still carry a weight. If fewer than 3 choice questions remain, use the next-best cluster.",
+    "Serve, in this order: the first 3 usable choice questions of the cluster (the file order is the priority order), then the open question N0, then N7, then N8. Total: 4 choice + 2 written, never more.",
+    "Build N0 on the server: up to 4 of the student's eligible Courses in Match-score order, at least 2 of them from outside the served cluster when the student has any, each shown with its line from course-oneliners.json and weighted 3 to that Course only; then the two fixed options, which carry no weight.",
+    "Every choice question, N0 included, ends with an Other box (allowOther: true): the student can type their own answer. Typed text is a Written answer: redacted, capped at 300 code points, sent through the Honesty screen, and carries no weight in Fallback mode.",
+    "Never serve the per-Field TIEBREAKERS here: the student has already answered them in the fixed quiz.",
+    "Written questions carry no weight in the bank. Weight only ever comes from the reason call after the Honesty screen.",
+    "Every served set is stored in ai_sessions.questions exactly as served, so submit.mjs re-derives weights from the server copy."
+  ],
+  "open_question": {
+    "id": "N0",
+    "type": "choice",
+    "text": "Which of these sounds most like you?",
+    "options_from": "server: course-oneliners.json, see selection rule 5",
+    "fixed_options": [
+      { "id": "N0x", "text": "None of these", "w": {} },
+      { "id": "N0y", "text": "I'm not sure yet", "w": {} }
+    ]
+  },
+  "whose_choice": { "id": "N8", "type": "written", "text": "Has anyone suggested a course to you? What do you think about it yourself?" },
+  "clusters": [
+    {
+      "id": "computing",
+      "label": "Computing: BCA, AI and Data Science, Cyber Forensics, Statistics",
+      "courses": ["bca", "aiml", "cyber", "stats"],
+      "choice": [
+        { "id": "N1", "type": "choice", "text": "Which of these could you do for hours without getting bored?", "options": [
+          { "id": "N1a", "text": "Fixing a game or an app that keeps crashing", "w": { "bca": 3 } },
+          { "id": "N1b", "text": "Trying an AI app again and again to see what it can do", "w": { "aiml": 3 } },
+          { "id": "N1c", "text": "Finding out if a message or a link is a scam", "w": { "cyber": 3 } },
+          { "id": "N1d", "text": "Working out the scores and averages for your class or team", "w": { "stats": 3 } } ] },
+        { "id": "N2", "type": "choice", "text": "Which have you done, even once, and enjoyed?", "options": [
+          { "id": "N2a", "text": "Made a website, an app or a game level", "w": { "bca": 3 } },
+          { "id": "N2b", "text": "Wondered how YouTube or Instagram picks the next video for you", "w": { "aiml": 2 } },
+          { "id": "N2c", "text": "Helped someone get back a hacked account", "w": { "cyber": 3 } },
+          { "id": "N2d", "text": "Kept track of game stats, marks or scores to see who is best", "w": { "stats": 2 } } ] },
+        { "id": "N3", "type": "choice", "text": "How do you feel about Maths?", "options": [
+          { "id": "N3a", "text": "I enjoy it, even the hard chapters", "w": { "aiml": 2, "stats": 3 } },
+          { "id": "N3b", "text": "It's hard for me, but I keep trying", "w": { "aiml": 1, "stats": 1 } },
+          { "id": "N3c", "text": "It's okay, but I'd rather be making something", "w": { "bca": 2, "cyber": 1 } },
+          { "id": "N3d", "text": "I don't like it much", "w": { "bca": 1, "cyber": 2 } } ] },
+        { "id": "N4", "type": "choice", "text": "When you play a game, what do you enjoy most?", "options": [
+          { "id": "N4a", "text": "Building things, or making my own levels", "w": { "bca": 2 } },
+          { "id": "N4b", "text": "Working out the best plan to win", "w": { "aiml": 2, "stats": 1 } },
+          { "id": "N4c", "text": "Finding hidden tricks and glitches", "w": { "cyber": 2 } } ] },
+        { "id": "N5", "type": "choice", "text": "Your group project stops working the night before. What do you do?", "options": [
+          { "id": "N5a", "text": "Fix it piece by piece until it works", "w": { "bca": 3 } },
+          { "id": "N5b", "text": "Try a completely new idea", "w": { "aiml": 2 } },
+          { "id": "N5c", "text": "Find exactly what broke it", "w": { "cyber": 2 } },
+          { "id": "N5d", "text": "Check every number again", "w": { "stats": 2 } } ] },
+        { "id": "N6", "type": "choice", "text": "What would you like your friends to say about you?", "options": [
+          { "id": "N6a", "text": "They build cool apps", "w": { "bca": 2 } },
+          { "id": "N6b", "text": "They always have new ideas", "w": { "aiml": 2 } },
+          { "id": "N6c", "text": "They keep our phones and accounts safe", "w": { "cyber": 2 } },
+          { "id": "N6d", "text": "They are always right with numbers", "w": { "stats": 2 } } ] }
+      ],
+      "written": [
+        { "id": "N7", "type": "written", "text": "Tell us about a time you built, fixed or figured out something on a phone, a computer or in a game. What did you enjoy?" },
+        { "ref": "whose_choice" }
+      ]
+    },
+    {
+      "id": "engineering_science",
+      "label": "Engineering and science: Core Engineering, Physics/Maths, Marine, Architecture",
+      "courses": ["coreeng", "puresci", "marine", "barch"],
+      "choice": [
+        { "id": "N1", "type": "choice", "text": "Which of these could you do for hours without getting bored?", "options": [
+          { "id": "N1a", "text": "Fixing a bicycle, a fan or a gadget", "w": { "coreeng": 3 } },
+          { "id": "N1b", "text": "Working on one hard maths or physics problem", "w": { "puresci": 3 } },
+          { "id": "N1c", "text": "Drawing a house or a room in detail", "w": { "barch": 3 } },
+          { "id": "N1d", "text": "Exploring new places, far from home", "w": { "marine": 3 } } ] },
+        { "id": "N2", "type": "choice", "text": "Which have you done, even once, and enjoyed?", "options": [
+          { "id": "N2a", "text": "Opened up a toy or a gadget to see how it works", "w": { "coreeng": 3 } },
+          { "id": "N2b", "text": "Watched videos about space or black holes just for fun", "w": { "puresci": 3 } },
+          { "id": "N2c", "text": "Rearranged your room, or drawn your dream house", "w": { "barch": 3 } },
+          { "id": "N2d", "text": "Gone on a long trip or a trek and loved being away", "w": { "marine": 2 } } ] },
+        { "id": "N3", "type": "choice", "text": "How do you feel about Physics and Maths?", "options": [
+          { "id": "N3a", "text": "I enjoy them, even the hard chapters", "w": { "puresci": 3, "coreeng": 1 } },
+          { "id": "N3b", "text": "They're hard for me, but I keep trying", "w": { "coreeng": 2, "marine": 1 } },
+          { "id": "N3c", "text": "I like them when I can use them to build something", "w": { "coreeng": 2, "barch": 1 } },
+          { "id": "N3d", "text": "I'd rather draw than calculate", "w": { "barch": 3 } } ] },
+        { "id": "N4", "type": "choice", "text": "Which school project would you most like to do?", "options": [
+          { "id": "N4a", "text": "A working model, like a small robot or a car", "w": { "coreeng": 2 } },
+          { "id": "N4b", "text": "Explaining a big science idea to the class", "w": { "puresci": 2 } },
+          { "id": "N4c", "text": "A model of a building or a town", "w": { "barch": 2 } },
+          { "id": "N4d", "text": "Planning a long journey on a map", "w": { "marine": 2 } } ] },
+        { "id": "N5", "type": "choice", "text": "Every path has a hard part. Which one sounds okay to you?", "options": [
+          { "id": "N5a", "text": "Living on a ship for months, away from family", "w": { "marine": 3 } },
+          { "id": "N5b", "text": "Studying for many more years after college", "w": { "puresci": 3 } },
+          { "id": "N5c", "text": "Many late nights finishing drawings and models", "w": { "barch": 3 } },
+          { "id": "N5d", "text": "Working in a noisy, hot workshop", "w": { "coreeng": 3 } } ] },
+        { "id": "N6", "type": "choice", "text": "How do you like to work on a project?", "options": [
+          { "id": "N6a", "text": "In a team with clear jobs and a leader", "w": { "marine": 2, "coreeng": 1 } },
+          { "id": "N6b", "text": "With friends, building something real", "w": { "coreeng": 2 } },
+          { "id": "N6c", "text": "Alone, thinking it through", "w": { "puresci": 2 } },
+          { "id": "N6d", "text": "Talking to people first, then designing for them", "w": { "barch": 2 } } ] }
+      ],
+      "written": [
+        { "id": "N7", "type": "written", "text": "Have you ever built, fixed or designed something yourself, at school or at home? Tell us about it." },
+        { "ref": "whose_choice" }
+      ]
+    },
+    {
+      "id": "clinical_care",
+      "label": "Patient care: Medicine, Nursing, Physiotherapy, Nutrition",
+      "courses": ["med", "nursing", "bpt", "nutr"],
+      "choice": [
+        { "id": "N1", "type": "choice", "text": "Which of these could you do for hours without getting bored?", "options": [
+          { "id": "N1a", "text": "Reading about how the human body works", "w": { "med": 3 } },
+          { "id": "N1b", "text": "Taking care of a younger cousin or an older neighbour", "w": { "nursing": 3 } },
+          { "id": "N1c", "text": "Exercising, stretching and helping friends train", "w": { "bpt": 3 } },
+          { "id": "N1d", "text": "Cooking or planning healthy food", "w": { "nutr": 3 } } ] },
+        { "id": "N2", "type": "choice", "text": "Which have you done, even once, and felt good about?", "options": [
+          { "id": "N2a", "text": "Taken care of someone who needed help", "w": { "nursing": 2, "med": 1 } },
+          { "id": "N2b", "text": "Helped a friend warm up or stretch before a game", "w": { "bpt": 3 } },
+          { "id": "N2c", "text": "Checked a food label to see what is inside", "w": { "nutr": 3 } },
+          { "id": "N2d", "text": "Watched videos about how doctors treat patients", "w": { "med": 2 } } ] },
+        { "id": "N3", "type": "choice", "text": "How do you feel about Biology and Chemistry?", "options": [
+          { "id": "N3a", "text": "I enjoy them, the more detail the better", "w": { "med": 2, "nutr": 1 } },
+          { "id": "N3b", "text": "I like the human body chapters, but the rest is hard", "w": { "med": 1, "bpt": 1 } },
+          { "id": "N3c", "text": "They're hard for me, but I keep trying", "w": { "med": 1, "nursing": 1 } },
+          { "id": "N3d", "text": "I like the chapters on food and health", "w": { "nutr": 2 } } ] },
+        { "id": "N4", "type": "choice", "text": "What would make you feel proud at the end of a day?", "options": [
+          { "id": "N4a", "text": "I worked out what was wrong when nobody else could", "w": { "med": 2 } },
+          { "id": "N4b", "text": "Someone who was scared felt safe because I was there", "w": { "nursing": 2 } },
+          { "id": "N4c", "text": "A friend could play again after an injury", "w": { "bpt": 2 } },
+          { "id": "N4d", "text": "Someone ate better because of my advice", "w": { "nutr": 2 } } ] },
+        { "id": "N5", "type": "choice", "text": "How many people would you like to help in a day?", "options": [
+          { "id": "N5a", "text": "Many, one after another", "w": { "med": 2 } },
+          { "id": "N5b", "text": "A few, and stay with them all day", "w": { "nursing": 2 } },
+          { "id": "N5c", "text": "One or two, over many weeks", "w": { "bpt": 2 } },
+          { "id": "N5d", "text": "Whole families, by changing how they eat", "w": { "nutr": 2 } } ] },
+        { "id": "N6", "type": "choice", "text": "Where would you like to be in ten years?", "options": [
+          { "id": "N6a", "text": "In a big hospital", "w": { "med": 2, "nursing": 1 } },
+          { "id": "N6b", "text": "With a sports team", "w": { "bpt": 3 } },
+          { "id": "N6c", "text": "In a clinic, a school or a gym, giving advice", "w": { "nutr": 2 } },
+          { "id": "N6d", "text": "Anywhere, even abroad, caring for people", "w": { "nursing": 2 } } ] }
+      ],
+      "written": [
+        { "id": "N7", "type": "written", "text": "Tell us about something you learned, read or watched about the human body that you liked." },
+        { "ref": "whose_choice" }
+      ]
+    },
+    {
+      "id": "lab_science",
+      "label": "Lab and life science: Biotechnology, Pharmacy, Nutrition, Medicine",
+      "courses": ["biotech", "bpharm", "nutr", "med"],
+      "choice": [
+        { "id": "N1", "type": "choice", "text": "Which of these could you do for hours without getting bored?", "options": [
+          { "id": "N1a", "text": "Watching videos about cells, germs and DNA", "w": { "biotech": 3 } },
+          { "id": "N1b", "text": "Doing a chemistry practical carefully, step by step", "w": { "bpharm": 3 } },
+          { "id": "N1c", "text": "Reading about which foods are good for you", "w": { "nutr": 3 } },
+          { "id": "N1d", "text": "Reading about diseases and how they are treated", "w": { "med": 3 } } ] },
+        { "id": "N2", "type": "choice", "text": "Which have you done, even once, and enjoyed?", "options": [
+          { "id": "N2a", "text": "A science project or an experiment of your own", "w": { "biotech": 2, "bpharm": 1 } },
+          { "id": "N2b", "text": "Read the paper inside a medicine box", "w": { "bpharm": 2 } },
+          { "id": "N2c", "text": "Changed what you eat and noticed a difference", "w": { "nutr": 2 } },
+          { "id": "N2d", "text": "Learned first aid", "w": { "med": 2 } } ] },
+        { "id": "N3", "type": "choice", "text": "Which chapters do you enjoy most?", "options": [
+          { "id": "N3a", "text": "Chemistry, especially reactions", "w": { "bpharm": 3 } },
+          { "id": "N3b", "text": "Cells, DNA and genetics", "w": { "biotech": 3 } },
+          { "id": "N3c", "text": "The human body", "w": { "med": 2, "nutr": 1 } },
+          { "id": "N3d", "text": "None really, but I keep trying", "w": { "bpharm": 1, "biotech": 1 } } ] },
+        { "id": "N4", "type": "choice", "text": "In the school lab, what do you enjoy most?", "options": [
+          { "id": "N4a", "text": "Seeing what is inside cells", "w": { "biotech": 2 } },
+          { "id": "N4b", "text": "Mixing chemicals and watching what happens", "w": { "bpharm": 2 } },
+          { "id": "N4c", "text": "Food tests, like checking for starch", "w": { "nutr": 2 } } ] },
+        { "id": "N5", "type": "choice", "text": "Your practical fails three times. What do you do next?", "options": [
+          { "id": "N5a", "text": "Try again and find out why", "w": { "biotech": 2, "bpharm": 1 } },
+          { "id": "N5b", "text": "Check every step against the book", "w": { "bpharm": 2 } },
+          { "id": "N5c", "text": "Ask someone who knows, then try again", "w": { "med": 1, "nutr": 1 } } ] },
+        { "id": "N6", "type": "choice", "text": "How much do you want to be with people when you work?", "options": [
+          { "id": "N6a", "text": "Mostly in a lab, with a small team", "w": { "biotech": 2, "bpharm": 1 } },
+          { "id": "N6b", "text": "Sometimes, explaining things to people", "w": { "bpharm": 1, "nutr": 2 } },
+          { "id": "N6c", "text": "All day, with patients", "w": { "med": 3 } } ] }
+      ],
+      "written": [
+        { "id": "N7", "type": "written", "text": "Tell us about a science topic or an experiment you got curious about. What caught your interest?" },
+        { "ref": "whose_choice" }
+      ]
+    },
+    {
+      "id": "money",
+      "label": "Money and numbers: B.Com, FinTech, BBA, Statistics",
+      "courses": ["bcom", "fintech", "bba", "stats"],
+      "choice": [
+        { "id": "N1", "type": "choice", "text": "Which of these could you do for hours without getting bored?", "options": [
+          { "id": "N1a", "text": "Counting and checking money until it all matches", "w": { "bcom": 3 } },
+          { "id": "N1b", "text": "Trying every feature in a UPI app", "w": { "fintech": 3 } },
+          { "id": "N1c", "text": "Planning how to sell more at a stall or a shop", "w": { "bba": 3 } },
+          { "id": "N1d", "text": "Making a table of marks to see who improved most", "w": { "stats": 3 } } ] },
+        { "id": "N2", "type": "choice", "text": "Which have you done, even once, and enjoyed?", "options": [
+          { "id": "N2a", "text": "Helped with billing at a shop, or kept accounts for a class party", "w": { "bcom": 3 } },
+          { "id": "N2b", "text": "Paid or split money on UPI and wondered how it works", "w": { "fintech": 2 } },
+          { "id": "N2c", "text": "Led a group for a project or an event", "w": { "bba": 2 } },
+          { "id": "N2d", "text": "Kept track of prices or scores to see a pattern", "w": { "stats": 2 } } ] },
+        { "id": "N3", "type": "choice", "text": "How do you feel about Maths or Accountancy?", "options": [
+          { "id": "N3a", "text": "I enjoy Maths, even the hard chapters", "w": { "stats": 3 } },
+          { "id": "N3b", "text": "I like Accountancy, when everything balances", "w": { "bcom": 2, "fintech": 1 } },
+          { "id": "N3c", "text": "They're hard for me, but I keep trying", "w": { "bcom": 1, "bba": 1 } },
+          { "id": "N3d", "text": "I'd rather work with people than numbers", "w": { "bba": 2 } } ] },
+        { "id": "N4", "type": "choice", "text": "Your class runs a stall at the school fest. What do you take charge of?", "options": [
+          { "id": "N4a", "text": "The cash and the accounts", "w": { "bcom": 2 } },
+          { "id": "N4b", "text": "Taking UPI payments", "w": { "fintech": 2 } },
+          { "id": "N4c", "text": "Deciding what to sell, and leading the team", "w": { "bba": 2 } },
+          { "id": "N4d", "text": "Working out what sold best", "w": { "stats": 2 } } ] },
+        { "id": "N5", "type": "choice", "text": "Which sounds most like you?", "options": [
+          { "id": "N5a", "text": "I like things exact and correct", "w": { "bcom": 2 } },
+          { "id": "N5b", "text": "I like trying new gadgets and tools", "w": { "fintech": 2 } },
+          { "id": "N5c", "text": "I like making decisions", "w": { "bba": 2 } },
+          { "id": "N5d", "text": "I like finding patterns", "w": { "stats": 2 } } ] },
+        { "id": "N6", "type": "choice", "text": "After your degree, what would you like?", "options": [
+          { "id": "N6a", "text": "A steady job, like in a bank or an office", "w": { "bcom": 2 } },
+          { "id": "N6b", "text": "A job with new technology", "w": { "fintech": 2 } },
+          { "id": "N6c", "text": "My own business one day", "w": { "bba": 2 } },
+          { "id": "N6d", "text": "More study in Maths or data", "w": { "stats": 2 } } ] }
+      ],
+      "written": [
+        { "id": "N7", "type": "written", "text": "Tell us about a time you handled money, like at a shop, on a class trip or at a fest. What did you enjoy or not enjoy?" },
+        { "ref": "whose_choice" }
+      ]
+    },
+    {
+      "id": "management",
+      "label": "Running things: BBA, Hotel Management, Aviation, Sports Management",
+      "courses": ["bba", "bhm", "aviation", "sports"],
+      "choice": [
+        { "id": "N1", "type": "choice", "text": "Which of these could you do for hours without getting bored?", "options": [
+          { "id": "N1a", "text": "Cooking or serving food for guests", "w": { "bhm": 3 } },
+          { "id": "N1b", "text": "Planning a trip so everyone reaches on time", "w": { "aviation": 3 } },
+          { "id": "N1c", "text": "Watching or playing sport", "w": { "sports": 3 } },
+          { "id": "N1d", "text": "Thinking of ways to make money from an idea", "w": { "bba": 3 } } ] },
+        { "id": "N2", "type": "choice", "text": "Which have you done, even once, and enjoyed?", "options": [
+          { "id": "N2a", "text": "Helped serve food at a family function", "w": { "bhm": 3 } },
+          { "id": "N2b", "text": "Planned a trip for friends or family", "w": { "aviation": 3 } },
+          { "id": "N2c", "text": "Played in a team, or helped organise a match", "w": { "sports": 3 } },
+          { "id": "N2d", "text": "Sold something, or ran a stall at a fest", "w": { "bba": 3 } } ] },
+        { "id": "N3", "type": "choice", "text": "Which kind of workday sounds best?", "options": [
+          { "id": "N3a", "text": "On my feet, meeting new people", "w": { "bhm": 2, "aviation": 1 } },
+          { "id": "N3b", "text": "At a stadium or a sports ground", "w": { "sports": 3 } },
+          { "id": "N3c", "text": "At a desk, planning and deciding", "w": { "bba": 2 } },
+          { "id": "N3d", "text": "At an airport, keeping things moving", "w": { "aviation": 2 } } ] },
+        { "id": "N4", "type": "choice", "text": "When your school's annual day gets busy, what are you best at?", "options": [
+          { "id": "N4a", "text": "Making guests feel welcome", "w": { "bhm": 2 } },
+          { "id": "N4b", "text": "Fixing the plan when things change", "w": { "aviation": 2 } },
+          { "id": "N4c", "text": "Keeping everyone's spirits up", "w": { "sports": 2 } },
+          { "id": "N4d", "text": "Making quick decisions", "w": { "bba": 2 } } ] },
+        { "id": "N5", "type": "choice", "text": "Which do you follow most?", "options": [
+          { "id": "N5a", "text": "Football, cricket or other sports", "w": { "sports": 3 } },
+          { "id": "N5b", "text": "Cooking and food videos", "w": { "bhm": 2 } },
+          { "id": "N5c", "text": "Travel and airplane videos", "w": { "aviation": 2 } },
+          { "id": "N5d", "text": "Business and startup stories", "w": { "bba": 2 } } ] },
+        { "id": "N6", "type": "choice", "text": "How much do you want to travel for work?", "options": [
+          { "id": "N6a", "text": "A lot", "w": { "aviation": 2, "sports": 1 } },
+          { "id": "N6b", "text": "Sometimes, for big events", "w": { "sports": 2 } },
+          { "id": "N6c", "text": "Maybe abroad, working in hotels", "w": { "bhm": 2 } },
+          { "id": "N6d", "text": "Not much: I'd like to stay close to home", "w": { "bba": 2 } } ] }
+      ],
+      "written": [
+        { "id": "N7", "type": "written", "text": "Tell us about an event, a match or a club you were part of. What did you do, and what did you enjoy?" },
+        { "ref": "whose_choice" }
+      ]
+    },
+    {
+      "id": "design_media",
+      "label": "Design and media: UI/UX, VFX and Animation, Visual Communication, Fashion, Architecture",
+      "courses": ["uiux", "vfx", "vc", "fashion", "barch"],
+      "choice": [
+        { "id": "N1", "type": "choice", "text": "Which of these could you do for hours without getting bored?", "options": [
+          { "id": "N1a", "text": "Drawing or painting", "w": { "vfx": 2, "fashion": 1 } },
+          { "id": "N1b", "text": "Editing videos or reels", "w": { "vc": 3 } },
+          { "id": "N1c", "text": "Making a poster or an app screen look clean and clear", "w": { "uiux": 3 } },
+          { "id": "N1d", "text": "Sketching outfits or styling clothes", "w": { "fashion": 3 } } ] },
+        { "id": "N2", "type": "choice", "text": "Which have you done, even once, and enjoyed?", "options": [
+          { "id": "N2a", "text": "Shot and edited a reel or a short video", "w": { "vc": 3 } },
+          { "id": "N2b", "text": "Drawn a cartoon or a character", "w": { "vfx": 3 } },
+          { "id": "N2c", "text": "Made a poster for a school event", "w": { "uiux": 2 } },
+          { "id": "N2d", "text": "Decorated a stage or a room for an event", "w": { "barch": 2, "fashion": 1 } } ] },
+        { "id": "N3", "type": "choice", "text": "Some design courses use computers and Maths. How do you feel about that?", "options": [
+          { "id": "N3a", "text": "Good: I like using software to make art", "w": { "vfx": 2, "uiux": 1 } },
+          { "id": "N3b", "text": "It's hard for me, but I'd keep trying", "w": { "uiux": 1, "barch": 1 } },
+          { "id": "N3c", "text": "I'd rather work with my hands", "w": { "fashion": 2, "barch": 1 } },
+          { "id": "N3d", "text": "I care more about people and stories", "w": { "vc": 2 } } ] },
+        { "id": "N4", "type": "choice", "text": "Your school fest needs help. Which job do you take?", "options": [
+          { "id": "N4a", "text": "Making the posters and the Instagram page", "w": { "uiux": 2, "vfx": 1 } },
+          { "id": "N4b", "text": "Filming, acting in or editing the fest video", "w": { "vc": 3 } },
+          { "id": "N4c", "text": "Planning the stage and the decorations", "w": { "barch": 3 } },
+          { "id": "N4d", "text": "Styling the costumes for the dance", "w": { "fashion": 3 } } ] },
+        { "id": "N5", "type": "choice", "text": "How do you like to work on a creative project?", "options": [
+          { "id": "N5a", "text": "Showing friends and changing it from what they say", "w": { "uiux": 3 } },
+          { "id": "N5b", "text": "Alone, with headphones, for hours", "w": { "vfx": 2 } },
+          { "id": "N5c", "text": "With a group, out shooting or performing", "w": { "vc": 3 } },
+          { "id": "N5d", "text": "With my hands: cutting, sewing, painting or building", "w": { "fashion": 2, "barch": 1 } } ] },
+        { "id": "N6", "type": "choice", "text": "Every path has a hard part. Which one sounds okay to you?", "options": [
+          { "id": "N6a", "text": "A long course with many late nights on projects", "w": { "barch": 3 } },
+          { "id": "N6b", "text": "Work where your income changes month to month", "w": { "vc": 2, "vfx": 1 } },
+          { "id": "N6c", "text": "An office job with fixed hours", "w": { "uiux": 2 } },
+          { "id": "N6d", "text": "Very busy weeks before every show", "w": { "fashion": 2 } } ] }
+      ],
+      "written": [
+        { "id": "N7", "type": "written", "text": "Tell us about something creative you made or performed. What did you enjoy most?" },
+        { "ref": "whose_choice" }
+      ]
+    },
+    {
+      "id": "people_society",
+      "label": "People and society: Psychology, Social Work, Law, Economics and Public Administration",
+      "courses": ["psych", "bsw", "law", "civilservices"],
+      "choice": [
+        { "id": "N1", "type": "choice", "text": "Which of these could you do for hours without getting bored?", "options": [
+          { "id": "N1a", "text": "Listening to a friend who needs to talk", "w": { "psych": 3 } },
+          { "id": "N1b", "text": "Helping at an NSS camp or a donation drive", "w": { "bsw": 3 } },
+          { "id": "N1c", "text": "Arguing about what is fair and what is not", "w": { "law": 3 } },
+          { "id": "N1d", "text": "Reading news about politics and the government", "w": { "civilservices": 3 } } ] },
+        { "id": "N2", "type": "choice", "text": "Which have you done, even once, and felt good about?", "options": [
+          { "id": "N2a", "text": "Friends came to you to talk about their problems", "w": { "psych": 3 } },
+          { "id": "N2b", "text": "Volunteered to help people", "w": { "bsw": 3 } },
+          { "id": "N2c", "text": "Won a debate or an argument using facts", "w": { "law": 3 } },
+          { "id": "N2d", "text": "Followed an election closely on the news", "w": { "civilservices": 3 } } ] },
+        { "id": "N3", "type": "choice", "text": "How do you feel about speaking in front of the class?", "options": [
+          { "id": "N3a", "text": "I love it", "w": { "law": 2, "civilservices": 1 } },
+          { "id": "N3b", "text": "I get nervous, but I'd learn", "w": { "law": 1, "civilservices": 1 } },
+          { "id": "N3c", "text": "I'd rather listen than talk", "w": { "psych": 2, "bsw": 1 } } ] },
+        { "id": "N4", "type": "choice", "text": "Which school activity or subject do you enjoy most?", "options": [
+          { "id": "N4a", "text": "Anything about why people act the way they do", "w": { "psych": 2 } },
+          { "id": "N4b", "text": "NSS, scouts or helping others", "w": { "bsw": 2 } },
+          { "id": "N4c", "text": "Debates, mock trials or Model UN", "w": { "law": 2 } },
+          { "id": "N4d", "text": "History, Economics and the news", "w": { "civilservices": 2 } } ] },
+        { "id": "N5", "type": "choice", "text": "What would you most like to change?", "options": [
+          { "id": "N5a", "text": "How a person feels about themselves", "w": { "psych": 2 } },
+          { "id": "N5b", "text": "Life in a poor village or area", "w": { "bsw": 2 } },
+          { "id": "N5c", "text": "Unfair treatment of someone", "w": { "law": 2 } },
+          { "id": "N5d", "text": "How a whole town or state is run", "w": { "civilservices": 2 } } ] },
+        { "id": "N6", "type": "choice", "text": "When two friends are fighting, what do you usually do?", "options": [
+          { "id": "N6a", "text": "Help them understand each other", "w": { "psych": 2, "bsw": 1 } },
+          { "id": "N6b", "text": "Stand by the one who is treated badly", "w": { "bsw": 2, "law": 1 } },
+          { "id": "N6c", "text": "Show who is right, with reasons", "w": { "law": 2 } },
+          { "id": "N6d", "text": "Suggest a rule so it doesn't happen again", "w": { "civilservices": 2 } } ] }
+      ],
+      "written": [
+        { "id": "N7", "type": "written", "text": "Tell us about a time you stood up for someone, or for something you believed in. What did you do?" },
+        { "ref": "whose_choice" }
+      ]
+    }
+  ]
+}

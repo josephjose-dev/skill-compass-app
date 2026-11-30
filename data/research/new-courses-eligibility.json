@@ -1,0 +1,299 @@
+[
+  {
+    "courseId": "ca",
+    "requiredSubjects": {
+      "rule": "Senior Secondary (10+2) examination in any stream or subject combination.",
+      "allOf": [],
+      "anyOf": []
+    },
+    "appliesTo": "ICAI: Foundation Course Registration & Examination Route",
+    "quote": "Class 12th examination conducted by an examining body constituted by law in India or outside India or an examination recognized by the Central Government or the State Government as equivalent thereto",
+    "source": "https://icai-call-sahayata.icai.org/assets/pdf/FAQs_on_CA_Course.pdf",
+    "fetchedOn": "2026-11-01",
+    "cycle": "2026-27",
+    "variesByInstitution": false,
+    "institutions": [
+      {
+        "name": "The Institute of Chartered Accountants of India",
+        "programme": "Chartered Accountancy - Foundation Route",
+        "requiredSubjects": {
+          "rule": "Pass in Senior Secondary (10+2) examination or equivalent in any stream, with mandatory 4-month study period post registration.",
+          "allOf": [],
+          "anyOf": []
+        },
+        "rule": "Pass in Senior Secondary (10+2) examination or equivalent in any stream, with mandatory 4-month study period post registration.",
+        "source": "https://icai-call-sahayata.icai.org/assets/pdf/FAQs_on_CA_Course.pdf",
+        "fetchedOn": "2026-11-01",
+        "cycle": "2026-27",
+        "quote": "Class 12th examination conducted by an examining body constituted by law in India or outside India or an examination recognized by the Central Government or the State Government as equivalent thereto",
+        "notes": "Statutory professional route under ICAI New Scheme of Education and Training. Foundation exams held thrice yearly in January, May, and September. No minimum percentage or stream bar at 10+2."
+      }
+    ],
+    "confidence": "high",
+    "notes": "Statutory qualification governed by ICAI Regulation 25F under the New Scheme. Provisional registration permitted after Class 10; appearance in Foundation exam requires having appeared in 10+2 and completed 4 months study period. All 9 subject combinations eligible."
+  },
+  {
+    "courseId": "baecon",
+    "requiredSubjects": {
+      "rule": "Pass in Plus Two / Higher Secondary or equivalent in any stream (Science, Commerce, Humanities).",
+      "allOf": [],
+      "anyOf": []
+    },
+    "appliesTo": "Mahatma Gandhi University, University of Kerala, and University of Calicut: B.A. Economics / B.A. (Hons) Economics",
+    "quote": "passed the Plus Two or equivalent examination",
+    "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+    "fetchedOn": "2026-11-01",
+    "cycle": "2026-27",
+    "variesByInstitution": true,
+    "institutions": [
+      {
+        "name": "Mahatma Gandhi University",
+        "programme": "B.A. (Hons) Economics",
+        "requiredSubjects": {
+          "rule": "Pass in Plus Two / equivalent examination recognized by MGU.",
+          "allOf": [],
+          "anyOf": []
+        },
+        "rule": "Pass in Plus Two / equivalent examination recognized by MGU.",
+        "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+        "fetchedOn": "2026-11-01",
+        "cycle": "2026-27",
+        "quote": "passed the Plus Two or equivalent examination",
+        "notes": "MGU CAP eligibility portal. Open to all streams without subject restrictions."
+      },
+      {
+        "name": "University of Kerala",
+        "programme": "FYUGP B.A. Economics",
+        "requiredSubjects": {
+          "rule": "A pass in Higher Secondary Examination of the State or an Examination accepted by the University as equivalent thereto.",
+          "allOf": [],
+          "anyOf": []
+        },
+        "rule": "A pass in Higher Secondary Examination of the State or an Examination accepted by the University as equivalent thereto.",
+        "source": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf",
+        "fetchedOn": "2026-11-01",
+        "cycle": "2026-27",
+        "quote": "A pass in Higher Secondary Examination of the State or an Examination accepted by the University as equivalent thereto.",
+        "notes": "Clause 5.1; open to all streams. Ranking based on index marks."
+      },
+      {
+        "name": "University of Calicut",
+        "programme": "B.A. Development Economics Honours",
+        "requiredSubjects": {
+          "rule": "Pass in Plus Two or equivalent examination; 50 marks weightage added to index marks for students who studied Economics in Plus Two.",
+          "allOf": [],
+          "anyOf": []
+        },
+        "rule": "Pass in Plus Two or equivalent examination; 50 marks weightage added to index marks for students who studied Economics in Plus Two.",
+        "source": "https://admission.uoc.ac.in/eligibility",
+        "fetchedOn": "2026-11-01",
+        "cycle": "2026-27",
+        "quote": "Total Plus Two marks + a weightage of 50 marks for those who have studied Economics as optional subjects in HSE or equivalent.",
+        "notes": "UGCAP eligibility rules. All streams eligible; students with Economics at Plus Two receive 50 index mark weightage."
+      }
+    ],
+    "confidence": "high",
+    "notes": "Open-door policy for all streams across major Kerala universities. Subject weightage influences index score but does not restrict minimum entry."
+  },
+  {
+    "courseId": "agri",
+    "requiredSubjects": {
+      "rule": "Physics, Chemistry, and Biology compulsory with 50% aggregate in PCB (Kerala CEE/KAU); national ICAR permits at least three subjects out of PCB, PCM, or Agriculture depending on university.",
+      "allOf": [
+        "physics",
+        "chemistry",
+        "biology"
+      ],
+      "anyOf": []
+    },
+    "appliesTo": "Kerala Agricultural University / CEE Kerala: B.Sc. (Hons) Agriculture",
+    "quote": "Candidates who have passed in the subjects Physics, Chemistry and Biology at the Higher Secondary Examination... with 50% marks in Physics, Chemistry and Biology put together are eligible.",
+    "source": "https://www.cee.kerala.gov.in/keam2026/pdf/Prospectus.pdf",
+    "fetchedOn": "2026-11-01",
+    "cycle": "2026-27",
+    "variesByInstitution": true,
+    "institutions": [
+      {
+        "name": "Kerala CEE / Kerala Agricultural University",
+        "programme": "B.Sc. (Hons) Agriculture",
+        "requiredSubjects": {
+          "rule": "Higher Secondary Examination with Physics, Chemistry and Biology compulsory, with 50% marks in PCB aggregate.",
+          "allOf": [
+            "physics",
+            "chemistry",
+            "biology"
+          ],
+          "anyOf": []
+        },
+        "rule": "Higher Secondary Examination with Physics, Chemistry and Biology compulsory, with 50% marks in PCB aggregate.",
+        "source": "https://www.cee.kerala.gov.in/keam2026/pdf/Prospectus.pdf",
+        "fetchedOn": "2026-11-01",
+        "cycle": "2026-27",
+        "quote": "Candidates who have passed in the subjects Physics, Chemistry and Biology at the Higher Secondary Examination... with 50% marks in Physics, Chemistry and Biology put together are eligible.",
+        "notes": "Clause 6.2.1(v). Allotment to KAU constituent colleges is based on NEET-UG scores via CEE Kerala allotment (not the KEAM engineering entrance test)."
+      },
+      {
+        "name": "Indian Council of Agricultural Research (ICAR)",
+        "programme": "B.Sc. (Hons) Agriculture (All India Quota via CUET-UG)",
+        "requiredSubjects": {
+          "rule": "Pass in 10+2 with at least three subjects out of Physics, Chemistry, Mathematics, Biology and Agriculture; specific eligibility depends on participating university (per Annexure I, 2025-26, for guidance only: KAU lists PCB; TNAU lists PCB,PCM and PCB).",
+          "allOf": [],
+          "anyOf": []
+        },
+        "rule": "Pass in 10+2 with at least three subjects out of Physics, Chemistry, Mathematics, Biology and Agriculture; specific eligibility depends on participating university (per Annexure I, 2025-26, for guidance only: KAU lists PCB; TNAU lists PCB,PCM and PCB).",
+        "source": "https://www.icar.org.in/sites/default/files/Circulars/CUET%20%28ICAR-UG%29%202026_IB_20260114.pdf",
+        "fetchedOn": "2026-11-01",
+        "cycle": "2026",
+        "quote": "Candidate should have passed the qualifying examination (12th Standard) with at least three subjects out of Physics, Chemistry, Mathematics, Biology and Agriculture/Inter-Agriculture as core courses.",
+        "notes": "CUET (ICAR-UG) 2026 Information Bulletin, Annexure I, B.Sc. (Hons.) Agriculture, academic year 2025-26, stated in the bulletin as 'for guidance only' (final 2026-27 information to be notified in the Online Counseling Brochure). Annexure I row 27 lists Kerala Agricultural University as PCB; row 44 lists Tamil Nadu Agricultural University as PCB,PCM (10 seats) and PCB (9 seats). cs_math candidates cannot enter KAU in Kerala."
+      }
+    ],
+    "confidence": "high",
+    "notes": "In Kerala, CEE/KAU strictly requires Biology alongside Physics and Chemistry (Clause 6.2.1(v)); cs_math is not eligible for KAU in Kerala. National ICAR quota eligibility varies by university (Annexure I, 2025-26, for guidance only: KAU lists PCB; TNAU lists PCB,PCM and PCB)."
+  },
+  {
+    "courseId": "mlt",
+    "requiredSubjects": {
+      "rule": "Higher Secondary Examination with Physics, Chemistry and Biology passed (G.O.(Ms)165/2026/H&FWD).",
+      "allOf": [
+        "physics",
+        "chemistry",
+        "biology"
+      ],
+      "anyOf": []
+    },
+    "appliesTo": "Kerala University of Health Sciences (KUHS) / LBS Centre: Bachelor of Medical Laboratory Science (B.MLS)",
+    "quote": "Candidates should have passed Physics Chemistry and Biology.",
+    "source": "https://lbscentre.in/nursingparam2026/downloads/tutorial.pdf",
+    "fetchedOn": "2026-11-01",
+    "cycle": "2026-27",
+    "variesByInstitution": false,
+    "institutions": [
+      {
+        "name": "Kerala University of Health Sciences (KUHS) / LBS Centre",
+        "programme": "Bachelor of Medical Laboratory Science (B.MLS, earlier B.Sc MLT)",
+        "requiredSubjects": {
+          "rule": "Higher Secondary Examination with Physics, Chemistry and Biology passed.",
+          "allOf": [
+            "physics",
+            "chemistry",
+            "biology"
+          ],
+          "anyOf": []
+        },
+        "rule": "Higher Secondary Examination with Physics, Chemistry and Biology passed.",
+        "source": "https://lbscentre.in/nursingparam2026/downloads/tutorial.pdf",
+        "fetchedOn": "2026-11-01",
+        "cycle": "2026-27",
+        "quote": "Candidates should have passed Physics Chemistry and Biology.",
+        "notes": "G.O.(Ms)165/2026/H&FWD dated 07-07-2026, Clause 6.2.1 B. The earlier 50% aggregate rule was eliminated in this order; English is not listed in the clause. Degree officially renamed from B.Sc MLT to B.MLS."
+      }
+    ],
+    "confidence": "high",
+    "notes": "Strict PCB requirement across Kerala government and self-financing paramedical institutions under G.O.(Ms)165/2026/H&FWD. Degree officially renamed from B.Sc MLT to B.MLS. Only bio_math and bio qualify."
+  },
+  {
+    "courseId": "radiology",
+    "requiredSubjects": {
+      "rule": "Candidates should have passed Physics, Chemistry and Biology (G.O.(Ms)165/2026/H&FWD).",
+      "allOf": [
+        "physics",
+        "chemistry",
+        "biology"
+      ],
+      "anyOf": []
+    },
+    "appliesTo": "KUHS / LBS Centre (Kerala): Bachelor of Medical Radiological and Imaging Technology (B.MRIT)",
+    "quote": "Candidates should have passed Physics Chemistry and Biology.",
+    "source": "https://lbscentre.in/nursingparam2026/downloads/tutorial.pdf",
+    "fetchedOn": "2026-11-01",
+    "cycle": "2026-27",
+    "variesByInstitution": false,
+    "institutions": [
+      {
+        "name": "KUHS / LBS Centre (Kerala)",
+        "programme": "Bachelor of Medical Radiological and Imaging Technology (B.MRIT, earlier B.Sc MRT)",
+        "requiredSubjects": {
+          "rule": "Higher Secondary Examination with Physics, Chemistry and Biology passed.",
+          "allOf": [
+            "physics",
+            "chemistry",
+            "biology"
+          ],
+          "anyOf": []
+        },
+        "rule": "Higher Secondary Examination with Physics, Chemistry and Biology passed.",
+        "source": "https://lbscentre.in/nursingparam2026/downloads/tutorial.pdf",
+        "fetchedOn": "2026-11-01",
+        "cycle": "2026-27",
+        "quote": "Candidates should have passed Physics Chemistry and Biology.",
+        "notes": "G.O.(Ms)165/2026/H&FWD dated 07-07-2026, Clause 6.2.1 B. Biology mandatory; earlier 50% aggregate eliminated. Degree officially renamed from B.Sc MRT to B.MRIT."
+      },
+      {
+        "name": "All India Institute of Medical Sciences (AIIMS, New Delhi)",
+        "programme": "B.Sc. Medical Technology in Radiography",
+        "requiredSubjects": {
+          "rule": "Unconfirmed for 2026 cycle.",
+          "allOf": [],
+          "anyOf": []
+        },
+        "rule": "Unconfirmed for 2026 cycle; earlier 2004 guideline permitted Mathematics, but current 2026 prospectus text is unverified.",
+        "source": "https://aiimsexams.ac.in/",
+        "fetchedOn": "2026-11-01",
+        "cycle": "2026",
+        "quote": null,
+        "notes": "Current 2026 AIIMS paramedical prospectus could not be verified verbatim for Mathematics eligibility. cs_math Partly dropped per coordinator decision."
+      }
+    ],
+    "confidence": "high",
+    "notes": "In Kerala, centralised allotment under G.O.(Ms)165/2026/H&FWD requires PCB. National AIIMS Mathematics option is unconfirmed for 2026; therefore cs_math is not eligible."
+  },
+  {
+    "courseId": "itep",
+    "requiredSubjects": {
+      "rule": "Passed Class 12 / 10+2 examination securing minimum 50% marks in aggregate. The NCET Eligibility PDF names no stream restriction.",
+      "allOf": [],
+      "anyOf": []
+    },
+    "appliesTo": "National Council for Teacher Education (NCTE) / NTA NCET: Integrated Teacher Education Programme (4-Year Dual Major)",
+    "quote": "Passed class 12 Board examination (10+2) or its equivalent examination securing minimum of 50% marks in aggregate from a recognized Board/Council.",
+    "source": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/202603101597501371.pdf",
+    "fetchedOn": "2026-11-01",
+    "cycle": "2026-27",
+    "variesByInstitution": true,
+    "institutions": [
+      {
+        "name": "National Testing Agency / NCTE",
+        "programme": "ITEP (Four-Year Dual Major: B.Sc. B.Ed. / B.A. B.Ed. / B.Com. B.Ed.)",
+        "requiredSubjects": {
+          "rule": "Passed Class 12 Board examination (10+2) with minimum 50% aggregate marks (per the NCET Eligibility PDF).",
+          "allOf": [],
+          "anyOf": []
+        },
+        "rule": "Passed Class 12 Board examination (10+2) with minimum 50% aggregate marks (per the NCET Eligibility PDF).",
+        "source": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/202603101597501371.pdf",
+        "fetchedOn": "2026-11-01",
+        "cycle": "2026-27",
+        "quote": "Passed class 12 Board examination (10+2) or its equivalent examination securing minimum of 50% marks in aggregate from a recognized Board/Council.",
+        "notes": "NCET Information Bulletin. Central entrance test across all 4-year ITEP tracks. The NCET Eligibility PDF names no stream restriction for the programmes."
+      },
+      {
+        "name": "National Institute of Technology Calicut",
+        "programme": "4-Year ITEP B.Sc. B.Ed.",
+        "requiredSubjects": {
+          "rule": "Offers B.Sc. B.Ed. (Secondary Stage). Specific science-only quota rule not published in a verified 2026 document.",
+          "allOf": [],
+          "anyOf": []
+        },
+        "rule": "NIT Calicut offers 4-year ITEP B.Sc. B.Ed. with Physics, Chemistry, and Mathematics majors. Stream restriction claim beyond offering B.Sc. B.Ed. is unconfirmed.",
+        "source": "https://nitc.ac.in/",
+        "fetchedOn": "2026-11-01",
+        "cycle": "2026-27",
+        "quote": null,
+        "notes": "NIT Calicut offers only B.Sc. B.Ed. Dual-major track (Science/Maths). Specific 10+2 science-stream quota rule not published in a verified 2026 standalone document; recorded as unconfirmed (null) per coordinator direction."
+      }
+    ],
+    "confidence": "high",
+    "notes": "ITEP encompasses B.Sc. B.Ed., B.A. B.Ed., and B.Com. B.Ed. The NCET Eligibility PDF sets 10+2 with minimum 50% aggregate and names no stream restriction; which stream suits which track is not stated in an official 2026 document and is left unconfirmed (null)."
+  }
+]

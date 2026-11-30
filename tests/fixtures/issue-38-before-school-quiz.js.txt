@@ -1,0 +1,229 @@
+/* Same-origin school journey; server-owned Personalised section and scoring. */
+(function () {
+  'use strict';
+  const main = document.getElementById('quizMain');
+  const escapeHtml = SchoolText.escapeHtml;
+  const state = { school: null, grade: null, group: null, session: null, key: null, fields: [], questions: [], written: {}, drafts: {}, plans: null, districtReasked: false, pendingSection: null, sectionAnswers: {}, sectionDrafts: {}, sectionWritten: {}, reasoned: null };
+  const ask = "Ask your teacher for your school's link to start Skill Compass.";
+  function show(title, html, step) {
+    main.removeAttribute('aria-busy');
+    main.innerHTML = (step ? `<p class="step">${escapeHtml(step)}</p>` : '') + `<h1>${escapeHtml(title)}</h1>` + html;
+    main.focus(); window.scrollTo(0, 0);
+  }
+  function button(id, text, secondary = false) {
+    return `<button type="button" id="${id}"${secondary ? ' class="secondary"' : ''}>${escapeHtml(text)}</button>`;
+  }
+  function welcome() {
+    show('Find a course that fits you', `<p class="welcome-copy">Skill Compass helps you find undergraduate courses that fit how you think and what you enjoy.</p><section class="landing-steps" aria-labelledby="howItWorks"><h2 id="howItWorks">How it works</h2><ol><li><h3>Tell us what you enjoy</h3><p>Choose your subject group and rate everyday activities.</p></li><li><h3>Explore your choices</h3><p>Answer choice questions and write what matters to you.</p></li><li><h3>Find courses to explore</h3><p>See your matches, official course links and a Report ID.</p></li></ol></section><p class="landing-privacy">We don't ask for your name, phone number or email. Your answers are saved anonymously with your school and a Report ID so we can improve the questions.${SkillCompassAiMode.resolve(globalThis.SkillCompassConfig?.aiMode) === 'ai' ? ' An AI helps write your questions and your note. It never sees who you are.' : ''}</p><div class="actions">${button('start', 'Start')}</div>`);
+    document.getElementById('start').onclick = init;
+  }
+  function grade() {
+    show('Which class are you in?', `<div class="options">${button('class11', 'Class 11')}${button('class12', 'Class 12')}</div>${button('back', 'Back', true)}`, 'Getting started');
+    for (const value of [11, 12]) document.getElementById('class' + value).onclick = () => { state.grade = value; groups(); };
+    document.getElementById('back').onclick = welcome;
+  }
+  function groups() {
+    show('Which subjects do you study?', `<div class="options">${CATALOG.SUBJECT_GROUPS.map(g => `<button type="button" data-group="${escapeHtml(g.id)}">${escapeHtml(g.label)}</button>`).join('')}</div>${button('back', 'Back', true)}`, 'Subject group');
+    main.querySelectorAll('[data-group]').forEach(b => { b.onclick = () => {
+      if (state.group !== b.dataset.group) { state.group = b.dataset.group; state.session = Scoring.createSession(state.group); state.written = {}; state.drafts = {}; }
+      activities();
+    }; });
+    document.getElementById('back').onclick = grade;
+  }
+  function answer(name, value, text, checked) {
+    return `<label class="answer"><input type="radio" name="${escapeHtml(name)}" value="${escapeHtml(value)}"${checked ? ' checked' : ''}>${escapeHtml(text)}</label>`;
+  }
+  function activities() {
+    show('What do you enjoy doing?', `<p>There are no right or wrong answers. Choose how much each activity appeals to you.</p><form id="ratings">${state.session.activities().map((id, i) => {
+      const activity = CATALOG.activities[id];
+      return `<fieldset><legend>${i + 1}. ${escapeHtml(activity.label)}</legend><div class="rating-options">${CATALOG.ACTIVITY_SCALE.map(o => answer(id, o.v, o.label, state.session.ratings()[id] === o.v)).join('')}</div></fieldset>`;
+    }).join('')}<p class="error" id="formError" role="alert"></p><div class="actions">${button('back', 'Back', true)}<button type="submit">Continue</button></div></form>`, 'Activity ratings');
+    document.getElementById('back').onclick = groups;
+    document.getElementById('ratings').onsubmit = event => {
+      event.preventDefault();
+      const data = new FormData(event.target);
+      if (state.session.activities().some(id => !data.has(id))) {
+        document.getElementById('formError').textContent = 'Please choose an answer for each activity.'; return;
+      }
+      for (const id of state.session.activities()) state.session.rate(id, Number(data.get(id)));
+      state.session.clearAnswers();
+      state.written = {}; state.drafts = {};
+      state.pendingSection?.cancel(); state.pendingSection = null;
+      state.session.pickField(null);
+      const info = state.session.nextQuestions();
+      if (info.needsPicker) pickField(info); else { state.session.pickField(null); state.fields = info.fields; choices(); }
+    };
+  }
+  function pickField(info) {
+    show('Which field would you like to explore?', `<p>Your answers point to several fields. Choose one to explore first.</p><div class="options">${info.pickerOptions.map(f => `<button type="button" data-field="${escapeHtml(f.id)}">${escapeHtml(f.text)}</button>`).join('')}</div>${button('back', 'Back', true)}`, 'Choice questions');
+    main.querySelectorAll('[data-field]').forEach(b => { b.onclick = () => {
+      state.session.pickField(b.dataset.field); state.fields = [b.dataset.field]; choices();
+    }; });
+    document.getElementById('back').onclick = activities;
+  }
+  function choices() {
+    state.questions = state.fields.flatMap(field => state.session.questions(field));
+    show('Which sounds more like you?', `<form id="choices">${state.questions.map((q, i) => `<fieldset><legend>${i + 1}. ${escapeHtml(q.question)}</legend>${SchoolWritten.choiceMarkup(q, state.session.answerFor(q.id), escapeHtml)}${SchoolWritten.markup(q.id, state.drafts[q.id], (state.session.answerFor(q.id) || []).includes('other'), escapeHtml)}</fieldset>`).join('')}<p class="error" id="formError" role="alert"></p><div class="actions">${button('back', 'Back', true)}<button type="submit">Continue</button></div></form>`, 'Choice questions');
+    SchoolWritten.bind(document.getElementById('choices'), state.drafts);
+    document.getElementById('back').onclick = activities;
+    let preparing = false;
+    document.getElementById('choices').onsubmit = async event => {
+      event.preventDefault(); const data = new FormData(event.target);
+      if (preparing) return;
+      if (state.questions.some(q => !data.has(q.id))) { document.getElementById('formError').textContent = 'Please choose an answer for each question.'; return; }
+      const written = SchoolWritten.read(event.target);
+      if (!written) return;
+      state.written = written;
+      for (const q of state.questions) state.session.answer(q.id, data.getAll(q.id));
+      const fixed = { grade: state.grade, subject_group: state.group, school_code: state.school,
+        ratings: state.session.ratings(), answers: state.session.answers(), written: state.written };
+      if (state.pendingSection?.snapshot !== JSON.stringify(fixed)) {
+        state.pendingSection?.cancel();
+        preparing = true;
+        const enabled = [...event.target.elements].filter(input => !input.disabled);
+        enabled.forEach(input => { input.disabled = true; });
+        const status = document.createElement('p'); status.setAttribute('role', 'status');
+        status.textContent = 'Picking questions that fit you\u2026'; event.target.append(status);
+        try { state.pendingSection = await SchoolSection.prepare(fixed); }
+        catch {
+          status.remove(); enabled.forEach(input => { input.disabled = false; }); preparing = false;
+          document.getElementById('formError').textContent = 'Your questions could not be loaded. Please check the school network with your teacher and try again.';
+          return;
+        }
+        state.sectionAnswers = {}; state.sectionDrafts = {}; state.sectionWritten = {}; state.reasoned = null;
+      }
+      plans();
+    };
+  }
+  function plans() { SchoolPlanScreen.mount(state, show, button, choices, openSection); }
+  async function openSection() {
+    const attempt = state.pendingSection;
+    let current = attempt.selected;
+    if (!attempt.settled) {
+      show('A few more questions for you', `<p id="sectionLoading" role="status" aria-live="polite">Reading your answers\u2026</p>${button('back', 'Back', true)}`, 'Personalised section');
+      const lines = ['Reading your answers\u2026', 'Picking questions that fit you\u2026', 'Almost there. Good answers take a moment.'];
+      let line = 0;
+      const timer = setInterval(() => { const status = document.getElementById('sectionLoading'); if (status) status.textContent = lines[++line % lines.length]; }, 4000);
+      document.getElementById('back').onclick = () => { clearInterval(timer); plans(); };
+      current = await attempt.ready;
+      clearInterval(timer);
+      if (!document.getElementById('sectionLoading') || state.pendingSection !== attempt) return;
+    }
+    if (!current) {
+      show('Your questions could not be loaded', `<p>Please check the school network with your teacher and try again. Your earlier answers are still here.</p>${button('retrySection', 'Try again')}${button('back', 'Back', true)}`);
+      document.getElementById('back').onclick = plans;
+      document.getElementById('retrySection').onclick = async () => {
+        attempt.cancel();
+        state.pendingSection = await SchoolSection.prepare({ grade: state.grade, subject_group: state.group,
+          school_code: state.school, ratings: state.session.ratings(), answers: state.session.answers(), written: state.written });
+        await openSection();
+      };
+      return;
+    }
+    SchoolPersonalised.mount(state, current.section, show, button, plans, async () => {
+      if (current.ai_session_id) {
+        try { state.reasoned = await SchoolSection.reason(current.ai_session_id, state.sectionAnswers, state.sectionWritten); }
+        catch {
+          // Never mix answers from a generated section with a different bank set.
+          const bank = await attempt.bank;
+          attempt.selected = bank;
+          const ids = new Set(bank?.section.questions.map(q => q.id) || []);
+          if (bank) state.sectionDrafts = Object.fromEntries(Object.entries(state.sectionDrafts).filter(([id]) => ids.has(id)));
+          state.sectionAnswers = {}; state.sectionWritten = {};
+          await openSection(); return;
+        }
+      }
+      await results();
+    });
+  }
+  async function results() {
+    const ranking = state.reasoned?.ranking || state.session.result().slice(0, 3);
+    show(SchoolReport.title, SchoolReport.base({ ranking }), 'Your results');
+    state.key ||= crypto.randomUUID();
+    const body = { school_code: state.school, submission_key: state.key, source: 'real', grade: state.grade,
+      stream_group: state.group, quiz_version: String(CATALOG.QUIZ_VERSION), question_set_id: 'fixed-v2', written: state.written, plans: state.plans,
+      answers: { activities: state.session.ratings(), tie_answers: state.session.answers(), field_pick: state.session.fieldPick() } };
+    if (state.reasoned) body.ai_session_id = state.pendingSection.selected.ai_session_id;
+    else Object.assign(body, { section: 'client_fallback', section_answers: state.sectionAnswers, section_written: state.sectionWritten });
+    // Start the durable write before optional report UI. Fallback adds zero,
+    // so the deterministic Courses and template can be shown immediately.
+    function renderReport(result) {
+      // Never replace the Courses already shown. A malformed acknowledgement
+      // cannot introduce unknown catalog IDs or a different ranking.
+      const returned = result?.ranking;
+      if (returned && (!Array.isArray(returned) || returned.length !== 3 || returned.some((r, i) =>
+        !CATALOG.courses[r.id] || !Number.isFinite(r.pct) || r.id !== ranking[i].id || r.pct !== ranking[i].pct))) result = null;
+      main.querySelectorAll('.course-result').forEach((article, i) => {
+        const c = CATALOG.courses[ranking[i].id];
+        article.innerHTML = `<h2>${i + 1}. ${escapeHtml(c.name)}</h2><p>Match score: ${escapeHtml(ranking[i].pct)}%</p><p>${escapeHtml(c.blurb || '')}</p>`;
+      });
+      // A recovered local save supplies authoritative Courses/note. Rebuild only
+      // optional details; neither a render failure nor its retry affects the write.
+      main.querySelectorAll('#counsellorNote, #choiceAnswers, #nextSteps, #feedbackCard, .report-actions, #reportDate, #reportError').forEach(node => node.remove());
+      try { window.SchoolReport.mount({ ranking, ratings: state.session.ratings(), note: result?.note,
+        choiceQuestions: [...state.questions, ...(state.pendingSection?.selected?.section.questions || [])],
+        choiceAnswers: { ...state.session.answers(), ...state.sectionAnswers },
+        quotes: result?.pick ? [result.pick] : [] }); }
+      catch {
+        const warning = document.createElement('p');
+        warning.id = 'reportError'; warning.setAttribute('role', 'status');
+        warning.textContent = 'Some report details could not be shown. Show your Report ID to your teacher if you need help printing.';
+        main.append(warning);
+      }
+    }
+    const saving = saveResult(JSON.stringify(body), result => renderReport(state.reasoned || result));
+    renderReport(state.reasoned);
+    await saving;
+  }
+  async function saveResult(body, onSaved) {
+    document.getElementById('retrySave')?.remove();
+    const report = document.getElementById('reportId'), status = document.getElementById('saveStatus');
+    report.textContent = 'Saving your answers…';
+    status.textContent = 'Keep this screen open while your answers are saved.';
+    status.classList.remove('error');
+    for (let attempt = 0; attempt < 3; attempt++) {
+      let delay = 1000 * (2 ** attempt);
+      try {
+        const response = await fetch('/.netlify/functions/submit', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body, signal: AbortSignal.timeout(10000) });
+        if (!response.ok) {
+          if (response.status === 429) {
+            const retryAfter = response.headers.get('Retry-After');
+            const seconds = retryAfter === null ? NaN : Number(retryAfter);
+            const wait = Number.isFinite(seconds) ? seconds * 1000 : Date.parse(retryAfter) - Date.now();
+            if (Number.isFinite(wait)) delay = Math.max(delay, wait);
+            status.textContent = 'The school network is busy. We will try saving again shortly. Keep this screen open.';
+          } else if (response.status < 500) break;
+          throw new Error('Save unavailable');
+        }
+        const saved = await response.json();
+        if (!/^[0-9]{4}-[1-9][0-9]{2}$/.test(saved.report_id)) throw new Error('Invalid save acknowledgement');
+        document.getElementById('reportId').textContent = saved.report_id;
+        document.getElementById('saveStatus').textContent = 'Tell your teacher this number if you want your report printed later.';
+        try { onSaved?.(saved); window.SchoolReport?.saved(saved.report_id); } catch { /* Optional report UI cannot turn a durable save into a retry. */ }
+        return saved;
+      } catch { if (attempt < 2) await new Promise(resolve => setTimeout(resolve, Math.min(delay, 2147483647))); }
+    }
+    document.getElementById('reportId').textContent = 'Answers not saved';
+    document.getElementById('saveStatus').textContent = 'Your answers could not be saved. Please show this screen to your teacher.';
+    document.getElementById('saveStatus').classList.add('error');
+    status.insertAdjacentHTML('afterend', button('retrySave', 'Try again'));
+    document.getElementById('retrySave').onclick = () => saveResult(body, onSaved);
+  }
+  async function init() {
+    if (state.school) { grade(); return; }
+    const start = document.getElementById('start');
+    start.disabled = true; start.textContent = 'Checking your link…';
+    const params = new URLSearchParams(location.search);
+    const codes = params.getAll('s'), code = codes.length === 0 ? '100' : codes[0];
+    if (codes.length > 1 || !SchoolContract.schoolCodePattern.test(code || '')) { show(ask, ''); return; }
+    try {
+      const response = await fetch('/.netlify/functions/school?s=' + encodeURIComponent(code), { signal: AbortSignal.timeout(10000) });
+      if (!response.ok) throw new Error('School unavailable');
+      const school = await response.json();
+      if (school.active !== true) throw new Error('School unavailable');
+      state.school = code; grade();
+    } catch { show(ask, ''); }
+  }
+  welcome();
+}());

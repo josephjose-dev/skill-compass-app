@@ -1,0 +1,296 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #253247;
+  background: #f5f6f8;
+  --brand: #92210f;
+  --line: #cbd1da;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+header,
+main,
+footer {
+  max-width: 1440px;
+  margin: auto;
+  padding: 24px 32px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+}
+header span {
+  margin-left: 16px;
+  color: #536077;
+}
+header strong {
+  font-size: 1.2rem;
+}
+h1 {
+  font-size: 2rem;
+  letter-spacing: -0.04em;
+  margin: 8px 0 20px;
+}
+h2 {
+  font-size: 1.25rem;
+}
+p {
+  line-height: 1.55;
+  max-width: 75ch;
+}
+.eyebrow {
+  color: var(--brand);
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 0;
+}
+.signin {
+  max-width: 480px;
+  background: white;
+  border-top: 4px solid var(--brand);
+  padding: 28px;
+  margin: 36px auto;
+}
+form {
+  display: grid;
+  gap: 12px;
+  margin: 24px 0;
+}
+label {
+  font-weight: 600;
+}
+input:not([type='checkbox']) {
+  width: 100%;
+  font: inherit;
+  padding: 12px;
+  border: 1px solid #7c8797;
+  border-radius: 4px;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+  padding: 12px 18px;
+  min-height: 44px;
+  color: white;
+  background: var(--brand);
+  border: 1px solid var(--brand);
+  border-radius: 4px;
+  font-weight: 600;
+}
+button:hover {
+  background: #731b0c;
+}
+button:active {
+  transform: translateY(1px);
+}
+button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+.secondary {
+  background: white;
+  color: #253247;
+  border-color: #7c8797;
+}
+.secondary:hover {
+  background: #e9edf2;
+}
+:focus-visible {
+  outline: 3px solid #174f93;
+  outline-offset: 3px;
+}
+.toolbar {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.toolbar > div {
+  margin-right: auto;
+}
+.toggle {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  min-height: 44px;
+}
+input[type='checkbox'] {
+  width: 22px;
+  height: 22px;
+  accent-color: var(--brand);
+}
+#test-banner {
+  background: #fff0ca;
+  color: #653d00;
+  border-left: 4px solid #906000;
+  font-weight: 700;
+  padding: 12px;
+}
+#spend {
+  font-weight: 700;
+}
+#message {
+  color: var(--brand);
+}
+.table-scroll {
+  overflow-x: auto;
+  background: white;
+  border: 1px solid var(--line);
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+caption {
+  text-align: left;
+  padding: 16px;
+  font-weight: 700;
+}
+th {
+  text-align: left;
+  font-size: 0.85rem;
+  background: #e9edf2;
+}
+th,
+td {
+  padding: 14px 16px;
+  border-top: 1px solid var(--line);
+}
+td:not(:first-child) {
+  font-variant-numeric: tabular-nums;
+}
+#breakdowns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+#breakdowns section {
+  background: white;
+  padding: 20px;
+  border-top: 3px solid var(--brand);
+  overflow-wrap: anywhere;
+}
+dl {
+  margin: 0;
+}
+dt {
+  font-weight: 600;
+  margin-top: 18px;
+}
+dd {
+  margin: 6px 0;
+  line-height: 1.6;
+}
+#qr {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  background: white;
+}
+#secret {
+  display: block;
+  overflow-wrap: anywhere;
+  font-size: 1.1rem;
+  user-select: all;
+  padding: 12px;
+  background: #eef1f5;
+}
+footer {
+  color: #536077;
+  font-size: 0.85rem;
+  border-top: 1px solid var(--line);
+}
+.skip {
+  position: absolute;
+  left: 16px;
+  top: -100px;
+}
+.skip:focus {
+  top: 12px;
+  background: white;
+  padding: 12px;
+  z-index: 2;
+}
+[hidden] {
+  display: none !important;
+}
+@media (max-width: 600px) {
+  header,
+  main,
+  footer {
+    padding: 20px 16px;
+  }
+  .signin {
+    padding: 20px;
+    margin: 16px 0;
+  }
+  .toolbar {
+    gap: 12px;
+  }
+  h1 {
+    font-size: 1.8rem;
+  }
+  th,
+  td {
+    padding: 12px;
+  }
+  #breakdowns {
+    gap: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  button:active {
+    transform: none;
+  }
+}
+/* Dense institutional Responses views; native controls and no new dependencies. */
+select {
+  width: 100%; min-height: 44px; font: inherit; padding: 12px;
+  color: #253247; background: white; border: 1px solid #7c8797; border-radius: 4px;
+}
+#admin-nav { padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+#admin-nav [aria-current] { border-color: var(--brand); color: var(--brand); }
+.filter-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px; }
+.filter-grid label, .report-search label { display: block; margin-bottom: 8px; }
+.filter-actions, .pagination { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
+.pagination { margin-top: 16px; }
+.report-search { grid-template-columns: minmax(0, 320px) auto; align-items: end; justify-content: start; }
+.row-link { background: transparent; color: var(--brand); border: 0; text-decoration: underline; }
+.row-link:hover { background: #f8edea; }
+#journey { overflow-wrap: anywhere; }
+#journey section { padding: 20px 0; border-top: 1px solid var(--line); }
+#journey h2 { margin: 0 0 16px; }
+#journey dd { white-space: pre-wrap; }
+@media (max-width: 600px) {
+  .report-search { grid-template-columns: minmax(0, 1fr); }
+  #admin-nav { gap: 12px; }
+}
+/* The take-home renderer is screen-hidden and is the only content printed. */
+#admin-report { display: none; }
+@media print {
+  body { background: white; }
+  body > header, body > footer, .skip, #main > :not(#admin-report) { display: none !important; }
+  #main { max-width: none; padding: 0; }
+  #admin-report:not([hidden]) { display: block !important; }
+}
+#journey dl { display: grid; grid-template-columns: minmax(120px, 210px) minmax(0, 1fr); gap: 12px 20px; }
+#journey :is(dt, dd, dd > p) { margin: 0; }
+#journey dd dl { grid-template-columns: minmax(100px, 170px) minmax(0, 1fr); }
+#journey section { max-width: 1100px; }
+#journey ol { margin: 0; padding-left: 24px; }
+#journey li { margin-bottom: 16px; }
+@media (max-width: 600px) {
+  #journey dl, #journey dd dl { display: block; }
+  #journey dt { margin-top: 12px; }
+  #journey dd { margin: 6px 0; }
+}
+@media print { html { background: white; } }

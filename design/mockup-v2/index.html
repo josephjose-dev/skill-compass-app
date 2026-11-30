@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skill Compass — Design Mockup v2</title>
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:"Jost";src:url("fonts/jost-var.woff2") format("woff2");font-weight:300 600;font-display:swap}
+:root{
+  --ink:#0F1B26; --navy:#182F41; --navy-hover:#0F2231; --blue:#0A5FA8; --maroon:#92210F;
+  --muted:#5B6573; --line:#E2E6EB; --bg:#FFFFFF; --tint:#F3F6FA; --green:#2F6B34; --green-tint:#EAF3EA;
+  --amber:#8A5A00; --amber-tint:#FFF4DC; --radius:8px; --max:1200px;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:"Jost",system-ui,sans-serif;font-weight:400;color:var(--ink);background:var(--bg);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--blue)} img{max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+
+/* Demo strip (required by HANDOFF-03) — quiet, sticky */
+.demo{position:sticky;top:0;z-index:50;background:#FBF1EE;color:var(--maroon);font-size:14px;text-align:center;padding:6px 16px;border-bottom:1px solid #F1D9D2}
+
+/* Mockup switcher (design-review only) */
+.switch{display:flex;gap:8px;justify-content:center;padding:10px;background:#111;position:sticky;top:31px;z-index:49}
+.switch button{font:inherit;font-size:14px;background:#2a2a2a;color:#ddd;border:0;border-radius:6px;padding:6px 14px;cursor:pointer}
+.switch button[aria-pressed="true"]{background:#fff;color:#111}
+
+/* Nav */
+nav.top{border-bottom:1px solid var(--line);background:#fff}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:88px;gap:24px}
+.logo{height:52px;width:auto;display:block}
+.links{display:flex;gap:36px;font-size:17px}
+.links a{color:var(--ink);text-decoration:none}.links a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:56px;padding:0 30px;border-radius:var(--radius);font:inherit;font-size:18px;text-decoration:none;cursor:pointer;transition:background .15s,border-color .15s}
+.btn-primary{background:var(--navy);color:#fff;border:1px solid var(--navy)}.btn-primary:hover{background:var(--navy-hover)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid #C6CDD5}.btn-ghost:hover{border-color:var(--ink)}
+.btn-sm{height:48px;padding:0 24px;font-size:17px}
+
+/* Hero */
+.hero{background:var(--tint);position:relative;overflow:hidden}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding-top:96px;padding-bottom:104px}
+.eyebrow{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--maroon);margin:0 0 20px;font-weight:500}
+h1{text-wrap:balance;font-weight:400;font-size:clamp(44px,5.6vw,78px);line-height:1.04;letter-spacing:-.025em;margin:0 0 28px}
+.lede{font-size:21px;font-weight:300;color:var(--muted);max-width:30ch;margin:0 0 40px;line-height:1.5}
+.ctas{display:flex;gap:16px;flex-wrap:wrap}
+.note{font-size:15px;color:var(--muted);margin-top:22px;display:flex;align-items:center;gap:8px}
+
+/* Product preview (sample result) */
+.preview{position:relative;background:#fff;border:1px solid var(--line);border-radius:6px;padding:32px 36px;color:var(--ink);box-shadow:0 1px 0 var(--line),0 12px 28px -18px rgba(15,27,38,.25)}
+.sheet-head{display:flex;align-items:center;gap:16px;border-bottom:2px solid var(--navy);padding-bottom:16px;margin-bottom:20px}.sheet-head img{height:44px}.sheet-head div{font-size:14px;color:var(--muted);line-height:1.4}.sheet-head b{display:block;color:var(--ink);font-weight:500;font-size:17px}
+.sheet-sub{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin-bottom:6px}
+.preview .tag{position:absolute;top:-12px;right:20px;font-size:12px;background:var(--amber-tint);color:var(--amber);padding:3px 10px;border-radius:4px;letter-spacing:.04em}
+.chip{background:rgba(255,255,255,.92);color:var(--ink);border-radius:14px;padding:14px 18px;display:flex;align-items:center;gap:14px;box-shadow:0 10px 30px -12px rgba(0,0,0,.4);max-width:300px}
+.chip .ic{width:40px;height:40px;border-radius:50%;background:var(--navy);display:grid;place-items:center;flex:none}
+.mini{background:#fff;color:var(--ink);border-radius:16px;padding:22px 22px 18px;margin:26px 0 0 auto;max-width:360px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.mini h4{margin:0 0 14px;font-weight:500;font-size:17px}
+.row{display:grid;grid-template-columns:1fr 130px 44px;gap:12px;align-items:center;font-size:15px;padding:6px 0}
+.track{height:8px;background:#E8ECF1;border-radius:99px;overflow:hidden}.track i{display:block;height:100%;background:var(--navy);border-radius:99px}
+.row.first .track i{background:var(--blue)}
+.pct{text-align:right;font-variant-numeric:tabular-nums}
+
+/* Features */
+.features{padding:112px 0 104px}
+h2{text-wrap:balance;font-weight:400;font-size:clamp(34px,4vw,56px);letter-spacing:-.02em;line-height:1.1;margin:0 0 72px;text-align:center}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:48px}
+.feat svg{width:34px;height:34px;stroke:var(--blue);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:34px}
+.feat h3{font-weight:400;font-size:26px;line-height:1.2;margin:0 0 16px;letter-spacing:-.01em}
+.feat p{margin:0;color:var(--muted);font-weight:300;font-size:17px}
+
+/* Start section */
+.start{border-top:1px solid var(--line);padding:104px 0}
+.start .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px}
+.start h2{text-align:left;margin:0 0 20px}
+label.q{display:block;font-size:17px;margin:0 0 12px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:32px}
+.tile{font:inherit;text-align:left;background:#fff;border:1px solid #CFD6DE;border-radius:12px;padding:22px 20px;cursor:pointer;min-height:112px;display:flex;flex-direction:column;justify-content:space-between;transition:border-color .15s,box-shadow .15s}
+.tile:hover{border-color:var(--ink)}
+.tile b{font-weight:500;font-size:20px}.tile span{color:var(--muted);font-size:15px}
+.tile[aria-checked="true"]{border:2px solid var(--navy);box-shadow:0 0 0 4px #E6EDF4;padding:21px 19px}
+select{font:inherit;font-size:17px;height:52px;border:1px solid #CFD6DE;border-radius:var(--radius);padding:0 14px;background:#fff;min-width:300px;color:var(--ink)}
+.hint{font-size:15px;color:var(--muted);margin:10px 0 36px}
+
+/* Quiz */
+.screen{display:none}.screen.on{display:block}
+.quiz{padding:72px 0 104px}.quiz .wrap{max-width:880px}
+.steps{display:flex;gap:8px;margin-bottom:14px}.steps i{flex:1;height:4px;border-radius:99px;background:#E2E6EB}.steps i.done{background:var(--navy)}
+.stepl{font-size:15px;color:var(--muted);margin-bottom:48px}
+.quiz h2{text-align:left;margin:0 0 12px;font-size:clamp(32px,3.6vw,48px)}
+.quiz .lede{max-width:52ch;margin-bottom:48px}
+.item{padding:26px 0;border-top:1px solid var(--line)}
+.item p{margin:0 0 16px;font-size:20px}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #CFD6DE;border-radius:var(--radius);overflow:hidden}
+.seg button{font:inherit;font-size:16px;background:#fff;border:0;border-left:1px solid #CFD6DE;height:52px;cursor:pointer;color:var(--ink)}
+.seg button:first-child{border-left:0}.seg button:hover{background:var(--tint)}
+.seg button[aria-checked="true"]{background:var(--navy);color:#fff}
+.qnav{display:flex;justify-content:space-between;margin-top:48px}
+
+/* Results */
+.results{padding:72px 0 104px;background:var(--tint)}
+.res-hero{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:end;margin-bottom:56px}
+.res-hero .big{font-size:clamp(64px,8vw,120px);font-weight:300;letter-spacing:-.04em;line-height:1}
+.res-hero h2{text-align:left;margin:8px 0 18px}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:15px;padding:6px 12px;border-radius:99px}
+.badge.good{background:var(--green-tint);color:var(--green)}.badge.warn{background:var(--amber-tint);color:var(--amber)}
+.cols{display:grid;grid-template-columns:1.3fr 1fr;gap:28px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:32px}
+.panel h3{font-weight:400;font-size:24px;margin:0 0 20px}
+.panel .row{grid-template-columns:1fr 160px 48px;font-size:17px;padding:10px 0;border-top:1px solid var(--line)}
+.panel .row:first-of-type{border-top:0}
+ul.plain{list-style:none;padding:0;margin:0}ul.plain li{padding:10px 0;border-top:1px solid var(--line);font-size:17px}ul.plain li:first-child{border-top:0}
+.small{font-size:14px;color:var(--muted)}
+.bvm{border:1px solid var(--line);border-radius:16px;background:#fff;overflow:hidden}
+.bvm header{display:flex;align-items:center;gap:14px;padding:18px 24px;border-bottom:1px solid var(--line)}
+.bvm header img{height:34px}.bvm .body{padding:24px}
+.bvm dl{display:grid;grid-template-columns:130px 1fr;gap:10px 16px;margin:0 0 18px;font-size:16px}.bvm dt{color:var(--muted)}.bvm dd{margin:0}
+.ai{border-left:3px solid var(--maroon);background:#fff;border-radius:0 16px 16px 0;padding:26px 28px;margin-top:28px}
+.ai .meta{font-size:14px;color:var(--muted);margin-top:14px}
+
+footer{border-top:1px solid var(--line);padding:40px 0;color:var(--muted);font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+
+@media (max-width:960px){
+  .hero .wrap,.start .wrap,.res-hero,.cols{grid-template-columns:1fr}.grid4{grid-template-columns:1fr 1fr}.links{display:none}
+  .hero .wrap{padding-top:64px;padding-bottom:72px}.preview{min-height:380px}
+}
+@media (max-width:600px){
+  .wrap{padding:0 20px}.grid4,.tiles{grid-template-columns:1fr}nav.top .wrap{height:72px}.logo{height:40px}
+  nav.top .btn{display:none}.seg{grid-template-columns:1fr 1fr}.seg button:nth-child(3){border-left:0}.seg button:nth-child(n+3){border-top:1px solid #CFD6DE}
+  select{min-width:0;width:100%}.row,.panel .row{grid-template-columns:1fr 90px 40px}.bvm dl{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="demo" role="note">Demo version for review — not yet open to students. Please use made-up details.</div>
+<div class="switch" role="group" aria-label="Mockup screens (design review only)">
+  <button aria-pressed="true" data-s="landing">1 · Landing</button>
+  <button aria-pressed="false" data-s="quiz">2 · Quiz step</button>
+  <button aria-pressed="false" data-s="results">3 · Results</button>
+</div>
+
+<nav class="top" aria-label="Main">
+  <div class="wrap">
+    <a href="#"><img class="logo" src="bvm-logo.png" alt="Bishop Vayalil Memorial Holy Cross College"></a>
+    <div class="links"><a href="#how">How it works</a><a href="#">Courses</a><a href="#">For parents</a><a href="https://bvmcollege.com/">About BVM</a></div>
+    <a class="btn btn-primary btn-sm" href="#start">Take the Skill Compass</a>
+  </div>
+</nav>
+
+<!-- ============ 1. LANDING ============ -->
+<main id="landing" class="screen on">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">A career guide for Plus Two students</p>
+        <h1>Find the degree that fits who you are</h1>
+        <p class="lede">Answer a few honest questions and see which undergraduate degrees suit you, with real colleges and entrance exams across India.</p>
+        <div class="ctas">
+          <a class="btn btn-primary" href="#start">Take the Skill Compass</a>
+          <a class="btn btn-ghost" href="#how">See how it works</a>
+        </div>
+        <p class="note"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Anonymous. We don't ask your name or phone number.</p>
+      </div>
+
+      <div class="preview" aria-label="Sample result sheet">
+        <span class="tag">SAMPLE — NOT A REAL STUDENT</span>
+        <div class="sheet-head"><img src="bvm-logo.png" alt=""><div><b>Skill Compass result sheet</b>Plus Two stream: Science</div></div>
+        <div class="sheet-sub"><span>Degree</span><span>Match</span></div>
+        <div class="row first"><span>BCA — Computer Applications</span><span class="track"><i style="width:86%"></i></span><span class="pct">86%</span></div>
+        <div class="row"><span>AI &amp; Data Science</span><span class="track"><i style="width:81%"></i></span><span class="pct">81%</span></div>
+        <div class="row"><span>Cyber Forensics</span><span class="track"><i style="width:72%"></i></span><span class="pct">72%</span></div>
+        <p class="small" style="margin:18px 0 0;border-top:1px solid var(--line);padding-top:14px">Each match comes with reputed colleges in Kerala and India, entrance exams, and career paths.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="how">
+    <div class="wrap">
+      <h2>Built to help you decide, honestly</h2>
+      <div class="grid4">
+        <div class="feat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M7 9v5c0 1.7 2.2 3 5 3s5-1.3 5-3V9"/></svg>
+          <h3>28 degrees<br>across India</h3>
+          <p>From BCA and B.Com to Nursing, Law, Architecture and Design, not just one college's courses.</p>
+        </div>
+        <div class="feat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-6h6v6"/><path d="M3 21h18"/></svg>
+          <h3>Real colleges<br>and entrance exams</h3>
+          <p>Each match lists reputed colleges in Kerala and nationally, and the exam or admission route.</p>
+        </div>
+        <div class="feat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-3z"/><path d="m9 12 2 2 4-4"/></svg>
+          <h3>Honest,<br>not a sales pitch</h3>
+          <p>BVM Holy Cross College appears only when it actually offers the degree you matched.</p>
+        </div>
+        <div class="feat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+          <h3>Anonymous<br>by design</h3>
+          <p>No name, no phone number, no sign-up. Your answers only improve the tool.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="start" id="start">
+    <div class="wrap">
+      <div>
+        <h2>Start with your Plus Two stream</h2>
+        <p class="lede" style="margin:0">Three short sections follow: what you enjoy, what you're good at, and a few real-life choices.</p>
+      </div>
+      <div>
+        <label class="q" id="streamq">What was your Plus Two stream?</label>
+        <div class="tiles" role="radiogroup" aria-labelledby="streamq">
+          <button class="tile" role="radio" aria-checked="true"><b>Science</b><span>Biology, Maths or Computer</span></button>
+          <button class="tile" role="radio" aria-checked="false"><b>Commerce</b><span>Accountancy, Business</span></button>
+          <button class="tile" role="radio" aria-checked="false"><b>Humanities</b><span>Arts, Social sciences</span></button>
+        </div>
+        <label class="q" for="district">Your district <span class="small">(optional)</span></label>
+        <select id="district"><option>Select district…</option><option>Kottayam</option><option>Ernakulam</option><option>Outside Kerala</option><option>Prefer not to say</option></select>
+        <p class="hint">Used only to see which areas we reach. It never identifies you.</p>
+        <button class="btn btn-primary" data-go="quiz">Begin →</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ 2. QUIZ STEP ============ -->
+<main id="quiz" class="screen quiz">
+  <div class="wrap">
+    <div class="steps" aria-hidden="true"><i class="done"></i><i class="done"></i><i></i><i></i></div>
+    <p class="stepl">Step 2 of 4 · Your skills</p>
+    <h2>What are you good at?</h2>
+    <p class="lede">Be honest. There are no right answers, and nobody sees your individual responses.</p>
+    <div class="item"><p>Logical thinking and structured problem-solving</p>
+      <div class="seg" role="radiogroup" aria-label="Logical thinking"><button role="radio" aria-checked="false">Struggle here</button><button role="radio" aria-checked="false">Basic</button><button role="radio" aria-checked="true">Pretty good</button><button role="radio" aria-checked="false">Very good</button></div></div>
+    <div class="item"><p>Learning to code, or picking up new software quickly</p>
+      <div class="seg" role="radiogroup" aria-label="Coding aptitude"><button role="radio" aria-checked="false">Struggle here</button><button role="radio" aria-checked="false">Basic</button><button role="radio" aria-checked="false">Pretty good</button><button role="radio" aria-checked="true">Very good</button></div></div>
+    <div class="item"><p>Imagination, a good eye, and visual storytelling</p>
+      <div class="seg" role="radiogroup" aria-label="Creativity"><button role="radio" aria-checked="false">Struggle here</button><button role="radio" aria-checked="true">Basic</button><button role="radio" aria-checked="false">Pretty good</button><button role="radio" aria-checked="false">Very good</button></div></div>
+    <div class="qnav"><button class="btn btn-ghost" data-go="landing">← Back</button><button class="btn btn-primary" data-go="results">Continue →</button></div>
+  </div>
+</main>
+
+<!-- ============ 3. RESULTS ============ -->
+<main id="results" class="screen results">
+  <div class="wrap">
+    <div class="res-hero">
+      <div>
+        <p class="eyebrow">Your strongest match</p>
+        <h2 style="font-size:clamp(38px,4.6vw,64px)">BCA — Bachelor of Computer Applications</h2>
+        <span class="badge good"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Strong match</span>
+      </div>
+      <div style="text-align:right"><div class="big">86%</div><p class="small" style="margin:6px 0 0">match with your answers</p></div>
+    </div>
+
+    <div class="cols">
+      <div>
+        <div class="panel">
+          <h3>Your top matches</h3>
+          <div class="row first"><span>BCA — Computer Applications</span><span class="track"><i style="width:86%"></i></span><span class="pct">86%</span></div>
+          <div class="row"><span>B.Sc / B.Tech AI &amp; Data Science</span><span class="track"><i style="width:81%"></i></span><span class="pct">81%</span></div>
+          <div class="row"><span>B.Sc Cyber Forensics</span><span class="track"><i style="width:72%"></i></span><span class="pct">72%</span></div>
+        </div>
+        <div class="ai">
+          <p class="eyebrow" style="margin-bottom:10px">A second opinion · your top two are close</p>
+          <p style="margin:0">Your answers lean toward building apps and websites rather than research, which fits BCA slightly better than AI &amp; Data Science. If you're unsure, try a free beginner Python course this month and notice whether you enjoy building things or analysing data more.</p>
+          <p class="meta">AI-generated · anonymous, no name or number is shared · 3.8 s</p>
+        </div>
+      </div>
+
+      <div>
+        <div class="panel" style="margin-bottom:28px">
+          <h3>Where to study BCA</h3>
+          <ul class="plain"><li>Christ University, Bengaluru</li><li>Loyola College, Chennai</li><li>St. Joseph's University, Bengaluru</li></ul>
+          <p class="small" style="margin:16px 0 0">Admission: college entrance or university allotment (for example MG University CAP)</p>
+        </div>
+        <div class="bvm">
+          <header><img src="bvm-logo.png" alt="BVM Holy Cross College"><span class="small">offers this degree</span></header>
+          <div class="body">
+            <dl><dt>Programme</dt><dd>BCA (Honours), AICTE approved</dd><dt>Duration</dt><dd>4-year Honours (3-year exit option)</dd><dt>Seats</dt><dd>100</dd><dt>Fees</dt><dd>₹27,715 in semester 1 (2026)</dd></dl>
+            <a class="btn btn-ghost btn-sm" href="https://bvmcollege.com/academics/ug/bca/">Official page →</a>
+            <p class="small" style="margin:14px 0 0">Source: bvmcollege.com, checked 2026-09-25</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer><div class="wrap"><span>National Skill Compass · an educational service of <b style="font-weight:500;color:var(--ink)">Bishop Vayalil Memorial Holy Cross College</b>, Cherpunkal, Kottayam 686584 · Affiliated to Mahatma Gandhi University · Estd 1995</span><span><a href="https://bvmcollege.com/">bvmcollege.com</a></span></div></footer>
+
+<script>
+// Design-review only: switch screens and toggle selections.
+document.querySelectorAll("[data-s],[data-go]").forEach(function (b) {
+  b.addEventListener("click", function (e) {
+    var id = b.dataset.s || b.dataset.go; e.preventDefault();
+    document.querySelectorAll(".screen").forEach(function (s) { s.classList.toggle("on", s.id === id); });
+    document.querySelectorAll("[data-s]").forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.s === id); });
+    window.scrollTo(0, 0);
+  });
+});
+document.querySelectorAll('[role="radiogroup"]').forEach(function (g) {
+  g.addEventListener("click", function (e) {
+    var t = e.target.closest('[role="radio"]'); if (!t) return;
+    g.querySelectorAll('[role="radio"]').forEach(function (r) { r.setAttribute("aria-checked", r === t); });
+  });
+});
+</script>
+</body>
+</html>

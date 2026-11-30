@@ -1,0 +1,20 @@
+/* Trust-first additions reuse the school page's palette and local typography. */
+.school-quiz .written-input { margin: 20px 0 0; }
+.school-quiz .written-input[hidden] { display: none; }
+.school-quiz .written-input > label, .school-quiz .plan-input > label { display: block; font-weight: 500; line-height: 1.5; margin-bottom: 8px; }
+.school-quiz .written-input p { color: #535b64; font-size: 16px; margin: 8px 0; }
+.school-quiz .written-input p.error { color: #92210f; }
+.school-quiz [data-counter] { font-variant-numeric: tabular-nums; }
+.school-quiz textarea, .school-quiz select, .school-quiz input[type="text"] { display: block; width: 100%; min-height: 48px; font: inherit; line-height: 1.5; padding: 12px; color: #182f41; background: #fff; border: 1px solid #a8b2bc; border-radius: 6px; }
+.school-quiz textarea { resize: vertical; }
+.school-quiz :is(textarea, select, input[type="text"]):focus-visible { outline: 3px solid #0a5fa8; outline-offset: 4px; }
+.school-quiz .plan-input { margin: 28px 0; }
+/* Ticket #54: "I'm not sure yet" on written questions and the quiz-experience screen. */
+.school-quiz .skip-button { margin-top: 12px; min-height: 44px; }
+.school-quiz .skip-button[aria-pressed=true] { background: #e2e8ec; border-color: #182f41; }
+.school-quiz .written-input p.skip-note { margin: 8px 0 0; }
+.school-quiz #finalising { margin: 0 0 20px; padding: 14px 16px; border-left: 4px solid #182f41; background: #eef2f5; color: #182f41; }
+/* 2026-11-02: one link for all schools; the first screen asks for the school code. Large, calm, no motion. */
+.school-quiz .school-code input[type="text"] { max-width: 16rem; min-height: 56px; font-size: 24px; letter-spacing: .08em; font-variant-numeric: tabular-nums; }
+.school-quiz .school-code input[aria-invalid="true"] { border-color: #92210f; }
+.school-quiz .school-code button { min-height: 52px; min-width: 10rem; }

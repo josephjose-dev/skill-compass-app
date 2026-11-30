@@ -1,0 +1,62 @@
+[
+  {
+    "courseId": "nursing",
+    "route": "Germany’s Federal Employment Agency and GIZ run Triple Win with Norka Roots to select and place qualified nurses from Kerala. The route includes language and professional preparation, employer matching and recognition of nursing qualifications in Germany.",
+    "routeSources": [
+      {
+        "title": "India (Kerala): Triple Win Programme",
+        "url": "https://www.arbeitsagentur.de/vor-ort/zav/projects-programs/health-and-care/triple-win/india",
+        "fetchedOn": "2026-10-29",
+        "publisher": "German Federal Employment Agency"
+      }
+    ],
+    "universities": [],
+    "caveat": "This is a recruitment route for qualified, registered nurses, including B.Sc Nursing graduates, rather than undergraduate admission. Selection rounds, German language requirements, qualification recognition and visa conditions apply; an open recruitment round was not verified.",
+    "confidence": "high",
+    "notes": "The official page explicitly includes B.Sc Nursing and an Indian nurse registration certificate. No institution list is needed for this professional route."
+  },
+  {
+    "courseId": "bpt",
+    "route": "The UK Health and Care Professions Council provides an international registration route for applicants trained and qualified outside the UK in a profession it regulates, including physiotherapist. Applicants must evidence the relevant professional standards and must not previously have been registered with the HCPC.",
+    "routeSources": [
+      {
+        "title": "Eligibility to apply for registration",
+        "url": "https://www.hcpc-uk.org/registration/getting-on-the-register/international-applications/eligibility/",
+        "fetchedOn": "2026-10-29",
+        "publisher": "Health and Care Professions Council"
+      },
+      {
+        "title": "Professions and protected titles",
+        "url": "https://www.hcpc-uk.org/about-us/who-we-regulate/the-professions/",
+        "fetchedOn": "2026-10-29",
+        "publisher": "Health and Care Professions Council"
+      }
+    ],
+    "universities": [],
+    "caveat": "The Indian BPT award does not establish automatic acceptance. The regulator assesses evidence against its professional standards. Registration is separate from university admission, employment and immigration permission.",
+    "confidence": "medium",
+    "notes": "This records a conditional professional registration route, not approval of any particular Indian Course or institution. English proficiency and the complete application requirements must be checked with the regulator."
+  },
+  {
+    "courseId": "bsc-radiology-imaging",
+    "route": "The UK Health and Care Professions Council provides an international registration route for applicants trained and qualified outside the UK in a profession it regulates, including radiographer. Applicants must evidence the relevant professional standards and must not previously have been registered with the HCPC.",
+    "routeSources": [
+      {
+        "title": "Eligibility to apply for registration",
+        "url": "https://www.hcpc-uk.org/registration/getting-on-the-register/international-applications/eligibility/",
+        "fetchedOn": "2026-10-29",
+        "publisher": "Health and Care Professions Council"
+      },
+      {
+        "title": "Professions and protected titles",
+        "url": "https://www.hcpc-uk.org/about-us/who-we-regulate/the-professions/",
+        "fetchedOn": "2026-10-29",
+        "publisher": "Health and Care Professions Council"
+      }
+    ],
+    "universities": [],
+    "caveat": "The grouped Indian award variants are not established as equivalent to UK diagnostic radiography training. The regulator assesses the applicant’s actual qualification and professional training. Registration is separate from university admission, employment and immigration permission.",
+    "confidence": "medium",
+    "notes": "This records a conditional professional registration route, not approval of any particular Indian Course or institution. English proficiency and the complete application requirements must be checked with the regulator."
+  }
+]

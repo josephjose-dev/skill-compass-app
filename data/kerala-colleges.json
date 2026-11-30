@@ -1,0 +1,3104 @@
+{
+  "attribution": "Coordinates and Kerala boundary: © OpenStreetMap contributors, licensed under Open Data Commons Open Database License (ODbL) 1.0. https://www.openstreetmap.org/copyright",
+  "colleges": [
+    {
+      "name": "Alphonsa College",
+      "officialUrl": null,
+      "address": "Arunapuram P.O.Pala",
+      "district": "Kottayam",
+      "lat": 9.7032129,
+      "lon": 76.6669217,
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "nutr",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=11",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.A English Language & Literature",
+        "B.A Economics",
+        "B.A History",
+        "B.Sc. Mathematics",
+        "B.Sc. Physics",
+        "B.Sc. Physics Model II (Voc. Computer Applications)",
+        "B.Sc. Chemistry",
+        "B.Sc. Botany",
+        "B.Sc. Zoology",
+        "B.Sc. Clinical Nutrition & Dietetics",
+        "B.Com. Model I (Finance & Taxation)",
+        "B.Voc. Fashion Technology",
+        "B.Voc. Sports Nutrition & Physiotherapy"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/7325554287",
+        "displayName": "St. Alphonsa College Palai, Ettumanoor - Erattupetta - Poonjar Road, Arunapuram, Kottaramattom, Pala, Meenachil, Kottayam, Kerala, 686575, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Assumption College",
+      "officialUrl": null,
+      "address": "Assumption College, Changanacherry - 686 101. Kottayam.",
+      "district": "Kottayam",
+      "lat": 9.4521706,
+      "lon": 76.5394174,
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "bcom",
+        "bba",
+        "bca"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=15",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.A English",
+        "B.A Economics",
+        "B.A History",
+        "B.A Malayalam",
+        "B.A Museology & Archaeology",
+        "B.A Communicative English (3 Main)",
+        "B.Sc. Mathematics",
+        "B.Sc. Physics",
+        "B.Sc. Chemistry",
+        "B.Sc. Botany",
+        "B.Sc. Zoology",
+        "B.Sc. Family & Community Science",
+        "B.Sc. Computer Science",
+        "B.Sc. Zoology Model II (Voc. Food Microbiology)",
+        "B.Com. Model I",
+        "B.Com. Model I (Taxation)",
+        "Bachelor of Fashion Technology",
+        "BBA",
+        "BCA"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/relation/13487350",
+        "displayName": "Assumption College (Autonomous), MC Road, Mathumoola, Changanassery, Kottayam, Kerala, 686103, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Baselius College",
+      "officialUrl": "https://www.baselius.ac.in/",
+      "address": "Manorama Junction, Near Malayala Manorama, K.K. Rd, Kottayam, Kerala 686001",
+      "district": "Kottayam",
+      "lat": 9.5877203,
+      "lon": 76.5296728,
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "bcom",
+        "bba"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=20",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.A English",
+        "B.A Malayalam",
+        "B.A Economics",
+        "B.A Politics",
+        "B.Sc. Mathematics",
+        "B.Sc. Physics",
+        "B.Sc. Chemistry",
+        "B.Sc. Botany",
+        "B.Sc. Zoology",
+        "B.Com. (Taxation)",
+        "BBA",
+        "B.Com. (Taxation)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/956364535",
+        "displayName": "Baselius College, KK Road, Eerayil Kadavu, Nagampadam, Kottayam, Kerala, 686002, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Bishop Vayalil Memorial Holy Cross College",
+      "officialUrl": "https://bvmcollege.com/",
+      "address": "Cherpunkal P.O., Pala, Kottayam, Kerala 686584",
+      "district": "Kottayam",
+      "lat": 9.6866246,
+      "lon": 76.6399018,
+      "courseIds": [
+        "bca",
+        "bcom",
+        "vc"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=29",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "UnAided",
+      "programmes": [
+        "BCA",
+        "B.Com. Model II (Voc. Computer Applications)",
+        "B.Com. Model II (Voc. Marketing)",
+        "B.A Visual Communication"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/797976055",
+        "displayName": "Bishop Vayalil Memorial Holy Cross College, Cherpunkal P.O, Cherpunkal-Chempilavu Road, Puliyannoor, Cherpunkal, Meenachil, Kottayam, Kerala, 686584, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "CMS College",
+      "officialUrl": "https://www.cmscollege.ac.in/",
+      "address": "C.M.S. College, Kottayam 686 001",
+      "district": "Kottayam",
+      "lat": 9.5970031,
+      "lon": 76.5205048,
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "biotech",
+        "bcom",
+        "bca"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=35",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.A English",
+        "B.A Malayalam Model II (Voc. Copy Editing)",
+        "B.A History",
+        "B.A Economics",
+        "B.A Communicative English (3 Main)",
+        "B.Sc. Mathematics",
+        "B.Sc. Physics",
+        "B.Sc. Chemistry",
+        "B.Sc. Botany",
+        "B.Sc. Zoology",
+        "B.Sc. Home Science (Family & Community Science)",
+        "B.Sc Biotechnology & Botany (Double main)",
+        "B.Com. Model I (Marketing)",
+        "B.Com. (Computer Applications)",
+        "B.Com. Model I (Finance & Taxation)",
+        "BCA"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/402595920",
+        "displayName": "CMS College, MC Road, Nagampadam, Baker Junction, Nagampadam, Kottayam, Kerala, 686001, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Devaswom Board College",
+      "officialUrl": null,
+      "address": "Keezhoor P.O, Thalayaolaparambu",
+      "district": "Kottayam",
+      "lat": 9.8013541,
+      "lon": 76.459703,
+      "courseIds": [
+        "puresci",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=55",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.A Malayalam",
+        "B.A Hindi",
+        "B.A English",
+        "B.A Politics",
+        "B.Sc. Mathematics",
+        "B.Sc. Physics",
+        "B.Sc. Chemistry",
+        "B.Sc. Botany",
+        "B.Com. (Finance & Taxation)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/798234783",
+        "displayName": "DEVASWOM BOARD COLLEGE, Thalayolaparambu - Kanjiramattom - Mulanthuruthi Road, Illithondu, Thalapara, Vaikom, Kottayam, Kerala, 686605, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Ettumanoorappan College",
+      "officialUrl": "https://www.ettumanoorappancollege.edu.in/",
+      "address": "Choorakkulangara, Ettumanoor",
+      "district": "Kottayam",
+      "lat": 9.6811197,
+      "lon": 76.553307,
+      "courseIds": [
+        "bba",
+        "bca",
+        "bcom",
+        "civilservices"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=56",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "UnAided",
+      "programmes": [
+        "BBA",
+        "BCA",
+        "B.Com. Model I",
+        "B.LiSc.",
+        "B.A Malayalam Model I Language & Literature",
+        "B.A English Model III Literature, Communication & Journalism (Triple Main)",
+        "B.A Economics Model II (Voc. Foreign Trade)",
+        "B.A Economics Model I",
+        "B.A Hindi Model I"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/1497467236",
+        "displayName": "Ettumanoorappan College, W HILL ROAD, Kottamuri, Athirampuzha, Ettumanoor, Kottayam, Kerala, 686631, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Girideepam Institute of Advanced Learning",
+      "officialUrl": null,
+      "address": "Bethany Hills P.O, P B No.9,Vadavathoor",
+      "district": "Kottayam",
+      "lat": 9.5901519,
+      "lon": 76.5578714,
+      "courseIds": [
+        "bba",
+        "bcom",
+        "bca"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=58",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "UnAided",
+      "programmes": [
+        "BBA",
+        "B.A English Model II Language & Literature (Voc. Active English)",
+        "B.Com. Model II (Voc. Computer Applications)",
+        "B.Com. Model II (Voc. Finance & Taxation)",
+        "BCA",
+        "B.Com. Model I (Finance & Taxation)",
+        "B.Com. Model I (Computer Applications)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/771689345",
+        "displayName": "Girideepam institute of advanced learning, Girideepam school road, Vadavathoor, Kalathipady, Kanjikuzhy Junction, Kottayam, Kerala, 686010, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Good Shepherd College",
+      "officialUrl": null,
+      "address": "Good Shepherd College, Nattakom, Kottayam – 686 013",
+      "district": "Kottayam",
+      "lat": 9.5439091,
+      "lon": 76.5099036,
+      "courseIds": [
+        "bcom",
+        "bba"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=60",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "UnAided",
+      "programmes": [
+        "B.Com. Model I",
+        "B.Com. Model II (Voc. Computer Applications)",
+        "B.Com. Model II (Voc. Finance & Taxation)",
+        "BBA",
+        "B.A English Model III Literature & Communication Studies (Double Main)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/11107991943",
+        "displayName": "Good Shepherd College ഗുഡ് ഷെപ്പേർഡ് കോളേജ്, MC Road, Karimpinkala, Pannimattom, Chingavanam, Pallom, Kottayam, Kerala, 686013, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Government College, Kottayam",
+      "officialUrl": "https://www.gckottayam.ac.in/",
+      "address": "nattakom, Kottayam",
+      "district": "Kottayam",
+      "lat": 9.5566144,
+      "lon": 76.5110534,
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=64",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "Government",
+      "programmes": [
+        "B.A Economics",
+        "B.A Politics",
+        "B.A English Language & Literature",
+        "B.Sc. Mathematics",
+        "B.Sc. Physics",
+        "B.Sc. Geology",
+        "B.Sc. Botany",
+        "B.Sc. Zoology Model II (Voc. Aqua culture)",
+        "B.Sc. Chemistry Model II (Voc. Industrial Chemistry)",
+        "B.Com."
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/364383635",
+        "displayName": "Government College Kottayam, Kottayam Port Road, Kakkoor, Mariyappally, Nattakom, Kottayam, Kerala, 686013, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Henry Baker College",
+      "officialUrl": "https://www.henrybakercollege.edu.in/",
+      "address": "Melukavumattom P.O., Kottayam",
+      "district": "Kottayam",
+      "lat": 9.7864336,
+      "lon": 76.7562759,
+      "courseIds": [
+        "puresci",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=71",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.A English Model II (Voc. TELC)",
+        "B.A History",
+        "B.Sc. Physics",
+        "B.Com. (Co-Operation)",
+        "B.Com. Model II (Computer Applications)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/938729726",
+        "displayName": "Henry Baker College, Melukavu, Melukavumattom-Kollappally Road, Melukavumattom, Meenachil, Kottayam, Kerala, 686652, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Kristu Jyoti College of Management & Technology",
+      "officialUrl": null,
+      "address": "Chethippuzha, Kurisumoodu P.O, Changanacherry",
+      "district": "Kottayam",
+      "lat": 9.4623,
+      "lon": 76.5485064,
+      "courseIds": [
+        "bcom",
+        "bca",
+        "bba",
+        "psych"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=82",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "UnAided",
+      "programmes": [
+        "B.Com. Model II (Voc. Computer Applications)",
+        "BCA",
+        "BBA",
+        "B.Com. Model II (Voc. Finance & Taxation)",
+        "B.Sc. Psychology Model I",
+        "B.A English Model I Language & Literature",
+        "B.Sc. Geology Model I"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/1012647541",
+        "displayName": "Kristu Jyoti College of Management & Technology, Chetipuzha Vakachanpady Madam Road, Kurishummoodu, Changanassery, Kottayam, Kerala, 686104, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Mangalam School of Architecture and Planning",
+      "officialUrl": null,
+      "address": "Parampuzha, Perumbaikad PO, Kottayam-686016",
+      "district": "Kottayam",
+      "lat": 9.6114414,
+      "lon": 76.5521532,
+      "courseIds": [
+        "barch"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=268",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "UnAided",
+      "programmes": [
+        "Bachelor of Architecture"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/923616654",
+        "displayName": "Mangalam School of Architecture and Planning, Mangalam School of Architecture and Planning, Parampuzha, MDR, Vellooparambu, Vayanasala, Kumaranalloor, Kottayam, Kerala, 686016, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Mar Augusthinose College",
+      "officialUrl": null,
+      "address": "Ramapuram Bazar P.O., Kottayam",
+      "district": "Kottayam",
+      "lat": 9.7994013,
+      "lon": 76.6639505,
+      "courseIds": [
+        "bcom",
+        "bba",
+        "bca",
+        "biotech"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=93",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "UnAided",
+      "programmes": [
+        "B.Sc. Electronics",
+        "B.Com. Model I (Co-operation)",
+        "BBA",
+        "BCA",
+        "B.Sc. Biotechnology",
+        "B.A English Model III Literature & Communication Studies (Double Main)",
+        "B.Com. Model I (Finance & Taxation)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/6531744801",
+        "displayName": "Mar Augusthinose College, Eimkomb - Ramapuram Road, Ramapuram, Meenachil, Kottayam, Kerala, 686576, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "NSS Hindu College",
+      "officialUrl": "https://www.nsshinducollege.org/",
+      "address": "Perunna P.O., Changanacherry",
+      "district": "Kottayam",
+      "lat": 9.4406809,
+      "lon": 76.5452461,
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=127",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.A Economics",
+        "B.A History",
+        "B.A Politics",
+        "B.A Philosophy",
+        "B.A English",
+        "B.A Malayalam",
+        "B.A Hindi",
+        "B.Sc. Mathematics",
+        "B.Sc. Physics",
+        "B.Sc. Chemistry",
+        "B.Sc. Botany",
+        "B.Sc. Zoology",
+        "B.Sc. Food Science & Quality Control",
+        "B.Sc. Food Science & Quality Control",
+        "B.Com."
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/349735478",
+        "displayName": "NSS Hindu College, MC Road, Perunna, Changanassery, Kottayam, Kerala, 686101, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "SB College",
+      "officialUrl": "https://www.sbcollege.ac.in/",
+      "address": "S.B. College, Changanacherry. Kottayam 686 101",
+      "district": "Kottayam",
+      "lat": 9.451356,
+      "lon": 76.5384773,
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "bcom",
+        "biotech",
+        "bca",
+        "psych"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=147",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.A English",
+        "B.A Malayalam",
+        "B.A Economics",
+        "B.A English Model II (Voc.)",
+        "B.Sc. Mathematics",
+        "B.Sc. Physics",
+        "B.Sc. Chemistry",
+        "B.Sc. Botany",
+        "B.Sc. Zoology",
+        "B.Com.",
+        "B.Com. (Computer Applications)",
+        "B.Com. Model I (Finance & Taxation)",
+        "B.Sc. Industrial Microbiology & Zoology",
+        "B.Sc Biotechnology & Botany",
+        "BCA",
+        "B.LiSc.",
+        "B.Sc. Psychology",
+        "B.Com. Model I (Finance & Taxation)",
+        "B.Voc. Renewable Energy Management",
+        "B.Sc. Chemistry Model II (Voc. Industrial Chemistry)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/349747631",
+        "displayName": "St. Berchmans College, MC Road, Mathumoola, Changanassery, Kottayam, Kerala, 686103, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Sree Mahadeva College",
+      "officialUrl": null,
+      "address": "Kottayam",
+      "district": "Kottayam",
+      "lat": 9.742139,
+      "lon": 76.40829,
+      "courseIds": [
+        "bcom",
+        "bba",
+        "bca"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=174",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "UnAided",
+      "programmes": [
+        "B.A English Model III Literature, Communication & Journalism (Triple Main)",
+        "B.Com. Model II (Voc. Computer Applications)",
+        "BBA",
+        "BCA"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/894662758",
+        "displayName": "Sree mahadeva college vaikom, Kunnapalli road, Ayyarkulangara, Cherum Chuvadu, Arattukulangara, Vaikom, Kottayam, Kerala, 686141, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Sree Sabareesa College",
+      "officialUrl": "https://www.sreesabareesacollege.in/",
+      "address": "Murikkumvayal, Karinilam P.O., Mundakkayam, Kottayam-686 513.",
+      "district": "Kottayam",
+      "lat": 9.505468,
+      "lon": 76.8956693,
+      "courseIds": [
+        "bcom",
+        "bca"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=186",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.A English Model I Language & Literature",
+        "B.Com. Model I (Computer Applications)",
+        "BCA"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/922783625",
+        "displayName": "Sree Sabareesa College, Karinilam - Punchavayal Road, Amaravathi, Mundakkayam, Kanjirappally, Kottayam, Kerala, 686513, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "St. Dominic's College",
+      "officialUrl": null,
+      "address": "Parathod P.O Kanjirappally",
+      "district": "Kottayam",
+      "lat": 9.5690118,
+      "lon": 76.8176428,
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=221",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.A Economics",
+        "B.A History",
+        "B.A English Model II (Voc. TELC)",
+        "B.Sc. Mathematics",
+        "B.Sc. Physics",
+        "B.Sc. Chemistry",
+        "B.Sc. Botany Model II (Voc. Horticulture & Nursery Management)",
+        "B.Com.",
+        "B.Com. Model III (Computer Applications)",
+        "B.Com. Model II (Computer Applications)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/478531990",
+        "displayName": "Saint Dominic's College , Kanjirappally, Kollam - Theni Highway, Podimattom, Kanjirappally, Kottayam, Kerala, 686512, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "St. George's College",
+      "officialUrl": null,
+      "address": "Aruvithura, Erattupetta",
+      "district": "Kottayam",
+      "lat": 9.6912276,
+      "lon": 76.7720501,
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "bcom",
+        "bca"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=222",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.A Economics",
+        "B.A Politics",
+        "B.A English Model II (Voc.)",
+        "B.A Mass Communication & Journalism",
+        "B.Sc. Mathematics",
+        "B.Sc. Physics",
+        "B.Sc. Chemistry",
+        "B.Sc. Botany",
+        "B.Com. Model II (Voc. Computer Applications)",
+        "B.Com. Model I (Co-operation)",
+        "B.Com. (Finance & Taxation)",
+        "B.Com. (Office Management & Secretarial Practice)",
+        "B.Com. Model I (Computer Applications)",
+        "B.Com. Model I (Marketing)",
+        "B.Sc. Food Science & Quality Control",
+        "BCA",
+        "BCA"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/98882340",
+        "displayName": "St. George's College Aruvithura, College Road, Erattupetta, Meenachil, Kottayam, Kerala, 686121, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "St. Joseph College of Communication",
+      "officialUrl": "https://www.sjcc.ac.in/",
+      "address": "Kurisummoodu,Changanacherry",
+      "district": "Kottayam",
+      "lat": 9.4590382,
+      "lon": 76.5556844,
+      "courseIds": [
+        "vc",
+        "vfx"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=198",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "UnAided",
+      "programmes": [
+        "B.A Multimedia",
+        "B.A Animation & Graphic Design",
+        "B.A Visual Arts",
+        "B.A Audiography & Digital Editing",
+        "B.A Visual Communication",
+        "B.A Animation & Visual Effects"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/1018453781",
+        "displayName": "St. Joseph College of Communication, Residential Road, Kurishummoodu, Valiyakulam, Changanassery, Kottayam, Kerala, 686104, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "St. Mary's College",
+      "officialUrl": null,
+      "address": "Malam P.O., Manarcaud",
+      "district": "Kottayam",
+      "lat": 9.6079991,
+      "lon": 76.5913393,
+      "courseIds": [
+        "puresci",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=228",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.A History Model II (Voc. Archeology & Museology)",
+        "B.A English Model II (Voc. Copy Editor)",
+        "B.Sc. Physics Model II (Voc.)",
+        "B.Sc. Chemistry",
+        "B.Sc. Zoology",
+        "B.Com. Model I (Computer Applications)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/944524261",
+        "displayName": "St. Mary's College, Maalam, St Marys College Road, Manarcadu, Kottayam, Kerala, 686031, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "St. Stephen’s College",
+      "officialUrl": "https://www.ststephens.net.in/",
+      "address": "Uzhavoor. Kottayam 686 634",
+      "district": "Kottayam",
+      "lat": 9.7864568,
+      "lon": 76.6073115,
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=202",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.A English",
+        "B.A English Model II (Voc. Administrative Assistant)",
+        "B.A Economics",
+        "B.Sc. Mathematics",
+        "B.Sc. Physics",
+        "B.Sc. Chemistry",
+        "B.Sc. Zoology",
+        "B.Com. (Computer Applications)",
+        "B.Com. Model I (Finance & Taxation)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/1052965406",
+        "displayName": "St. Stephen's College, Uzhavoor, Uzhavoor Monippally Road, Alapuram, Chettukulam, Meenachil, Kottayam, Kerala, 686634, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "St. Thomas College",
+      "officialUrl": "https://www.stcp.ac.in/",
+      "address": "Arunapuram P.O,Palai",
+      "district": "Kottayam",
+      "lat": 9.7000297,
+      "lon": 76.6665282,
+      "courseIds": [
+        "civilservices",
+        "bca",
+        "puresci",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=205",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.A English",
+        "B.A Malayalam",
+        "B.A Politics",
+        "B.A Economics",
+        "B.A History Model II (Voc. Archeology & Museology)",
+        "B.A Communicative English (Double Main)",
+        "BCA",
+        "B.Sc. Mathematics",
+        "B.Sc. Physics",
+        "B.Sc. Chemistry",
+        "B.Sc. Botany",
+        "B.Sc. Zoology",
+        "B.Sc. Recreation, Leisure & Sports Studies (UGC Innovative Programme)",
+        "B.Com.",
+        "B.Com. Model I (Computer Applications)",
+        "B.Voc. Sustainable Agriculture",
+        "B.Voc. Food Processing Technology"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/1031063896",
+        "displayName": "St. Thomas College, Pala, Ettumanoor - Erattupetta - Poonjar Road, Arunapuram, Kottaramattom, Pala, Meenachil, Kottayam, Kerala, 686575, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "St. Xavier's College",
+      "officialUrl": null,
+      "address": "Kothavara PO, Vaikom",
+      "district": "Kottayam",
+      "lat": 9.7005171,
+      "lon": 76.4051783,
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=233",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.A Economics",
+        "B.A Politics Model II (Voc.)",
+        "B.Sc. Physics",
+        "B.Sc. Zoology Model II (Voc.)",
+        "B.Sc. Chemistry Model II (Voc.)",
+        "B.Com. (Co-Operation)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/1010241083",
+        "displayName": "St. Xavier's College, Kothavara, Kariyar RCB, Nikarthil Colony, T V Puram, Vaikom, Kottayam, Kerala, 686607, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Al-Azhar Law College",
+      "officialUrl": null,
+      "address": "Perumpillichira P.O., Thodupuzha, Idukki - 685 605",
+      "district": "Idukki",
+      "lat": 9.9195721,
+      "lon": 76.7181904,
+      "courseIds": [
+        "law"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=10",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "UnAided",
+      "programmes": [
+        "B.A LLB (5 Year)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/1070213158",
+        "displayName": "Al Azhar Law College, Al Azhar pathway, Thodupuzha, Idukki, Kerala, 685605, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Carmelgiri College",
+      "officialUrl": null,
+      "address": "Carmelgiri College, Adimaly, Idukki 685561 (formerly Stella Maris College for Women)",
+      "district": "Idukki",
+      "lat": 10.0102817,
+      "lon": 76.9592899,
+      "courseIds": [
+        "bcom",
+        "psych",
+        "bca"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=30",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "UnAided",
+      "programmes": [
+        "B.Com. Model I",
+        "B.A English Model III Literature, Communication & Journalism (Triple Main)",
+        "B.Sc. Psychology",
+        "B.A English Model I Language & Literature",
+        "B.Com. Model I (Finance & Taxation)",
+        "BCA"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/10081471490",
+        "displayName": "Carmelgiri College, fathima matha road, Mannamkala SC Colony, Koickakudy, Adimali, Devikulam, Idukki, Kerala, 685561, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Christ College",
+      "officialUrl": null,
+      "address": "Puliyanmala, Kattappana",
+      "district": "Idukki",
+      "lat": 9.7518189,
+      "lon": 77.1411302,
+      "courseIds": [
+        "civilservices",
+        "bcom",
+        "bba",
+        "bca"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=34",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "UnAided",
+      "programmes": [
+        "B.A Economics Model I",
+        "B.Com. Model I (Computer Applications)",
+        "B.Com. Model I (Finance & Taxation)",
+        "BBA",
+        "BCA",
+        "B.A English Model I Language & Literature",
+        "B.Com. Model II (Voc. Travel & Tourism)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/938047403",
+        "displayName": "Christ College.., Thodupuzha - Puliyanmala Road, Companipadi, Puliyanmala, Idukki, Kerala, 688508, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Co-Operative School of Law",
+      "officialUrl": "https://www.csl.ac.in/",
+      "address": "Mutharamkunnu, Vengalloor P.O., Thodupuzha - 685 608",
+      "district": "Idukki",
+      "lat": 9.9191042,
+      "lon": 76.7114922,
+      "courseIds": [
+        "law"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=36",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "UnAided",
+      "programmes": [
+        "BBA LLB (Hons) (5 Year)",
+        "B.Com. LLB (Hons)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/960736551",
+        "displayName": "Co-operative school of law, Cooperative Law School Road, Thodupuzha, Idukki, Kerala, 685608, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Government College, Kattappana",
+      "officialUrl": "https://www.gckattappana.ac.in/",
+      "address": "Kattappana, Idukki, Kerala",
+      "district": "Idukki",
+      "lat": 9.7608324,
+      "lon": 77.106475,
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=62",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "Government",
+      "programmes": [
+        "B.A Malayalam",
+        "B.A Economics",
+        "B.Sc. Mathematics",
+        "B.Sc. Chemistry",
+        "B.Com."
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/799326288",
+        "displayName": "Government College Kattapana, Adimali - Kumily Highway, Idukki Kavala, Kattappana, Idukki, Kerala, 685609, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Government College, Munnar",
+      "officialUrl": null,
+      "address": "Munnar, Idukki, Kerala",
+      "district": "Idukki",
+      "lat": 10.0826929,
+      "lon": 77.0712318,
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=63",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "Government",
+      "programmes": [
+        "B.A Economics",
+        "B.A Tamil",
+        "B.Sc. Mathematics",
+        "B.Com. Model II (Voc. Computer Applications)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/7462021836",
+        "displayName": "Government College Munnar, Kochi - Dhanushkodi Road, New Colony, Munnar Bazaar, Munnar, Devikulam, Idukki, Kerala, 685612, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "JPM Arts & Science College",
+      "officialUrl": null,
+      "address": "Kanchiyar P.O, Labbakkada, Kattappana, Idukki",
+      "district": "Idukki",
+      "lat": 9.7354245,
+      "lon": 77.0630914,
+      "courseIds": [
+        "bcom",
+        "bca",
+        "bba"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=218",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "UnAided",
+      "programmes": [
+        "B.Com. Model I (Computer Applications)",
+        "BCA",
+        "BTTM",
+        "B.A English Model I Language & Literature",
+        "BBA",
+        "B.Com. Model I (Co-operation)",
+        "B.Com. Model I (Finance & Taxation)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/844134466",
+        "displayName": "JPM Arts and Science College, Lebbakkada - Kalthotty - Meppara Road, Thoppipala, Labbakada, Idukki, Kerala, 685511, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Marian College",
+      "officialUrl": "https://www.mariancollege.org/",
+      "address": "Marian College, Kuttikanam. Idukki - 685 531",
+      "district": "Idukki",
+      "lat": 9.5837886,
+      "lon": 76.9726022,
+      "courseIds": [
+        "civilservices",
+        "bcom",
+        "bsw",
+        "bba",
+        "bca",
+        "puresci"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=102",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.A Communicative English (Triple Main)",
+        "B.A Economics Model I",
+        "B.Com.",
+        "B.Com. (Taxation)",
+        "BSW",
+        "BSW",
+        "BBA",
+        "BCA",
+        "B.Sc. Mathematics",
+        "BCA",
+        "BBA"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/300650273",
+        "displayName": "Marian College Kuttikkanam, Hill Highway, Thattathikanam, Kuttikkanam, Peerumade, Idukki, Kerala, 685531, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Newman College",
+      "officialUrl": "https://www.newmancollege.ac.in/",
+      "address": "Thodupuzha P.O., Idukki",
+      "district": "Idukki",
+      "lat": 9.8987478,
+      "lon": 76.7249705,
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=123",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.A English",
+        "B.A English Model III Literature & Communication Studies (Double Main)",
+        "B.A Malayalam",
+        "B.A Economics",
+        "B.A History",
+        "B.Sc. Mathematics",
+        "B.Sc. Physics",
+        "B.Sc. Chemistry",
+        "B.Sc. Zoology",
+        "B.Sc. Botany Model II (Voc. Plant Biotechnology)",
+        "B.Com.",
+        "B.Com. Model III (Computer Applications)",
+        "B.Com. Model I (Co-operation)",
+        "B.Com. Model I (Finance & Taxation)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/288138887",
+        "displayName": "Newman College, Newman College Road, Mangattukavala, Thodupuzha, Idukki, Kerala, 685585, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "NSS College",
+      "officialUrl": null,
+      "address": "Kulapparachal P.O., Rajakumari, Kerala 685619",
+      "district": "Idukki",
+      "lat": 9.962814,
+      "lon": 77.1714263,
+      "courseIds": [
+        "bba",
+        "bca",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=126",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "BBA",
+        "BCA",
+        "B.Sc. Electronics",
+        "B.Com. Model II",
+        "B.Com. Model I (Co-operation)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/798330757",
+        "displayName": "NSS College, Kulapparachal P.O., Rajakumari, Kerala, College Road, Kuruvilacity, Udumbanchola, Idukki, Kerala, 685619, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Pavanatma College",
+      "officialUrl": "https://www.pavanatmacollege.org/",
+      "address": "Murickassery",
+      "district": "Idukki",
+      "lat": 9.9115952,
+      "lon": 77.0154016,
+      "courseIds": [
+        "puresci",
+        "civilservices",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=129",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.Sc. Mathematics Model II (Voc. Computer Science)",
+        "B.Sc. Physics Model II (Voc.)",
+        "B.Sc. Chemistry",
+        "B.Sc. Petrochemicals",
+        "B.A History Model II (Voc. Forestry & Environmental History)",
+        "B.A English Model III Language & Communication Studies",
+        "B.A Malayalam",
+        "B.A Economics",
+        "B.Com."
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/982723910",
+        "displayName": "Pavanatma College Murickassery, Alappuzha - Madurai Road, Moongapara, Murickassery, Idukki, Kerala, 685604, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Sanjo College",
+      "officialUrl": null,
+      "address": "Sanjo College,Mullakkanam,Rajakkad,Idukki",
+      "district": "Idukki",
+      "lat": 9.9765553,
+      "lon": 77.0831045,
+      "courseIds": [
+        "bcom",
+        "bca",
+        "bba",
+        "bsw"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=220",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "UnAided",
+      "programmes": [
+        "B.Com. Model I",
+        "BCA",
+        "B.A English Model I Language & Literature",
+        "BBA",
+        "BSW"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/798419565",
+        "displayName": "Sanjo College Rajakkad, Anachal-Kunchithanny- Rajakad Rd, Rajakkad, Kerala, road in rajakkaad, Uppar Colony, Rajakkaad, Udumbanchola, Idukki, Kerala, 685565, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "SSM College",
+      "officialUrl": null,
+      "address": "SSM College, Mangathotty Rd, Mangathotty, Kerala 685566",
+      "district": "Idukki",
+      "lat": 9.9557751,
+      "lon": 77.1276689,
+      "courseIds": [
+        "bcom",
+        "bba"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=189",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "UnAided",
+      "programmes": [
+        "B.Com. Model I (Computer Applications)",
+        "B.Com. Model I (Finance & Taxation)",
+        "B.Sc. Computer Science",
+        "BBA",
+        "B.A English Model I Language & Literature"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/961879834",
+        "displayName": "SSM COLLEGE ,MUKKUDIL, Rajakkadu - Udumbanchola Road, Mangathotty, Rajakkaad, Udumbanchola, Idukki, Kerala, 685618, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "St. Antony’s College",
+      "officialUrl": "https://www.stantonyscollegepeerumade.ac.in/",
+      "address": "St. Antony’s College, Peerumade,Peruvanthanam, Idukki - 685 532",
+      "district": "Idukki",
+      "lat": 9.5546396,
+      "lon": 76.9175158,
+      "courseIds": [
+        "bcom",
+        "bba",
+        "bca"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=194",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "UnAided",
+      "programmes": [
+        "B.Com. Model I (Finance & Taxation)",
+        "B.Com. Model II (Voc. Computer Applications)",
+        "BBA",
+        "BCA",
+        "B.A English Model I Language & Literature",
+        "B.Com. Model I (Co-operation)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/958205050",
+        "displayName": "St Antony's College, Kollam - Theni Highway, 40th Mile, Peruvanthanam, Peerumade, Idukki, Kerala, 686513, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Govt. College, Chittur",
+      "officialUrl": "https://chitturcollege.ac.in/",
+      "address": "Govt. College, Chittur, Chittur PO, Palakkad",
+      "district": "Palakkad",
+      "lat": 10.6867829,
+      "lon": 76.7226026,
+      "courseIds": [
+        "bcom",
+        "puresci",
+        "civilservices"
+      ],
+      "source": "https://cdc.uoc.ac.in/images/Courses_and_Colleges_2025-2026.pdf#page=64",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "government",
+      "programmes": [
+        "B.Com CO-OPERATION",
+        "B.Sc BOTANY",
+        "B.Sc CHEMISTRY",
+        "B.Sc ELECTRONICS",
+        "B.Sc GEOGRAPHY",
+        "B.Sc MATHEMATICS",
+        "B.Sc PHYSICS",
+        "B.Sc ZOOLOGY",
+        "BA ECONOMICS",
+        "BA HISTORY",
+        "BA MALAYALAM LANGUAGE AND LITERATURE",
+        "BA MUSIC",
+        "BA PHILOSOPHY",
+        "BA TAMIL LANGUAGE AND LITERATURE",
+        "BA ENGLISH LANGUAGE AND LITERATURE"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/376041619",
+        "displayName": "Government_College_Chittur, College_Road, Thathamangalam, Chittur-Thathamangalam, Chittur, Palakkad, Kerala, 678104, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2025-26",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Govt. Arts and Science College, Kozhinjampara",
+      "officialUrl": null,
+      "address": "Govt. Arts and Science College, Kozhinjampara, Nattukal (PO), Palakkad-678554",
+      "district": "Palakkad",
+      "lat": 10.7403723,
+      "lon": 76.8161348,
+      "courseIds": [
+        "bcom"
+      ],
+      "source": "https://cdc.uoc.ac.in/images/Courses_and_Colleges_2025-2026.pdf#page=65",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "government",
+      "programmes": [
+        "B.Com FINANCE",
+        "B.Sc MICROBIOLOGY",
+        "BA FUNCTIONAL ENGLISH",
+        "BA TAMIL WITH HISTORY AND ECONOMICS"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/374137856",
+        "displayName": "Government Arts and Science College, Nattukal - Velamthavalam Road, Nattukal, Chittur, Palakkad, Kerala, 678554, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2025-26",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Govt. Arts & Science College, Tholanur",
+      "officialUrl": "https://www.govtcollegetholanur.com/",
+      "address": "Govt. Arts & Science College, Tholanur, Palakkad",
+      "district": "Palakkad",
+      "lat": 10.7258361,
+      "lon": 76.514569,
+      "courseIds": [
+        "bcom",
+        "puresci"
+      ],
+      "source": "https://cdc.uoc.ac.in/images/Courses_and_Colleges_2025-2026.pdf#page=65",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "government",
+      "programmes": [
+        "B.Com FINANCE",
+        "B.Sc MATHEMATICS",
+        "BA ENGLISH LANGUAGE AND LITERATURE"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/1006362072",
+        "displayName": "Government Arts And Science College,Tholanur, Maniyampara - Tholannur Road, Kovilinkal, Tholanur, Maniyampara, Alathur, Palakkad, Kerala, 678722, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2025-26",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Govt Victoria College",
+      "officialUrl": "https://www.gvc.ac.in/",
+      "address": "Govt Victoria College, Palakkad-1, 678 001",
+      "district": "Palakkad",
+      "lat": 10.7853698,
+      "lon": 76.6509061,
+      "courseIds": [
+        "bcom",
+        "puresci",
+        "civilservices",
+        "psych"
+      ],
+      "source": "https://cdc.uoc.ac.in/images/Courses_and_Colleges_2025-2026.pdf#page=65",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "government",
+      "programmes": [
+        "B.Com FINANCE",
+        "B.Com HONORS",
+        "B.Sc BOTANY",
+        "B.Sc CHEMISTRY",
+        "B.Sc COMPUTER SCIENCE",
+        "B.Sc MATHEMATICS",
+        "B.Sc PHYSICS",
+        "B.Sc ZOOLOGY",
+        "BA ECONOMICS",
+        "BA ENGLISH LANGUAGE AND LITERATURE",
+        "BA HINDI LANGUAGE AND LITERATURE",
+        "BA HISTORY",
+        "BA MALAYALAM LANGUAGE AND LITERATURE",
+        "BA SANSKRIT SAHITYA",
+        "BA TAMIL LANGUAGE AND LITERATURE",
+        "BSc PSYCHOLOGY"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/470542313",
+        "displayName": "Government Victoria College, College Road, Ayyapuram EastThurapalayam SC Colony, Tharekkad, Palakkad, Kerala, 678001, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2025-26",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "MES Kalladi College",
+      "officialUrl": "https://www.meskc.ac.in/",
+      "address": "MES Kalladi College, Mannarkkad College PO, Palakkad, 678 583",
+      "district": "Palakkad",
+      "lat": 10.9908826,
+      "lon": 76.4392718,
+      "courseIds": [
+        "bcom",
+        "puresci",
+        "civilservices",
+        "bba",
+        "bca"
+      ],
+      "source": "https://cdc.uoc.ac.in/images/Courses_and_Colleges_2025-2026.pdf#page=66",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "mixed",
+      "programmes": [
+        "B.Com COMPUTER APPLICATION",
+        "B.Com COOPERATION",
+        "B.Com FINANCE",
+        "B.Sc BOTANY",
+        "B.Sc CHEMISTRY",
+        "B.Sc COMPUTER SCIENCE",
+        "B.Sc FOOD TECHNOLOGY",
+        "B.Sc MATHEMATICS",
+        "B.Sc PHYSICS",
+        "BA ARABIC AND ISLAMIC HISTORY DOUBLE MAIN",
+        "BA ECONOMICS",
+        "BA ENGLISH LANGUAGE AND LITERATURE",
+        "BA HISTORY",
+        "BA JOURNALISM AND MASS COMMUNICATION",
+        "BACHELOR OF BUSINESS ADMINISTRATION",
+        "BACHELOR OF BUSINESS ADMINISTRATION",
+        "BACHELOR OF COMPUTER APPLICATION"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/370462010",
+        "displayName": "MES Kalladi College-Mannarkkad, Calicut-Malappuram-Palakkad Road, Kumaramputhur, Mannarkkad, Mannarkad, Palakkad, Kerala, 678582, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2025-26",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "NSS College, Ottapalam",
+      "officialUrl": "https://www.nsscollegeottapalam.org/",
+      "address": "NSS College, Ottapalam, Palappuram P.O, Ottapalam-3, Palakkad",
+      "district": "Palakkad",
+      "lat": 10.7652526,
+      "lon": 76.406085,
+      "courseIds": [
+        "bcom",
+        "puresci",
+        "civilservices"
+      ],
+      "source": "https://cdc.uoc.ac.in/images/Courses_and_Colleges_2025-2026.pdf#page=68",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "aided",
+      "programmes": [
+        "B.Com FINANCE",
+        "B.Sc BOTANY",
+        "B.Sc CHEMISTRY",
+        "B.Sc COMPUTER SCIENCE",
+        "B.Sc INDUSTRIAL CHEMISTRY",
+        "B.Sc MATHEMATICS",
+        "B.Sc PHYSICS",
+        "B.Sc ZOOLOGY",
+        "BA ECONOMICS",
+        "BA ENGLISH LANGUAGE AND LITERATURE",
+        "BA HINDI LANGUAGE AND LITERATURE",
+        "BA HISTORY",
+        "BA MALAYALAM LANGUAGE AND LITERATURE"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/1008822124",
+        "displayName": "NSS College Building, Palappuram, Palakkad-Ponnani Road, Ottappalam, Palakkad, Kerala, 679103, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2025-26",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Aspire College of Advanced Studies",
+      "officialUrl": "https://www.aspirecollege.in/",
+      "address": "Aspire College of Advanced Studies, Mudavannur, Thrithala (p.o), Palakkad",
+      "district": "Palakkad",
+      "lat": 10.7941015,
+      "lon": 76.138734,
+      "courseIds": [
+        "bcom",
+        "bba",
+        "bca",
+        "civilservices",
+        "psych"
+      ],
+      "source": "https://cdc.uoc.ac.in/images/Courses_and_Colleges_2025-2026.pdf#page=70",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "self-financing",
+      "programmes": [
+        "B.Com COMPUTER APPLICATION",
+        "B.Com FINANCE",
+        "B.Com CO-OPERATION",
+        "BA ENGLISH LANGUAGE AND LITERATURE",
+        "BACHELOR OF BUSINESS ADMINISTRATION",
+        "BACHELOR OF COMPUTER APPLICATION",
+        "BA ECONOMICS WITH FOREIGN TRADE",
+        "BSc PSYCHOLOGY"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/448908211",
+        "displayName": "Aspire College of Advanced Studies, Mattaya-Thrithala Road, Thrithala, Pattambi, Palakkad, Kerala, 679534, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2025-26",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "College of Applied Science Vadakkenchery",
+      "officialUrl": null,
+      "address": "College of Applied Science Vadakkenchery, Palakkad,678 683",
+      "district": "Palakkad",
+      "lat": 10.5923912,
+      "lon": 76.4675528,
+      "courseIds": [
+        "bcom",
+        "bca"
+      ],
+      "source": "https://cdc.uoc.ac.in/images/Courses_and_Colleges_2025-2026.pdf#page=72",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "self-financing",
+      "programmes": [
+        "B.Com COMPUTER APPLICATION",
+        "B.Com FINANCE",
+        "B.Sc COMPUTER SCIENCE",
+        "B.Sc ELECTRONICS",
+        "BCA"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/11111311136",
+        "displayName": "College of Applied Science (IHRD), Vadakkencherry, Salem - Kochi - Kanyakumari Highway, Vadakkenchery, Alathur, Palakkad, Kerala, 678683, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2025-26",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Ideal Arts & Science College",
+      "officialUrl": "https://www.iasc.edu.in/",
+      "address": "Ideal Arts & Science College, Karumanamkurussi P.O., Cherpulassery, Palakkad 679 504.",
+      "district": "Palakkad",
+      "lat": 10.8875828,
+      "lon": 76.3262048,
+      "courseIds": [
+        "bcom",
+        "puresci",
+        "psych",
+        "civilservices",
+        "bba",
+        "bsw",
+        "bca"
+      ],
+      "source": "https://cdc.uoc.ac.in/images/Courses_and_Colleges_2025-2026.pdf#page=73",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "self-financing",
+      "programmes": [
+        "B.Com COMPUTER APPLICATION",
+        "B.Com COMPUTER APPLICATION (addl batch)",
+        "B.Com COOPERATION",
+        "B.Com FINANCE",
+        "B.Com TRAVEL AND TOURISM",
+        "B.Sc COMPUTER SCIENCE",
+        "B.Sc GEOGRAPHY",
+        "B.Sc MATHEMATICS",
+        "B.Sc PSYCHOLOGY",
+        "BA ECONOMICS",
+        "BA ENGLISH LANGUAGE AND LITERATURE",
+        "BA SOCIOLOGY",
+        "BACHELOR OF BUSINESS ADMINISTRATION",
+        "BACHELOR OF SOCIAL WORK",
+        "B Sc PHYSICS",
+        "BACHELOR OF COMPUTER APPLICATION",
+        "BBA HONOURS (SPECIALIZATION MARKETING)",
+        "B.Com FINANCE HONOURS (Additional batch)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/372789195",
+        "displayName": "Ideal arts and science college, B.Ed College Road,Ideal College Arts and Science, Vellaramkunnu Colony, Cherpulassery, Ottappalam, Palakkad, Kerala, 679503, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2025-26",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Nethaji Memorial Arts & Science College",
+      "officialUrl": "https://www.nemmaranethajicollege.com/",
+      "address": "Nethaji Memorial Arts & Science College, Nemmara, Palakkad",
+      "district": "Palakkad",
+      "lat": 10.5890155,
+      "lon": 76.5804166,
+      "courseIds": [
+        "bcom",
+        "civilservices",
+        "bba",
+        "bsw"
+      ],
+      "source": "https://cdc.uoc.ac.in/images/Courses_and_Colleges_2025-2026.pdf#page=75",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "self-financing",
+      "programmes": [
+        "B.Com COMPUTER APPLICATION",
+        "BA ENGLISH LANGUAGE AND LITERATURE",
+        "B.Com COOPERATION",
+        "B.Sc COMPUTER SCIENCE",
+        "BA ECONOMICS",
+        "BACHELOR OF BUSINESS ADMINISTRATION",
+        "BACHELOR OF SOCIAL WORK"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/984811383",
+        "displayName": "Nethaji Memorial Arts And Science College, Vadakkenchery-Pollachi Road, Nemmara, Alathur, Palakkad, Kerala, 678508, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2025-26",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "V.V.College of Science & Technology Chullimada",
+      "officialUrl": "https://www.vvcollege.co.in/",
+      "address": "V.V.College of Science & Technology Chullimada, Kanjikode, Palakkad",
+      "district": "Palakkad",
+      "lat": 10.8143364,
+      "lon": 76.7854137,
+      "courseIds": [
+        "bcom",
+        "puresci",
+        "bba",
+        "bca"
+      ],
+      "source": "https://cdc.uoc.ac.in/images/Courses_and_Colleges_2025-2026.pdf#page=77",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "self-financing",
+      "programmes": [
+        "B.Com COMPUTER APPLICATION",
+        "B.Com FINANCE",
+        "B.Sc COMPUTER SCIENCE",
+        "B.Sc ELECTRONICS",
+        "B.Sc GEOGRAPHY",
+        "B.Sc MATHEMATICS",
+        "BACHELOR OF BUSINESS ADMINISTRATION",
+        "BACHELOR OF COMPUTER APPLICATION",
+        "BA ENGLISH LANGUAGE AND LITERATURE",
+        "B.Com COOPERATION"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/886964042",
+        "displayName": "V. V. College of Science & Technology, Kanjikode,Palakkad, Salem - Kochi - Kanyakumari Highway, Attapallam, Palakkad, Kerala, 678621, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2025-26",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Yuvakshetra Institute of Management Studies",
+      "officialUrl": "https://www.yuvakshetra.org/",
+      "address": "Yuvakshetra Institute of Management Studies, Ezhakkad,Mundur, Palakkad",
+      "district": "Palakkad",
+      "lat": 10.8527513,
+      "lon": 76.5425202,
+      "courseIds": [
+        "bcom",
+        "puresci",
+        "psych",
+        "bba",
+        "bca"
+      ],
+      "source": "https://cdc.uoc.ac.in/images/Courses_and_Colleges_2025-2026.pdf#page=78",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "self-financing",
+      "programmes": [
+        "B.Com COMPUTER APPLICATION",
+        "B.Com FINANCE",
+        "B.Com FINANCE ( Addl Batch)",
+        "B.Com TAXATION",
+        "B.Sc COMPUTER SCIENCE",
+        "B.Sc GEOGRAPHY",
+        "B.Sc HOTEL MANAGEMENT & CATERING",
+        "B.Sc HOTEL MANAGEMENT & CATERING",
+        "B.Sc HOTEL MANAGEMENT & CULINARY ARTS",
+        "B.Sc HOTEL MANAGEMENT & CULINARY ARTS",
+        "B.Sc MATHEMATICS",
+        "B.Sc PSYCHOLOGY",
+        "B.Sc PHYSICS",
+        "BA ENGLISH LANGUAGE AND LITERATURE",
+        "BACHELOR OF BUSINESS ADMINISTRATION",
+        "BACHELOR OF COMPUTER APPLICATION",
+        "BACHELOR OF COMPUTER APPLICATION ( Addl)",
+        "B Sc CHEMISTRY"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/375519789",
+        "displayName": "Yuvakshetra Institute of Management Studies, Palakkad-Perintalmanna Road, Kakkad Colony, Kongad, Palakkad, Kerala, 678631, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2025-26",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Global Institute of Architecture",
+      "officialUrl": "https://www.gia.org.in/",
+      "address": "Global Institute of Architecture, Nagripuram. Pathiripala, Palakkad",
+      "district": "Palakkad",
+      "lat": 10.787342,
+      "lon": 76.4543136,
+      "courseIds": [
+        "barch"
+      ],
+      "source": "https://cdc.uoc.ac.in/images/Courses_and_Colleges_2025-2026.pdf#page=80",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "self-financing",
+      "programmes": [
+        "B.Arch"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/954455390",
+        "displayName": "Global Institute Of Architecture (GIA), Peradikkunnu road, Pathiripala, Ottappalam, Palakkad, Kerala, 678642, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2025-26",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Al-Ameen Law College",
+      "officialUrl": "https://alameenlaw.edu.in/",
+      "address": "Al-Ameen Law College, Kulappully, Shoranur, Palakkad.",
+      "district": "Palakkad",
+      "lat": 10.78907,
+      "lon": 76.2948889,
+      "courseIds": [
+        "law"
+      ],
+      "source": "https://cdc.uoc.ac.in/images/Courses_and_Colleges_2025-2026.pdf#page=81",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "self-financing",
+      "programmes": [
+        "BBA LLB"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/451020416",
+        "displayName": "Al Ameen Law College, AL-AMEEN ENGINEERING COLLEGE ROAD, Kulappully, Ottappalam, Palakkad, Kerala, 679122, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2025-26",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "V.R Krishnan Ezhuthachan law college",
+      "officialUrl": "https://www.vrkrishnanezhuthachanlawcollege.com/index.php",
+      "address": "V.R Krishnan Ezhuthachan law college, Elavachery, Nenmara",
+      "district": "Palakkad",
+      "lat": 10.6024035,
+      "lon": 76.6422192,
+      "courseIds": [
+        "law"
+      ],
+      "source": "https://cdc.uoc.ac.in/images/Courses_and_Colleges_2025-2026.pdf#page=81",
+      "verifiedOn": "2026-10-13",
+      "fundingType": "self-financing",
+      "programmes": [
+        "BBA LLB Hons"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/958586849",
+        "displayName": "V R Krishnan Ezhuthachan Law College, Vadakkenchery - Pollachi Road, Vithanassery, Chittur, Palakkad, Kerala, 678508, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2025-26",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Al-Ameen College",
+      "officialUrl": "https://www.alameencollege.org/",
+      "address": "Edathala North P.O.,Aluva",
+      "district": "Ernakulam",
+      "lat": 10.0700751,
+      "lon": 76.368778,
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "bcom",
+        "bca",
+        "bba",
+        "biotech"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=8",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.A Economics Model II (Voc. Insurance)",
+        "B.A Communicative English",
+        "B.Sc. Petrochemicals",
+        "B.Sc. Physics Model II (Voc. Computer Applications)",
+        "B.Com. (Finance & Taxation)",
+        "B.Com. Model II (Computer Applications)",
+        "BTTM",
+        "B.Sc. Computer Science",
+        "BCA",
+        "BBA",
+        "B.Sc. Biotechnology"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/798778765",
+        "displayName": "Al-Ameen College, HMT Road, Nochima, Manalimukku, Kodikuthumala, Aluva, Ernakulam, Kerala, 683563, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Aquinas College",
+      "officialUrl": null,
+      "address": "Edacochin, Cochin",
+      "district": "Ernakulam",
+      "lat": 9.9109113,
+      "lon": 76.289025,
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=13",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.A Economics",
+        "B.A English Model II (Voc.)",
+        "B.Sc. Physics",
+        "B.Sc. Mathematics",
+        "B.Sc. Electronics",
+        "B.Com. Model II (Voc. Marketing)",
+        "B.Com. Model I (Finance & Taxation)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/753469291",
+        "displayName": "Aquinas college Edakochi, Old NH 47, Perumpadappu, Edakochi, Kochi, Ernakulam, Kerala, 682010, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Arafa College of Arts and Science",
+      "officialUrl": null,
+      "address": "Pallichira Road, Pezhakkappilly, Kerala 683541",
+      "district": "Ernakulam",
+      "lat": 10.0239871,
+      "lon": 76.555861,
+      "courseIds": [
+        "bcom",
+        "bca",
+        "civilservices"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=14",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.Com. Model II (Voc. Computer Applications)",
+        "B.Com. Model II (Voc. Finance & Taxation)",
+        "BCA",
+        "B.A English Model I (Language & Literature)",
+        "B.Com. Model II (Voc. Marketing)",
+        "B.Com. Model I (Computer Applications)",
+        "B.Sc. Computer Science",
+        "B.A Economics Model II (Voc. Foreign Trade)",
+        "B.Com. Model I (Co-operation)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/966221427",
+        "displayName": "Arafa College of Arts and Science, എം സി റോഡ്, Thattuparambu, Kizhakkekara, Pezhakkappilly, Muvattupuzha, Ernakulam, Kerala, 683541, India"
+      },
+      "fundingType": "UnAided",
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Catholicate College",
+      "officialUrl": "https://www.catholicatecollege.com/",
+      "address": "Pathanamthitta",
+      "district": "Pathanamthitta",
+      "lat": 9.2581496,
+      "lon": 76.7801828,
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "bcom",
+        "bca"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=31",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.A English",
+        "B.A Hindi",
+        "B.A Malayalam",
+        "B.A History",
+        "B.A Economics",
+        "B.Sc. Mathematics",
+        "B.Sc. Physics",
+        "B.Sc. Chemistry",
+        "B.Sc. Botany",
+        "B.Sc. Zoology",
+        "B.Com.",
+        "B.Com. Model I (Computer Applications)",
+        "BCA"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/1000751764",
+        "displayName": "Catholicate College, church road, Azhoor, Pathanamthitta, Kozhenchery, Pathanamthitta, Kerala, 689645, India"
+      },
+      "coordPrecision": "building",
+      "programmesAsOf": "2026-10-13",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "KKTM Govt",
+      "officialUrl": null,
+      "address": "KKTM Govt, College, Pullut, Thrissur, 680 663(Est.1965)",
+      "district": "Thrissur",
+      "lat": 10.2394071,
+      "lon": 76.211823,
+      "courseIds": [
+        "puresci"
+      ],
+      "source": "https://cdc.uoc.ac.in/images/Courses_and_Colleges_2025-2026.pdf#page=83",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.Sc APPLIED PHYSICS",
+        "B.Sc BOTANY",
+        "B.Sc MATHEMATICS",
+        "B.Sc POLYMER CHEMISTRY",
+        "B.Sc ZOOLOGY",
+        "BA HISTORY",
+        "BA MALAYALAM LANGUAGE AND LITERATURE",
+        "BACHELOR OF TRAVEL AND TOURISM"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/1010181898",
+        "displayName": "KKTM College, Panthalalukal temple road, Pullut, chappara, Kodungallur, Thrissur, Kerala, 680663, India"
+      },
+      "fundingType": "Government",
+      "coordPrecision": "building",
+      "programmesAsOf": "2025-26",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Sri. C. Achutha Menon Government. College",
+      "officialUrl": null,
+      "address": "Sri. C. Achutha Menon Government. College, Kuttanellur, Thrissur,680 001",
+      "district": "Thrissur",
+      "lat": 10.5002587,
+      "lon": 76.2544365,
+      "courseIds": [
+        "bcom",
+        "stats",
+        "psych",
+        "civilservices",
+        "bba",
+        "puresci"
+      ],
+      "source": "https://cdc.uoc.ac.in/images/Courses_and_Colleges_2025-2026.pdf#page=84",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.Com FINANCE",
+        "B.Sc COMPUTER SCIENCE",
+        "B.Sc STATISTICS",
+        "B.Sc PSYCHOLOGY",
+        "BA ECONOMICS",
+        "BA ENGLISH LANGUAGE AND LITERATURE",
+        "BA HISTORY",
+        "BACHELOR OF BUSINESS ADMINISTRATION",
+        "B.Sc MATHEMATICS"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/4421665774",
+        "displayName": "Sri C. Achutha Menon Government College, Mannuthy Urakkam Road, Nadathara, Thrissur, Kerala, 680751, India"
+      },
+      "fundingType": "Government",
+      "coordPrecision": "building",
+      "programmesAsOf": "2025-26",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Govt. College, Malappuram",
+      "officialUrl": null,
+      "address": "Govt. College, Malappuram,-676 509",
+      "district": "Malappuram",
+      "lat": 11.0570947,
+      "lon": 76.0954527,
+      "courseIds": [
+        "bcom",
+        "puresci",
+        "civilservices"
+      ],
+      "source": "https://cdc.uoc.ac.in/images/Courses_and_Colleges_2025-2026.pdf#page=32",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.Com  FINANCE",
+        "B.Sc CHEMISTRY",
+        "B.Sc PHYSICS",
+        "BA ARABIC LANGUAGE AND LITERATURE",
+        "BA ECONOMICS",
+        "BA HISTORY",
+        "BA ISLAMIC HISTORY",
+        "BA MALAYALAM LANGUAGE AND LITERATURE",
+        "BA URDU LANGUAGE AND LITERATURE"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/371915166",
+        "displayName": "Government College Malappuram (GCM), Govt College Road, Uphill, Malappuram, Ernad, Malappuram, Kerala, 676509, India"
+      },
+      "fundingType": "Government",
+      "coordPrecision": "building",
+      "programmesAsOf": "2025-26",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Government Arts and Science College, Thavanur",
+      "officialUrl": null,
+      "address": "Government Arts and Science College, Thavanur, Ayankalam Post, Malappuram 679 573",
+      "district": "Malappuram",
+      "lat": 10.8299188,
+      "lon": 76.0029739,
+      "courseIds": [
+        "bcom"
+      ],
+      "source": "https://cdc.uoc.ac.in/images/Courses_and_Colleges_2025-2026.pdf#page=33",
+      "verifiedOn": "2026-10-13",
+      "programmes": [
+        "B.Com CO-OPERATION",
+        "BA ENGLISH LANGUAGE AND LITERATURE",
+        "BA SOCIOLOGY"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/933495246",
+        "displayName": "Government Arts and Science College, Thavanur, Kaladi,parappuram road, Ambedkar SC Colony, Tavanoor, Ponnani, Malappuram, Kerala, 679582, India"
+      },
+      "fundingType": "Government",
+      "coordPrecision": "building",
+      "programmesAsOf": "2025-26",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Aman College of Science & Technology",
+      "officialUrl": null,
+      "address": "Paippad, Changanacherry, Kottayam",
+      "district": "Kottayam",
+      "lat": 9.4246528,
+      "lon": 76.5849735,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bcom",
+        "bba",
+        "bca",
+        "puresci"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=12",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Com. Model II (Voc. Computer Applications)",
+        "BBA",
+        "BCA",
+        "B.A English Model III Literature, Communication & Journalism (Triple Main)",
+        "B.Com. Model II (Voc. Finance & Taxation)",
+        "B.Sc. Mathematics Model II (Voc. Computer Science)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/425164768",
+        "displayName": "Paipad, Changanassery, Kottayam, Kerala, 686537, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Baker College for Women",
+      "officialUrl": "https://www.bakerwomenscollege.ac.in/",
+      "address": "CMS College Rd, near SBT, Chungam, Kottayam, Kerala 686001",
+      "district": "Kottayam",
+      "lat": 9.6025432,
+      "lon": 76.5174889,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bcom",
+        "bca",
+        "puresci"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=17",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Com. Model II (Voc. Computer Applications)",
+        "B.Com. Model II (Voc. Finance & Taxation)",
+        "BCA",
+        "B.Com. Model I (Finance & Taxation)",
+        "B.Sc Mathematics Model I"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/8412468052",
+        "displayName": "Chungam, Nagampadam, Kottayam, Kerala, 686017, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "BCM College",
+      "officialUrl": "https://www.bcmcollege.org/",
+      "address": "Kottayam-Kumily Rd, Kottayam, Kerala 686001",
+      "district": "Kottayam",
+      "lat": 9.591564,
+      "lon": 76.5221599,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=21",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.A English",
+        "B.A English Model II (Voc. Administrative Assistant)",
+        "B.A English (Communication & Journalism) (Triple Main)",
+        "B.A History",
+        "B.A Economics",
+        "B.A Sociology",
+        "B.Sc. Mathematics",
+        "B.Sc. Physics",
+        "B.Sc. Chemistry",
+        "B.Sc. Botany",
+        "B.Sc. Zoology",
+        "B.Sc. Family & Community Science",
+        "B.Sc. Computer Science",
+        "B.Com. (Finance & Taxation)",
+        "B.Com. Model I (Computer Applications)",
+        "B.Sc. Food Science & Quality Control"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/297681854",
+        "displayName": "Kottayam, Kerala, 686001, India"
+      },
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Bishop Kurialacherry College for Women",
+      "officialUrl": null,
+      "address": "Amalagiri P.O., kottayam",
+      "district": "Kottayam",
+      "lat": 9.6488632,
+      "lon": 76.534698,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=27",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.A Economics",
+        "B.A Malayalam Model II (Voc. Copy Editing)",
+        "B.A English",
+        "B.Sc. Mathematics",
+        "B.Sc. Chemistry",
+        "B.Sc. Botany Model II (Voc. Food Microbiology)",
+        "B.Com. Model III (Computer Applications)",
+        "B.Com. Model I (Finance & Taxation)",
+        "B.Sc. Geology & Water Management"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/relation/12846542",
+        "displayName": "Amalagiri, Ammanchery, Kottayam, Kerala, India"
+      },
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Bishop Speechly College for Advanced Studies",
+      "officialUrl": "https://www.bishopspeechlycollege.ac.in/",
+      "address": "Buchanan Campus, Pallom",
+      "district": "Kottayam",
+      "lat": 9.528549,
+      "lon": 76.514907,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bcom",
+        "bba",
+        "bca"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=28",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Com. Model II (Voc. Computer Applications)",
+        "BBA",
+        "BCA",
+        "B.Com. Model II (Voc. Finance & Taxation)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/2444946668",
+        "displayName": "Pallom, Kottayam, Kerala, 686007, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "College of Applied Science, Kaduthuruthy",
+      "officialUrl": null,
+      "address": "Njeezhoor.P.O, Kaduthuruthy,Kottayam-686612",
+      "district": "Kottayam",
+      "lat": 9.7928907,
+      "lon": 76.5263341,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=41",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Sc. Computer Science",
+        "B.Sc. Electronics",
+        "B.Com. Model III (Voc. Computer Applications)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/3875946117",
+        "displayName": "Njeezhoor, Vaikom, Kottayam, Kerala, 686612, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "College of Applied Science, Kanjirappally",
+      "officialUrl": null,
+      "address": "Govt. High School Campus, Petta, Kanjirappally, Kottayam-686507",
+      "district": "Kottayam",
+      "lat": 9.5583077,
+      "lon": 76.791361,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=43",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Sc. Computer Science",
+        "B.Com. Model III (Voc. Computer Applications)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/2272004767",
+        "displayName": "Kanjirappally, Kottayam, Kerala, 686507, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "CSI College of Legal Studies",
+      "officialUrl": null,
+      "address": "Kanakkary, Ettumanoor,",
+      "district": "Kottayam",
+      "lat": 9.6705152,
+      "lon": 76.557804,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "law"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=49",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.A LLB",
+        "B.Com. LLB (5 Year)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/280902307",
+        "displayName": "Ettumanoor, Kottayam, Kerala, 686631, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Devamatha College",
+      "officialUrl": null,
+      "address": "Kuravilangad",
+      "district": "Kottayam",
+      "lat": 9.7573135,
+      "lon": 76.5615919,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=53",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.A English",
+        "B.A Malayalam",
+        "B.A Economics",
+        "B.A English Model III Literature, Communication & Journalism (Triple Main)",
+        "B.Sc. Mathematics",
+        "B.Sc. Physics",
+        "B.Sc. Chemistry",
+        "B.Sc. Botany",
+        "B.Sc. Zoology",
+        "B.Com. (Computer Applications)",
+        "B.Com. Model I (Taxation)",
+        "B.Com. (Co-Operation)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/10549077366",
+        "displayName": "Kuravilangad, Meenachil, Kottayam, Kerala, 686633, India"
+      },
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Devaswam Board College",
+      "officialUrl": null,
+      "address": "Vaikom PO Kottayam",
+      "district": "Kottayam",
+      "lat": 9.7497841,
+      "lon": 76.3926003,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=54",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Sc. Electronics",
+        "B.Com. Model II (Voc. Computer Applications)",
+        "BTS",
+        "B.A Malayalam Model II Language & Literature (Voc. Copy Writing)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/5813956864",
+        "displayName": "Vaikom, Kottayam, Kerala, 686141, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Fr. Porukara CMI College of Advanced Studies",
+      "officialUrl": null,
+      "address": "Monastery Campus, Champakulam, Kuttanad,",
+      "district": "Alappuzha",
+      "lat": 9.408063,
+      "lon": 76.4115308,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bcom",
+        "bca"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=57",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Com. Model I",
+        "BCA",
+        "B.Com. Model II (Voc. Finance & Taxation)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/8259228303",
+        "displayName": "Champakulam, Kuttanad, Alappuzha, Kerala, 688505, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Institute of Nursing Education, Gandhinagar",
+      "officialUrl": "https://sme.edu.in/",
+      "address": "Gandhinagar P.O Kottayam",
+      "district": "Kottayam",
+      "lat": 9.6309385,
+      "lon": 76.5204879,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "nursing"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=253",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Sc. Nursing"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/way/782427045",
+        "displayName": "Gandhinagar Post Office, Kottayam - Medical College Bypass Road, Ambalakavala, Mannanam, Kottayam, Kerala, 686008, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Institute of Nursing Education, Marangattuppally, Pala",
+      "officialUrl": "https://sme.edu.in/",
+      "address": "Andoor, Marangattuppally, Pala 686635",
+      "district": "Kottayam",
+      "lat": 9.7380805,
+      "lon": 76.6218711,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "nursing"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=255",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Sc. Nursing"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/679642709",
+        "displayName": "Andoor, Meenachil, Kottayam, Kerala, 686635, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Kuriakose Elias College",
+      "officialUrl": null,
+      "address": "Mannanam",
+      "district": "Kottayam",
+      "lat": 9.6483398,
+      "lon": 76.5209261,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "civilservices",
+        "psych",
+        "puresci",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=83",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.A English",
+        "B.A Economics",
+        "B.A Psychology",
+        "B.A History Model II (Voc. Communication & Publishing Science)",
+        "B.Sc. Mathematics",
+        "B.Sc. Physics",
+        "B.Sc. Physics Model II (Applied Electronics)",
+        "B.Sc. Chemistry",
+        "B.Sc. Botany",
+        "B.Sc. Zoology",
+        "B.Sc. Psychology",
+        "B.Com. (Computer Applications)",
+        "B.Com. Model I (Computer Applications)",
+        "B.Com. Model I (Taxation)",
+        "B.Com. (Computer Applications)",
+        "B.Sc. Computer Applications (3 main)",
+        "B.Voc. Retail Management & Information Technology",
+        "B.Voc. Marketing Management & Information Technology"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/2854340028",
+        "displayName": "Mannanam, Kottayam, Kerala, 686561, India"
+      },
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Kuriakose Gregorios College",
+      "officialUrl": "https://www.kgcollege.ac.in/",
+      "address": "Pampady",
+      "district": "Kottayam",
+      "lat": 9.5656334,
+      "lon": 76.6443645,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "bcom",
+        "bba"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=84",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.A Economics",
+        "B.A English Model I Language & Literature",
+        "B.Sc. Physics",
+        "B.Sc. Chemistry",
+        "B.Sc. Zoology",
+        "B.Com.",
+        "BBA"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/594884345",
+        "displayName": "Pampady, Kottayam, Kerala, 686502, India"
+      },
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Labour India College and Art & Science",
+      "officialUrl": null,
+      "address": "Labour India Hills,Marangattupilly, Kottayam, Kerala,686 635",
+      "district": "Kottayam",
+      "lat": 9.7424064,
+      "lon": 76.6121494,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bcom",
+        "psych",
+        "civilservices"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=85",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Com. Model II (Voc. Finance & Taxation)",
+        "B.A English Model III Literature, Communication & Journalism (Triple Main)",
+        "B.Sc. Psychology",
+        "B.A Economics Model I"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/705518470",
+        "displayName": "Marangattupilly, Meenachil, Kottayam, Kerala, 686635, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "M C Varghese College of Arts & Science",
+      "officialUrl": null,
+      "address": "Mangalam Campus, Ettumanoor PO,Kottayam,Kerala-686631",
+      "district": "Kottayam",
+      "lat": 9.6705152,
+      "lon": 76.557804,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bcom",
+        "bca",
+        "bba"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=87",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Com. Model II (Voc. Computer Applications)",
+        "BCA",
+        "BBA",
+        "B.Com. Model I (Finance & Taxation)",
+        "B.A Multimedia",
+        "B.A Animation & Graphic Design"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/280902307",
+        "displayName": "Ettumanoor, Kottayam, Kerala, 686631, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Mar Kuriakose Arts & Science",
+      "officialUrl": null,
+      "address": "Mar Kuriakose Arts & Science,Puthuvely",
+      "district": "Kottayam",
+      "lat": 9.8303339,
+      "lon": 76.5934234,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bcom",
+        "bba",
+        "bca"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=98",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Com. Model II (Voc. Computer Applications)",
+        "BBA",
+        "B.Com. Model II (Voc. Finance & Taxation)",
+        "BCA"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/2905534538",
+        "displayName": "Puthuveli, Meenachil, Kottayam, Kerala, 686636, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "MES College, Erattupetta",
+      "officialUrl": null,
+      "address": "CCM Complex, Erattupetta,",
+      "district": "Kottayam",
+      "lat": 9.6879884,
+      "lon": 76.7797651,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bba",
+        "bca",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=112",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "BBA",
+        "BCA",
+        "B.Com. Model II (Computer Applications)",
+        "B.Com. Model II (Finance & Taxation)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/594885733",
+        "displayName": "Erattupetta, Meenachil, Kottayam, Kerala, 686122, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "MES College, Erumely",
+      "officialUrl": "https://www.meserumelycollege.ac.in/",
+      "address": "Propose P.O.,Erumely, Kottayam",
+      "district": "Kottayam",
+      "lat": 9.4813743,
+      "lon": 76.8448927,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bca",
+        "bba",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=113",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "BCA",
+        "BBA",
+        "B.Sc. Electronics",
+        "B.Com. Model II (Voc. Computer Applications)",
+        "B.Com. Model II (Voc. Finance & Taxation)",
+        "B.Com. Model II (Voc. Marketing)",
+        "B.Com. Model III (Office Management & Secretarial Practice)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/861312563",
+        "displayName": "Erumely, Kanjirappally, Kottayam, Kerala, 686509, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "MES Golden Jubilee College",
+      "officialUrl": null,
+      "address": "Kochumattom, Payyappady.P.O,",
+      "district": "Kottayam",
+      "lat": 9.566064,
+      "lon": 76.5946592,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bcom",
+        "bba",
+        "bca"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=115",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Com. Model II (Voc. Computer Applications)",
+        "B.Com. Model II (Voc. Finance & Taxation)",
+        "B.Com. Model II (Voc. Marketing)",
+        "BBA",
+        "BCA",
+        "B.Com. Model I (Co-operation)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/11757443036",
+        "displayName": "Payyappady, Kottayam, Kerala, 686011, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "MGM NSS College",
+      "officialUrl": null,
+      "address": "Lakkattoor, Kooroppada, Kottayam",
+      "district": "Kottayam",
+      "lat": 9.617036,
+      "lon": 76.6439549,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bcom",
+        "bca"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=117",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Com. Model I (Finance & Taxation)",
+        "B.Com. Model I (Computer Applications)",
+        "BCA"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/11463481894",
+        "displayName": "Lakkattoor, Kottayam, Kerala, 686564, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "PG Radhakrishnan Memorial Sree Narayana College",
+      "officialUrl": null,
+      "address": "Asan Hills, Channanikadu, Kottayam",
+      "district": "Kottayam",
+      "lat": 9.5339821,
+      "lon": 76.5318995,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bcom",
+        "bca"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=130",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Com. Model II (Voc. Computer Applications)",
+        "BCA"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/relation/12850998",
+        "displayName": "Channanikad, Chingavanam, Paruthumpara, Kottayam, Kerala, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "PGM College",
+      "officialUrl": null,
+      "address": "PGM College, Devagiri P.O, Kangazha",
+      "district": "Kottayam",
+      "lat": 9.533939,
+      "lon": 76.6712969,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bca",
+        "bcom",
+        "bba"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=131",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Sc. Microbiology",
+        "BCA",
+        "B.Com. Model II (Voc. Computer Applications)",
+        "B.Com. Model II (Voc. Finance & Taxation)",
+        "BBA"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/3960116857",
+        "displayName": "Kangazha, Changanassery, Kottayam, Kerala, 686521, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "PRDS College of Arts & Science",
+      "officialUrl": null,
+      "address": "Amarapuram, Amara P. O, Changanacherry, Kottayam District,Pin - 686546",
+      "district": "Kottayam",
+      "lat": 9.4465151,
+      "lon": 76.5403096,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bcom",
+        "civilservices"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=132",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Com. Model I (Co-operation)",
+        "B.A English Model I",
+        "B.A Economics Model I"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/418995475",
+        "displayName": "Changanassery, Kottayam, Kerala, 686101, India"
+      },
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "R Sankar Smaraka Sree Narayana College",
+      "officialUrl": null,
+      "address": "Nedumkunnam, Changanacherry",
+      "district": "Kottayam",
+      "lat": 9.5092242,
+      "lon": 76.6646618,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bcom",
+        "bba"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=134",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.A English Model I Language & Literature",
+        "B.Com. Model I (Finance & Taxation)",
+        "BBA"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/3268632904",
+        "displayName": "Nedumkunnam, Changanassery, Kottayam, Kerala, 686542, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Saintgits College of Applied Sciences",
+      "officialUrl": null,
+      "address": "Pathamuttom PO Kottayam",
+      "district": "Kottayam",
+      "lat": 9.5003469,
+      "lon": 76.5519065,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bcom",
+        "bca",
+        "bba",
+        "civilservices"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=144",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Com. Model III (Voc. Computer Applications)",
+        "BCA",
+        "BBA",
+        "B.Com. Model III (Voc. Taxation)",
+        "B.A Corporate Economics"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/12474186945",
+        "displayName": "Pathamuttom, Kottayam, Kerala, 686538, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "School of Indian Legal Thought",
+      "officialUrl": null,
+      "address": "Suryakalady Hills, S.H. Mount P.O.",
+      "district": "Kottayam",
+      "lat": 9.6121112,
+      "lon": 76.5279065,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "law"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=154",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.A LLB"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/relation/12847577",
+        "displayName": "S H Mount, Kumaranalloor, Kottayam, Kerala, India"
+      },
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "School of Technology & Applied Sciences",
+      "officialUrl": null,
+      "address": "Pullarikunnu, Malloossery P.O., Kottayam-686 041",
+      "district": "Kottayam",
+      "lat": 9.6068881,
+      "lon": 76.5193313,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "cyber"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=237",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Sc. Computer Science",
+        "B.Sc. Cyber Forensic"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/relation/12847575",
+        "displayName": "Mallusserry, Nagampadam, Kottayam, Kerala, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Shermount College of Arts & Commerce",
+      "officialUrl": null,
+      "address": "Kottayam, Kanakappalam",
+      "district": "Kottayam",
+      "lat": 9.463677,
+      "lon": 76.8350378,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bcom",
+        "civilservices",
+        "bca"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=166",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Com. Model I (Computer Applications)",
+        "B.Com. Model II (Voc. Finance & Taxation)",
+        "B.A Economics Model I",
+        "BCA",
+        "B.A English Model I Language & Literature",
+        "B.Com. Model II (Voc. Computer Applications)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/10857565631",
+        "displayName": "Kanakappalam, Erumely, Kanjirappally, Kottayam, Kerala, 686509, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Sree Narayana Arts & Science College",
+      "officialUrl": null,
+      "address": "Kumarakom, Kottayam",
+      "district": "Kottayam",
+      "lat": 9.5960545,
+      "lon": 76.4305378,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "puresci",
+        "bcom",
+        "bba"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=177",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "BTS",
+        "B.Sc. Physics",
+        "B.Com. Model I (Computer Applications)",
+        "BBA"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/245584504",
+        "displayName": "Kumarakom, Kottayam, Kerala, 686563, India"
+      },
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Sree Narayana Paramahamsa College of Arts & Science",
+      "officialUrl": null,
+      "address": "Sree Narayana Paramahamsa College of Arts & Science, Poonjar, Meenachil, Kottayam",
+      "district": "Kottayam",
+      "lat": 9.6737595,
+      "lon": 76.8130292,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bcom",
+        "bba"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=184",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.A English Model I Language & Literature",
+        "B.Com. Model I (Finance & Taxation)",
+        "B.Com. Model I (Computer Applications)",
+        "B.Com. Model I (Finance & Taxation)",
+        "B.Com. Model I (Computer Applications)",
+        "B.A English Model I Language & Literature",
+        "BBA",
+        "B.Sc. Computer Science"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/2280977115",
+        "displayName": "Poonjar, Meenachil, Kottayam, Kerala, 686581, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Sree Vidyadhi Raja NSS College",
+      "officialUrl": "https://www.svrnsscollege.com/",
+      "address": "Theerthapadapuram P.O., Kottayam",
+      "district": "Kottayam",
+      "lat": 9.5631978,
+      "lon": 76.6995577,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "civilservices",
+        "puresci",
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=188",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.A Economics",
+        "B.A English Model II (Voc. TELC)",
+        "B.Sc. Mathematics",
+        "B.Sc. Physics",
+        "B.Sc. Chemistry",
+        "B.Sc. Botany",
+        "B.Com."
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/649325177",
+        "displayName": "Vazhoor, Changanassery, Kottayam, Kerala, 686504, India"
+      },
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "St. Joseph’s Institute of Hotel Management & Catering Technology",
+      "officialUrl": null,
+      "address": "Pala, Kottayam – 686 579",
+      "district": "Kottayam",
+      "lat": 9.7130742,
+      "lon": 76.6831302,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bhm",
+        "bcom",
+        "bba",
+        "bca"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=199",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "BHM",
+        "B.Com. Model II (Voc. Computer Applications)",
+        "B.Com. Model II (Voc. Finance & Taxation)",
+        "BBA",
+        "B.Com. Model II (Voc. Travel & Tourism)",
+        "BCA"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/716863176",
+        "displayName": "Pala, Meenachil, Kottayam, Kerala, 686575, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    },
+    {
+      "name": "Viswabharathi S N Arts & Science College",
+      "officialUrl": null,
+      "address": "Bhajanamadom, Njeezhoor, Kottayam",
+      "district": "Kottayam",
+      "lat": 9.7928907,
+      "lon": 76.5263341,
+      "coordPrecision": "locality",
+      "courseIds": [
+        "bcom"
+      ],
+      "source": "https://www.mgu.ac.in/affiliated-colleges/?id=213",
+      "verifiedOn": "2026-10-13",
+      "programmesAsOf": "2026-10-13",
+      "programmes": [
+        "B.Com. Model II (Voc. Computer Applications)",
+        "B.Com. Model I (Finance & Taxation)",
+        "B.A English Model I (Language & Literature)"
+      ],
+      "geocoding": {
+        "source": "https://www.openstreetmap.org/node/3875946117",
+        "displayName": "Njeezhoor, Vaikom, Kottayam, Kerala, 686612, India"
+      },
+      "fundingType": "UnAided",
+      "officialUrlCheckedOn": "2026-10-13"
+    }
+  ]
+}

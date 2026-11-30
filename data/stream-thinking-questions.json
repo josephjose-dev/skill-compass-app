@@ -1,0 +1,928 @@
+{
+  "version": "2026-10-14.1",
+  "source": "docs/stream-thinking-questions.md",
+  "groups": {
+    "bio_math": [
+      {
+        "id": "T_bio_math_1",
+        "dimension": "work_style",
+        "question": "In the physics lab, your metre bridge readings don't match what the textbook predicts. You have 20 minutes left. What do you do first?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Check every connection and the instruments",
+            "relates_to": {
+              "coreeng": 3
+            }
+          },
+          {
+            "id": "b",
+            "text": "Plot the readings and look for a pattern in the errors",
+            "relates_to": {
+              "stats": 2,
+              "aiml": 1
+            }
+          },
+          {
+            "id": "c",
+            "text": "Ask what real-world reason could make nature differ from the book",
+            "relates_to": {
+              "puresci": 3
+            }
+          },
+          {
+            "id": "d",
+            "text": "Redo it slowly from the start, writing down every step",
+            "relates_to": {
+              "bpharm": 2,
+              "biotech": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "T_bio_math_2",
+        "dimension": "interest",
+        "question": "You can choose one investigatory project this year. Which would you pick?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Test foods from local shops for adulterants",
+            "relates_to": {
+              "nutr": 2,
+              "bpharm": 1
+            }
+          },
+          {
+            "id": "b",
+            "text": "Build and test a small transformer or light-sensor circuit",
+            "relates_to": {
+              "coreeng": 2,
+              "puresci": 1
+            }
+          },
+          {
+            "id": "c",
+            "text": "Study how temperature and pH change the digestion of starch by saliva",
+            "relates_to": {
+              "biotech": 2,
+              "med": 1
+            }
+          },
+          {
+            "id": "d",
+            "text": "Model real data in GeoGebra or a spreadsheet",
+            "relates_to": {
+              "stats": 2,
+              "aiml": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "T_bio_math_3",
+        "dimension": "values",
+        "question": "Your investigatory project report is finished. Which result would make you proudest?",
+        "options": [
+          {
+            "id": "a",
+            "text": "A working model or device that others can use",
+            "relates_to": {
+              "coreeng": 2,
+              "barch": 1
+            }
+          },
+          {
+            "id": "b",
+            "text": "A pattern in your data that surprises your teacher",
+            "relates_to": {
+              "puresci": 2,
+              "biotech": 1
+            }
+          },
+          {
+            "id": "c",
+            "text": "A health chart that helps people understand their own check-up",
+            "relates_to": {
+              "nutr": 2,
+              "nursing": 1
+            }
+          },
+          {
+            "id": "d",
+            "text": "A program that others copy because it saves them time",
+            "relates_to": {
+              "aiml": 2,
+              "bca": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "T_bio_math_4",
+        "dimension": "admired_model",
+        "question": "Your Class 12 chapters are done. Whose work would you look up first, out of curiosity?",
+        "options": [
+          {
+            "id": "a",
+            "text": "A scientist who helped develop a vaccine",
+            "relates_to": {
+              "biotech": 2,
+              "bpharm": 2
+            }
+          },
+          {
+            "id": "b",
+            "text": "A doctor known for solving hard diagnoses",
+            "relates_to": {
+              "med": 3
+            }
+          },
+          {
+            "id": "c",
+            "text": "An engineer who designs satellites or chips",
+            "relates_to": {
+              "coreeng": 2,
+              "puresci": 1
+            }
+          },
+          {
+            "id": "d",
+            "text": "A researcher who trains AI to read medical scans",
+            "relates_to": {
+              "aiml": 2,
+              "med": 1
+            }
+          }
+        ]
+      }
+    ],
+    "bio": [
+      {
+        "id": "T_bio_1",
+        "dimension": "work_style",
+        "question": "Your Biology record book is due tomorrow. What would you spend most of the evening on?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Neat, well-labelled diagrams of slides and specimens",
+            "relates_to": {
+              "vc": 2,
+              "uiux": 1
+            }
+          },
+          {
+            "id": "b",
+            "text": "Writing each observation and result exactly as seen",
+            "relates_to": {
+              "nursing": 2,
+              "bpharm": 1
+            }
+          },
+          {
+            "id": "c",
+            "text": "Working out why each result came out that way",
+            "relates_to": {
+              "biotech": 2,
+              "med": 1
+            }
+          },
+          {
+            "id": "d",
+            "text": "Helping a classmate who is far behind finish theirs",
+            "relates_to": {
+              "bsw": 2,
+              "psych": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "T_bio_2",
+        "dimension": "interest",
+        "question": "Your Biology teacher asks each pair to make one model or demo for the class. Which would you pick?",
+        "options": [
+          {
+            "id": "a",
+            "text": "A model of joints and muscles showing how a limb moves",
+            "relates_to": {
+              "bpt": 3
+            }
+          },
+          {
+            "id": "b",
+            "text": "A display tracing food through digestion and what each nutrient does",
+            "relates_to": {
+              "nutr": 3
+            }
+          },
+          {
+            "id": "c",
+            "text": "A chart showing how a germ spreads and how the body fights it",
+            "relates_to": {
+              "med": 2,
+              "nursing": 1
+            }
+          },
+          {
+            "id": "d",
+            "text": "A demo of extracting DNA from papaya or peas",
+            "relates_to": {
+              "biotech": 3
+            }
+          }
+        ]
+      },
+      {
+        "id": "T_bio_3",
+        "dimension": "values",
+        "question": "In the Zoology lab you learn to test urine for sugar. Which use of this skill would feel most worth your time?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Running free checks at a village health camp",
+            "relates_to": {
+              "nursing": 2,
+              "bsw": 1
+            }
+          },
+          {
+            "id": "b",
+            "text": "Inventing a cheaper, easier test strip",
+            "relates_to": {
+              "bpharm": 2,
+              "biotech": 2
+            }
+          },
+          {
+            "id": "c",
+            "text": "Teaching families what the result means for their meals",
+            "relates_to": {
+              "nutr": 3
+            }
+          },
+          {
+            "id": "d",
+            "text": "Supporting someone who is scared of the diagnosis",
+            "relates_to": {
+              "psych": 3
+            }
+          }
+        ]
+      },
+      {
+        "id": "T_bio_4",
+        "dimension": "doubt",
+        "question": "People often expect Biology students to choose medicine. Which of these sounds closest to your own thinking?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Medicine takes too many years of study for me",
+            "relates_to": {
+              "nursing": 2,
+              "bpt": 1
+            }
+          },
+          {
+            "id": "b",
+            "text": "I want science work, but not emergency bedside work",
+            "relates_to": {
+              "bpharm": 2,
+              "biotech": 1
+            }
+          },
+          {
+            "id": "c",
+            "text": "I want to work with people's minds and lives, not bodies",
+            "relates_to": {
+              "psych": 2,
+              "bsw": 1
+            }
+          },
+          {
+            "id": "d",
+            "text": "I do want medicine; the competition is what worries me",
+            "relates_to": {
+              "med": 3
+            }
+          }
+        ]
+      }
+    ],
+    "math": [
+      {
+        "id": "T_math_1",
+        "dimension": "work_style",
+        "question": "Your group of three has six months for a computer science project. What do you do first?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Visit local shops and ask what problems they face",
+            "relates_to": {
+              "bba": 2,
+              "bca": 1
+            }
+          },
+          {
+            "id": "b",
+            "text": "Sketch the screens on paper and show them to friends",
+            "relates_to": {
+              "uiux": 3
+            }
+          },
+          {
+            "id": "c",
+            "text": "Decide what data to store and how to protect it",
+            "relates_to": {
+              "cyber": 2,
+              "bca": 1
+            }
+          },
+          {
+            "id": "d",
+            "text": "Work out the maths that will make it give good answers",
+            "relates_to": {
+              "aiml": 2,
+              "stats": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "T_math_2",
+        "dimension": "strength",
+        "question": "In your maths lab viva, you must explain one applet or activity you made. Which part could you explain most confidently?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Why the formula works underneath",
+            "relates_to": {
+              "puresci": 2,
+              "stats": 1
+            }
+          },
+          {
+            "id": "b",
+            "text": "What the result means in a real situation",
+            "relates_to": {
+              "stats": 2,
+              "fintech": 1
+            }
+          },
+          {
+            "id": "c",
+            "text": "How I built it, step by step",
+            "relates_to": {
+              "bca": 2,
+              "coreeng": 1
+            }
+          },
+          {
+            "id": "d",
+            "text": "How it looks, so anyone can follow it",
+            "relates_to": {
+              "uiux": 2,
+              "barch": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "T_math_3",
+        "dimension": "interest",
+        "question": "Your computer lab asks for a 'Kerala Tourism' web page. Which part would you put the most effort into?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Photos, colours and a layout that makes people want to visit",
+            "relates_to": {
+              "vc": 2,
+              "uiux": 1
+            }
+          },
+          {
+            "id": "b",
+            "text": "Clean code and links that work on any phone",
+            "relates_to": {
+              "bca": 3
+            }
+          },
+          {
+            "id": "c",
+            "text": "Tables that compare costs and distances so people can plan",
+            "relates_to": {
+              "stats": 2,
+              "fintech": 1
+            }
+          },
+          {
+            "id": "d",
+            "text": "Tour packages and bookings that a travel business could run",
+            "relates_to": {
+              "aviation": 2,
+              "bhm": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "T_math_4",
+        "dimension": "doubt",
+        "question": "People often expect Maths students to become engineers. Which sounds closest to your own thinking?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Yes, I want to design and build things that work",
+            "relates_to": {
+              "coreeng": 2,
+              "bca": 1
+            }
+          },
+          {
+            "id": "b",
+            "text": "I like Maths itself more than what it's used for",
+            "relates_to": {
+              "puresci": 2,
+              "stats": 1
+            }
+          },
+          {
+            "id": "c",
+            "text": "I want to use Maths for money and business decisions",
+            "relates_to": {
+              "fintech": 2,
+              "bba": 1
+            }
+          },
+          {
+            "id": "d",
+            "text": "I want to use my problem-solving in law or public service",
+            "relates_to": {
+              "law": 2,
+              "civilservices": 1
+            }
+          }
+        ]
+      }
+    ],
+    "pc_cs": [
+      {
+        "id": "T_pc_cs_1",
+        "dimension": "work_style",
+        "question": "Your program prints the wrong answer and the lab record is due today. What do you do first?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Trace it one step at a time, printing values as I go",
+            "relates_to": {
+              "bca": 3
+            }
+          },
+          {
+            "id": "b",
+            "text": "Feed it odd inputs to see what breaks it",
+            "relates_to": {
+              "cyber": 3
+            }
+          },
+          {
+            "id": "c",
+            "text": "Ask a friend to try it and say what confused them",
+            "relates_to": {
+              "uiux": 2,
+              "psych": 1
+            }
+          },
+          {
+            "id": "d",
+            "text": "Re-read the question to check I solved the right problem",
+            "relates_to": {
+              "bba": 2
+            }
+          }
+        ]
+      },
+      {
+        "id": "T_pc_cs_2",
+        "dimension": "interest",
+        "question": "Chemistry gives you a project to choose. Which would you pick?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Extract oil from cardamom or ajwain and compare yields",
+            "relates_to": {
+              "bpharm": 2,
+              "bhm": 1
+            }
+          },
+          {
+            "id": "b",
+            "text": "Test how a preservative keeps food fresh at different temperatures",
+            "relates_to": {
+              "bhm": 3
+            }
+          },
+          {
+            "id": "c",
+            "text": "Make aniline-yellow dye and try it on cloth",
+            "relates_to": {
+              "fashion": 3
+            }
+          },
+          {
+            "id": "d",
+            "text": "Pick a project where a program logs and graphs the results",
+            "relates_to": {
+              "bca": 3
+            }
+          }
+        ]
+      },
+      {
+        "id": "T_pc_cs_3",
+        "dimension": "values",
+        "question": "Your Computer Science project must solve a real problem. Whose problem would you most want to solve?",
+        "options": [
+          {
+            "id": "a",
+            "text": "A local shop that struggles with GST invoices",
+            "relates_to": {
+              "fintech": 2,
+              "bcom": 1
+            }
+          },
+          {
+            "id": "b",
+            "text": "Classmates with disabilities who find school apps hard to use",
+            "relates_to": {
+              "uiux": 2,
+              "bsw": 1
+            }
+          },
+          {
+            "id": "c",
+            "text": "Students like me who reuse weak passwords and share files unsafely",
+            "relates_to": {
+              "cyber": 3
+            }
+          },
+          {
+            "id": "d",
+            "text": "A local sports club that tracks fixtures and scores on paper",
+            "relates_to": {
+              "sports": 2,
+              "bba": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "T_pc_cs_4",
+        "dimension": "doubt",
+        "question": "Your Plus Two has no Maths. When someone says AI or engineering courses need Maths, what is your first thought?",
+        "options": [
+          {
+            "id": "a",
+            "text": "I'll look for tech courses that suit my Computer Science",
+            "relates_to": {
+              "bca": 2,
+              "cyber": 1
+            }
+          },
+          {
+            "id": "b",
+            "text": "I'd use my Computer Science in a design or creative field",
+            "relates_to": {
+              "uiux": 2,
+              "vfx": 1
+            }
+          },
+          {
+            "id": "c",
+            "text": "My real interest is science work on drugs, food or materials",
+            "relates_to": {
+              "bpharm": 2,
+              "bhm": 1
+            }
+          },
+          {
+            "id": "d",
+            "text": "Honestly, I'd rather work with people than machines",
+            "relates_to": {
+              "psych": 2,
+              "bsw": 1
+            }
+          }
+        ]
+      }
+    ],
+    "commerce": [
+      {
+        "id": "T_commerce_1",
+        "dimension": "work_style",
+        "question": "In the computerised accounting lab, your payroll sheet totals look wrong. What do you do first?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Redo a few rows by hand and compare",
+            "relates_to": {
+              "bcom": 3
+            }
+          },
+          {
+            "id": "b",
+            "text": "Check the spreadsheet formulas, like SUMIF and ROUND",
+            "relates_to": {
+              "fintech": 2,
+              "bca": 1
+            }
+          },
+          {
+            "id": "c",
+            "text": "Make a chart to spot which row looks odd",
+            "relates_to": {
+              "stats": 3
+            }
+          },
+          {
+            "id": "d",
+            "text": "Check whether the overtime and deduction rules were read correctly",
+            "relates_to": {
+              "law": 2,
+              "bba": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "T_commerce_2",
+        "dimension": "interest",
+        "question": "Business Studies lets you choose one kind of project for the year. Which would you pick?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Visit a fast-food outlet and spot how management principles work there",
+            "relates_to": {
+              "bba": 2,
+              "bhm": 1
+            }
+          },
+          {
+            "id": "b",
+            "text": "Invest pretend money in listed companies and track daily prices",
+            "relates_to": {
+              "fintech": 2,
+              "stats": 1
+            }
+          },
+          {
+            "id": "c",
+            "text": "Pick a product, like jeans or a mobile, and study how it is marketed",
+            "relates_to": {
+              "vc": 2,
+              "fashion": 1
+            }
+          },
+          {
+            "id": "d",
+            "text": "Study a law, like child-labour or anti-plastic rules, and what it changed",
+            "relates_to": {
+              "law": 2,
+              "bsw": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "T_commerce_3",
+        "dimension": "values",
+        "question": "You've picked your Economics project topic. Which result would make the 3,500 words feel worthwhile?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Showing how a scheme like self-help groups helps families",
+            "relates_to": {
+              "bsw": 2,
+              "civilservices": 1
+            }
+          },
+          {
+            "id": "b",
+            "text": "Writing a recommendation a government could actually use",
+            "relates_to": {
+              "civilservices": 3
+            }
+          },
+          {
+            "id": "c",
+            "text": "Making taxes or prices clear for ordinary shop owners",
+            "relates_to": {
+              "bcom": 2,
+              "law": 1
+            }
+          },
+          {
+            "id": "d",
+            "text": "Finding a gap where a new small business could create jobs",
+            "relates_to": {
+              "bba": 2,
+              "fintech": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "T_commerce_4",
+        "dimension": "doubt",
+        "question": "People often expect Commerce students to do B.Com and then CA. Which sounds closest to your own thinking?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Yes, I like accounts and numbers; that fits me",
+            "relates_to": {
+              "bcom": 3
+            }
+          },
+          {
+            "id": "b",
+            "text": "I like business, but I want to run and grow things",
+            "relates_to": {
+              "bba": 2,
+              "sports": 1
+            }
+          },
+          {
+            "id": "c",
+            "text": "I'd like to mix Commerce with computers or technology",
+            "relates_to": {
+              "bca": 2,
+              "fintech": 1
+            }
+          },
+          {
+            "id": "d",
+            "text": "I'd rather use Commerce in law or public service",
+            "relates_to": {
+              "law": 2,
+              "civilservices": 1
+            }
+          }
+        ]
+      }
+    ],
+    "humanities": [
+      {
+        "id": "T_humanities_1",
+        "dimension": "work_style",
+        "question": "Your Political Science project can end as a film, a debate, a field survey or a mock event. Which would you choose to lead?",
+        "options": [
+          {
+            "id": "a",
+            "text": "The film: shooting and editing the story",
+            "relates_to": {
+              "vc": 3
+            }
+          },
+          {
+            "id": "b",
+            "text": "The debate: arguing one side as strongly as I can",
+            "relates_to": {
+              "law": 2,
+              "civilservices": 1
+            }
+          },
+          {
+            "id": "c",
+            "text": "The field survey: going out and asking people",
+            "relates_to": {
+              "bsw": 2,
+              "psych": 1
+            }
+          },
+          {
+            "id": "d",
+            "text": "The mock event: handling time, venue and guests",
+            "relates_to": {
+              "sports": 2,
+              "bba": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "T_humanities_2",
+        "dimension": "interest",
+        "question": "For a small school study, which question would you most want to investigate?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Does social media change how teenagers feel about themselves?",
+            "relates_to": {
+              "psych": 3
+            }
+          },
+          {
+            "id": "b",
+            "text": "What helps students who face cyberbullying?",
+            "relates_to": {
+              "bsw": 2,
+              "psych": 1
+            }
+          },
+          {
+            "id": "c",
+            "text": "How do adverts show gender roles, and are they changing?",
+            "relates_to": {
+              "vc": 2,
+              "fashion": 1
+            }
+          },
+          {
+            "id": "d",
+            "text": "Do teams do better with cooperation or competition?",
+            "relates_to": {
+              "sports": 2,
+              "bba": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "T_humanities_3",
+        "dimension": "values",
+        "question": "In a History or Political Science project, which result would feel most worthwhile?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Showing how an old law still shapes people's lives today",
+            "relates_to": {
+              "law": 3
+            }
+          },
+          {
+            "id": "b",
+            "text": "Giving a voice to people left out of the textbook, like rural women",
+            "relates_to": {
+              "bsw": 2,
+              "psych": 1
+            }
+          },
+          {
+            "id": "c",
+            "text": "Turning the story into a film or exhibition people remember",
+            "relates_to": {
+              "vc": 2,
+              "vfx": 1
+            }
+          },
+          {
+            "id": "d",
+            "text": "Using a lesson from the past to suggest what a government should do now",
+            "relates_to": {
+              "civilservices": 3
+            }
+          }
+        ]
+      },
+      {
+        "id": "T_humanities_4",
+        "dimension": "doubt",
+        "question": "People sometimes say Humanities leaves fewer options than Science or Commerce. Which sounds closest to your own thinking?",
+        "options": [
+          {
+            "id": "a",
+            "text": "There are plenty: law and public service value what I've studied",
+            "relates_to": {
+              "law": 2,
+              "civilservices": 1
+            }
+          },
+          {
+            "id": "b",
+            "text": "In creative work, what I can make matters more than my stream",
+            "relates_to": {
+              "vc": 2,
+              "uiux": 1
+            }
+          },
+          {
+            "id": "c",
+            "text": "Business and hospitality need people who understand people",
+            "relates_to": {
+              "bba": 2,
+              "bhm": 1
+            }
+          },
+          {
+            "id": "d",
+            "text": "I want to work directly with people's minds and lives",
+            "relates_to": {
+              "psych": 2,
+              "bsw": 1
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

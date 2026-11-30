@@ -1,0 +1,879 @@
+[
+  {
+    "courseId": "bca",
+    "requiredSubjects": {
+      "rule": "At least one listed subject; Accountancy is an accepted alternative to Maths.",
+      "allOf": [],
+      "anyOf": [
+        [
+          "computer_science"
+        ],
+        [
+          "maths"
+        ],
+        [
+          "statistics"
+        ],
+        [
+          "accountancy"
+        ],
+        [
+          "accountancy_with_afs"
+        ],
+        [
+          "accountancy_with_computer_accounting"
+        ],
+        [
+          "accountancy_with_computer_science"
+        ],
+        [
+          "informatics_practices"
+        ]
+      ]
+    },
+    "appliesTo": "Mahatma Gandhi University: BCA Honours",
+    "quote": "Accountancy with AFS",
+    "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+    "fetchedOn": "2026-10-29",
+    "cycle": null,
+    "variesByInstitution": true,
+    "institutions": [
+      {
+        "name": "Mahatma Gandhi University",
+        "programme": "BCA Honours",
+        "requiredSubjects": {
+          "rule": "At least one listed subject; Accountancy is an accepted alternative to Maths.",
+          "allOf": [],
+          "anyOf": [
+            [
+              "computer_science"
+            ],
+            [
+              "maths"
+            ],
+            [
+              "statistics"
+            ],
+            [
+              "accountancy"
+            ],
+            [
+              "accountancy_with_afs"
+            ],
+            [
+              "accountancy_with_computer_accounting"
+            ],
+            [
+              "accountancy_with_computer_science"
+            ],
+            [
+              "informatics_practices"
+            ]
+          ]
+        },
+        "rule": "At least one listed subject; Accountancy is an accepted alternative to Maths.",
+        "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+        "fetchedOn": "2026-10-29",
+        "cycle": null,
+        "quote": null,
+        "notes": ""
+      },
+      {
+        "name": "University of Kerala",
+        "programme": "BCA Computer Applications",
+        "requiredSubjects": {
+          "rule": "At least one of Computer Science, Computer Applications, Maths, Informatics Practices or IT.",
+          "allOf": [],
+          "anyOf": [
+            [
+              "computer_science"
+            ],
+            [
+              "computer_applications"
+            ],
+            [
+              "maths"
+            ],
+            [
+              "informatics_practices"
+            ],
+            [
+              "information_technology"
+            ]
+          ]
+        },
+        "rule": "At least one of Computer Science, Computer Applications, Maths, Informatics Practices or IT.",
+        "quote": "Computer Applications",
+        "source": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf",
+        "fetchedOn": "2026-10-29",
+        "cycle": "2026-27",
+        "notes": "2026 prospectus eligibility table cites the university order dated 2024-06-25."
+      },
+      {
+        "name": "AICTE",
+        "programme": "BCA approval norms",
+        "requiredSubjects": null,
+        "rule": null,
+        "source": "https://www.aicte-india.org/sites/default/files/ANNEXURE-8%20norms%20for%20duration%20entery%20level%20qualifications%20and%20statutory%20reservations%20for%20the%20technical.pdf",
+        "fetchedOn": "2026-10-29",
+        "cycle": null,
+        "quote": "eligibility as per the affiliating University admission policy.",
+        "notes": "2024-2027 handbook Annexure 8, page 110; not a 2026 admission-cycle rule. No regulator-wide Maths prerequisite inferred. Diploma route is outside these Plus Two profiles. Official indexed excerpt; see retrieval log."
+      },
+      {
+        "name": "University of Calicut, CCSIT",
+        "programme": "BCA Honours",
+        "requiredSubjects": null,
+        "rule": null,
+        "source": "https://ccsit.uoc.ac.in/courses1/bca-honours",
+        "fetchedOn": "2026-10-29",
+        "cycle": null,
+        "quote": null,
+        "confidence": "low",
+        "notes": "Two official undated pages conflict. Current rule is null because precedence and current cycle could not be established. This is a CCSIT-specific conflict; it must not be generalized to all Calicut colleges.",
+        "conflictingSources": [
+          {
+            "source": "https://ccsit.uoc.ac.in/courses1/bca-honours",
+            "fetchedOn": "2026-10-29",
+            "cycle": null,
+            "reportedRule": "Maths and English compulsory; 45%.",
+            "currentApplicability": null
+          },
+          {
+            "source": "https://ccsit.uoc.ac.in/images/COURSES.pdf",
+            "fetchedOn": "2026-10-29",
+            "cycle": null,
+            "reportedRule": "One of Maths, CS, Computer Applications, IT, Informatics Practices, Informatics, Additional Maths.",
+            "currentApplicability": null,
+            "notes": "Lists older university orders (2000/2005); not proof of current precedence."
+          }
+        ]
+      },
+      {
+        "name": "Kannur University",
+        "programme": "BCA Data Science",
+        "requiredSubjects": {
+          "rule": "At least one of Computer Science, Maths, Computer Applications or Informatics Practices.",
+          "allOf": [],
+          "anyOf": [
+            [
+              "computer_science"
+            ],
+            [
+              "maths"
+            ],
+            [
+              "computer_applications"
+            ],
+            [
+              "informatics_practices"
+            ]
+          ]
+        },
+        "rule": "At least one of Computer Science, Maths, Computer Applications or Informatics Practices.",
+        "source": "https://www.kannuruniversity.ac.in/media/documents/FYUg_-BCA_Data_Science_Programme_eligibility.pdf",
+        "fetchedOn": "2026-10-29",
+        "cycle": "2026-27",
+        "quote": null,
+        "confidence": "medium",
+        "notes": "Official programme-specific eligibility order. OCR does not support a reliable short exact quotation here; this is a paraphrase. Related BCA Data Science, not every BCA variant.",
+        "cycleSource": "https://www.kannuruniversity.ac.in/en/infodesk/order/admission/"
+      }
+    ],
+    "confidence": "high",
+    "notes": "MGU live table is undated; cycle unconfirmed. University of Kerala rule is from the 2026 prospectus. Accountancy alone appears in MGU alternatives but not Kerala alternatives; Computer Applications appears explicitly at Kerala. Do not treat Computer Applications as Computer Science everywhere. Calicut CCSIT has unresolved official-page conflict; its current rule is null. Kannur BCA Data Science has computing-subject alternatives."
+  },
+  {
+    "courseId": "cyber",
+    "requiredSubjects": {
+      "rule": "Any three of Physics, Chemistry, Maths, Biology and Computer Science; Maths also required separately.",
+      "allOf": [
+        "maths"
+      ],
+      "anyOf": [
+        [
+          "physics",
+          "chemistry"
+        ],
+        [
+          "physics",
+          "biology"
+        ],
+        [
+          "physics",
+          "computer_science"
+        ],
+        [
+          "chemistry",
+          "biology"
+        ],
+        [
+          "chemistry",
+          "computer_science"
+        ],
+        [
+          "biology",
+          "computer_science"
+        ]
+      ]
+    },
+    "appliesTo": "Mahatma Gandhi University: BSc Cyber Forensics",
+    "quote": "50% marks for Mathematics alone",
+    "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+    "fetchedOn": "2026-10-29",
+    "cycle": null,
+    "variesByInstitution": null,
+    "institutions": [
+      {
+        "name": "Mahatma Gandhi University",
+        "programme": "BSc Cyber Forensics",
+        "requiredSubjects": {
+          "rule": "Any three of Physics, Chemistry, Maths, Biology and Computer Science; Maths also required separately.",
+          "allOf": [
+            "maths"
+          ],
+          "anyOf": [
+            [
+              "physics",
+              "chemistry"
+            ],
+            [
+              "physics",
+              "biology"
+            ],
+            [
+              "physics",
+              "computer_science"
+            ],
+            [
+              "chemistry",
+              "biology"
+            ],
+            [
+              "chemistry",
+              "computer_science"
+            ],
+            [
+              "biology",
+              "computer_science"
+            ]
+          ]
+        },
+        "rule": "Any three of Physics, Chemistry, Maths, Biology and Computer Science; Maths also required separately.",
+        "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+        "fetchedOn": "2026-10-29",
+        "cycle": null,
+        "quote": null,
+        "notes": ""
+      }
+    ],
+    "confidence": "medium",
+    "notes": "55% aggregate in the specified three subjects and 50% Maths alone. Undated table; cycle unconfirmed. Does not establish all Cyber Security programmes. Institutional variation is null: comparable current rules across institutions were not established."
+  },
+  {
+    "courseId": "aiml",
+    "requiredSubjects": null,
+    "appliesTo": "Mahatma Gandhi University: BSc AI and Data Science; CEE: BTech",
+    "quote": "science stream",
+    "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+    "fetchedOn": "2026-10-29",
+    "cycle": null,
+    "variesByInstitution": null,
+    "institutions": [
+      {
+        "name": "Mahatma Gandhi University",
+        "programme": "BSc AI and Data Science",
+        "requiredSubjects": {
+          "rule": "Science stream with Maths, Computer Science or Informatics Practices.",
+          "allOf": [],
+          "anyOf": [
+            [
+              "maths"
+            ],
+            [
+              "computer_science"
+            ],
+            [
+              "informatics_practices"
+            ]
+          ],
+          "stream": "science"
+        },
+        "rule": "Science stream with Maths, Computer Science or Informatics Practices.",
+        "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+        "fetchedOn": "2026-10-29",
+        "cycle": null,
+        "quote": null,
+        "notes": ""
+      },
+      {
+        "name": "Kerala CEE",
+        "programme": "BTech route",
+        "requiredSubjects": {
+          "rule": "Physics and Maths; Chemistry, or the specified ordered replacements when not studied.",
+          "allOf": [
+            "physics",
+            "maths"
+          ],
+          "anyOf": [
+            [
+              "chemistry"
+            ],
+            [
+              "computer_science"
+            ],
+            [
+              "biotechnology"
+            ],
+            [
+              "biology"
+            ]
+          ]
+        },
+        "rule": "Physics and Maths; Chemistry, or the specified ordered replacements when not studied.",
+        "source": "https://www.cee.kerala.gov.in/keam2026/pdf/Prospectus.pdf",
+        "fetchedOn": "2026-10-29",
+        "cycle": "2026-27",
+        "quote": null,
+        "notes": "General engineering route; not evidence of an AI branch at a named college."
+      },
+      {
+        "name": "University of Calicut, CCSIT",
+        "programme": "BSc Artificial Intelligence (Honours)",
+        "requiredSubjects": null,
+        "rule": null,
+        "source": "https://ccsit.uoc.ac.in/images/COURSES.pdf",
+        "fetchedOn": "2026-10-29",
+        "cycle": null,
+        "quote": null,
+        "confidence": "low",
+        "notes": "Official undated PDF reports Maths/CS/Computer Applications/IT/IP/Informatics/Additional Maths alternatives. Current admission-cycle applicability unverified; no current subject rule assigned."
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Catalog combines BSc and BTech. A single subject rule would be misleading; programme-specific rules follow. MGU table cycle is unconfirmed. BSc and BTech routes differ; do not infer BTech admission from the BSc rule. Institutional variation is null: comparable current rules across institutions were not established."
+  },
+  {
+    "courseId": "stats",
+    "requiredSubjects": {
+      "rule": "Maths or Statistics at Plus Two.",
+      "allOf": [],
+      "anyOf": [
+        [
+          "maths"
+        ],
+        [
+          "statistics"
+        ]
+      ]
+    },
+    "appliesTo": "Mahatma Gandhi University: BSc Statistics",
+    "quote": "Mathematics/Statistics",
+    "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+    "fetchedOn": "2026-10-29",
+    "cycle": null,
+    "variesByInstitution": true,
+    "institutions": [
+      {
+        "name": "Mahatma Gandhi University",
+        "programme": "BSc Statistics",
+        "requiredSubjects": {
+          "rule": "Maths or Statistics at Plus Two.",
+          "allOf": [],
+          "anyOf": [
+            [
+              "maths"
+            ],
+            [
+              "statistics"
+            ]
+          ]
+        },
+        "rule": "Maths or Statistics at Plus Two.",
+        "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+        "fetchedOn": "2026-10-29",
+        "cycle": null,
+        "quote": null,
+        "notes": ""
+      },
+      {
+        "name": "University of Kerala",
+        "programme": "BSc Statistics",
+        "requiredSubjects": {
+          "rule": "Maths and at least one of Physics, Computer Science or Statistics.",
+          "allOf": [
+            "maths"
+          ],
+          "anyOf": [
+            [
+              "physics"
+            ],
+            [
+              "computer_science"
+            ],
+            [
+              "statistics"
+            ]
+          ]
+        },
+        "rule": "Maths and at least one of Physics, Computer Science or Statistics.",
+        "source": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf",
+        "fetchedOn": "2026-10-29",
+        "cycle": "2026-27",
+        "quote": "Physics, Computer Science or Statistics.",
+        "notes": ""
+      }
+    ],
+    "confidence": "high",
+    "notes": "MGU accepts Maths or Statistics (undated table). Kerala 2026 requires Maths plus a listed companion. Neither source establishes every Actuarial Science programme. Commerce or Humanities with Maths alone cannot automatically be admitted under the Kerala rule."
+  },
+  {
+    "courseId": "fintech",
+    "requiredSubjects": {
+      "rule": "Plus Two with commerce subjects, or another subject combination meeting the 45% aggregate alternative.",
+      "allOf": [],
+      "anyOf": []
+    },
+    "appliesTo": "Sacred Heart College, Thevara: BCom Honours FinTech and Digital Finance",
+    "quote": "45% of the aggregate marks.",
+    "source": "https://www.shcollege.ac.in/wp-content/uploads/SHC_UG_Prospectus_2026.pdf",
+    "fetchedOn": "2026-10-29",
+    "cycle": "2026-27",
+    "variesByInstitution": null,
+    "institutions": [
+      {
+        "name": "Sacred Heart College, Thevara",
+        "programme": "BCom Honours FinTech and Digital Finance",
+        "requiredSubjects": {
+          "rule": "Plus Two with commerce subjects, or another subject combination meeting the 45% aggregate alternative.",
+          "allOf": [],
+          "anyOf": []
+        },
+        "rule": "Plus Two with commerce subjects, or another subject combination meeting the 45% aggregate alternative.",
+        "source": "https://www.shcollege.ac.in/wp-content/uploads/SHC_UG_Prospectus_2026.pdf",
+        "fetchedOn": "2026-10-29",
+        "cycle": "2026-27",
+        "quote": null,
+        "notes": "Alternative eligibility route for other subject combinations requires 45% aggregate; merit and other admission conditions remain.",
+        "corroboratingSources": [
+          {
+            "source": "https://www.shcollege.ac.in/program/b-com-hons-fintech-and-digital-finance/",
+            "fetchedOn": "2026-10-29",
+            "cycle": null,
+            "notes": "Undated programme-specific official indexed excerpt corroborates the dated prospectus. Direct read not attempted after robots retrieval failed."
+          }
+        ]
+      }
+    ],
+    "confidence": "high",
+    "notes": "No Maths-only restriction under the other-subjects 45% alternative. This verifies a related Kerala FinTech programme; exact International Finance/ACCA combination in the catalog is null: not verified. Does not establish every FinTech programme. Institutional variation is null: comparable current rules across institutions were not established."
+  },
+  {
+    "courseId": "bpharm",
+    "requiredSubjects": {
+      "rule": "English, Physics and Chemistry, with Maths or Biology, passed individually.",
+      "allOf": [
+        "english",
+        "physics",
+        "chemistry"
+      ],
+      "anyOf": [
+        [
+          "maths"
+        ],
+        [
+          "biology"
+        ]
+      ]
+    },
+    "appliesTo": "Kerala CEE: BPharm",
+    "quote": "Mathematics/Biology",
+    "source": "https://www.cee.kerala.gov.in/keam2026/pdf/Prospectus.pdf",
+    "fetchedOn": "2026-10-29",
+    "cycle": "2026-27",
+    "variesByInstitution": null,
+    "institutions": [
+      {
+        "name": "Kerala CEE",
+        "programme": "BPharm",
+        "requiredSubjects": {
+          "rule": "English, Physics and Chemistry, with Maths or Biology, passed individually.",
+          "allOf": [
+            "english",
+            "physics",
+            "chemistry"
+          ],
+          "anyOf": [
+            [
+              "maths"
+            ],
+            [
+              "biology"
+            ]
+          ]
+        },
+        "rule": "English, Physics and Chemistry, with Maths or Biology, passed individually.",
+        "source": "https://www.cee.kerala.gov.in/keam2026/pdf/Prospectus.pdf",
+        "fetchedOn": "2026-10-29",
+        "cycle": "2026-27",
+        "quote": null,
+        "notes": ""
+      },
+      {
+        "name": "Pharmacy Council of India",
+        "programme": "BPharm",
+        "requiredSubjects": {
+          "rule": "English, Physics and Chemistry, with Maths or Biology, passed individually.",
+          "allOf": [
+            "english",
+            "physics",
+            "chemistry"
+          ],
+          "anyOf": [
+            [
+              "maths"
+            ],
+            [
+              "biology"
+            ]
+          ]
+        },
+        "rule": "English, Physics and Chemistry, with Maths or Biology, passed individually.",
+        "source": "https://www.pci.nic.in/pdf/B.Pharm%20Regulations.pdf",
+        "fetchedOn": "2026-10-29",
+        "cycle": null,
+        "quote": "Physics, Chemistry, Mathematics/Biology",
+        "notes": "2014 regulations, rule 4A; regulation text is not an admission-cycle prospectus. Official indexed excerpt."
+      }
+    ],
+    "confidence": "high",
+    "notes": "CEE clause 6.2.4, printed page 46. Subject requirements only; entrance/equivalence/other conditions still apply. Institutional variation is null: comparable current rules across institutions were not established."
+  },
+  {
+    "courseId": "coreeng",
+    "requiredSubjects": {
+      "rule": "Physics and Maths; Chemistry, or the specified ordered replacements when not studied.",
+      "allOf": [
+        "physics",
+        "maths"
+      ],
+      "anyOf": [
+        [
+          "chemistry"
+        ],
+        [
+          "computer_science"
+        ],
+        [
+          "biotechnology"
+        ],
+        [
+          "biology"
+        ]
+      ]
+    },
+    "appliesTo": "Kerala CEE: engineering",
+    "quote": "Physics and Mathematics as compulsory subjects",
+    "source": "https://www.cee.kerala.gov.in/keam2026/pdf/Prospectus.pdf",
+    "fetchedOn": "2026-10-29",
+    "cycle": "2026-27",
+    "variesByInstitution": null,
+    "institutions": [
+      {
+        "name": "Kerala CEE",
+        "programme": "BTech",
+        "requiredSubjects": {
+          "rule": "Physics and Maths; Chemistry, or the specified ordered replacements when not studied.",
+          "allOf": [
+            "physics",
+            "maths"
+          ],
+          "anyOf": [
+            [
+              "chemistry"
+            ],
+            [
+              "computer_science"
+            ],
+            [
+              "biotechnology"
+            ],
+            [
+              "biology"
+            ]
+          ]
+        },
+        "rule": "Physics and Maths; Chemistry, or the specified ordered replacements when not studied.",
+        "source": "https://www.cee.kerala.gov.in/keam2026/pdf/Prospectus.pdf",
+        "fetchedOn": "2026-10-29",
+        "cycle": "2026-27",
+        "quote": null,
+        "notes": ""
+      },
+      {
+        "name": "CUSAT",
+        "programme": "Engineering subject requirements",
+        "requiredSubjects": null,
+        "rule": null,
+        "source": "https://admissions.cusat.ac.in/Prospectus/Prospectus2026.pdf",
+        "fetchedOn": "2026-10-29",
+        "cycle": "2026-27",
+        "quote": null,
+        "confidence": "low",
+        "notes": "Inspected official indexed excerpts were unrelated application instructions; programme-specific subject requirements not obtained. Do not infer CUSAT requirements from CEE."
+      }
+    ],
+    "confidence": "high",
+    "notes": "CEE clause 6.2.2, printed pages 44-45. Chemistry replacements apply in order: CS, Biotechnology, Biology. Not an unrestricted choice. Minimum combined marks and other admission conditions apply. Institutional variation is null: comparable current rules across institutions were not established."
+  },
+  {
+    "courseId": "barch",
+    "requiredSubjects": {
+      "rule": "10+2: Physics and Maths plus one listed third subject.",
+      "allOf": [
+        "physics",
+        "maths"
+      ],
+      "anyOf": [
+        [
+          "chemistry"
+        ],
+        [
+          "biology"
+        ],
+        [
+          "technical_vocational_subject"
+        ],
+        [
+          "computer_science"
+        ],
+        [
+          "information_technology"
+        ],
+        [
+          "informatics_practices"
+        ],
+        [
+          "engineering_graphics"
+        ],
+        [
+          "business_studies"
+        ]
+      ]
+    },
+    "appliesTo": "Kerala CEE: architecture",
+    "quote": "45% marks in aggregate",
+    "source": "https://www.cee.kerala.gov.in/keam2026/pdf/Prospectus.pdf",
+    "fetchedOn": "2026-10-29",
+    "cycle": "2026-27",
+    "variesByInstitution": null,
+    "institutions": [
+      {
+        "name": "Kerala CEE",
+        "programme": "BArch, 10+2 route",
+        "requiredSubjects": {
+          "rule": "10+2: Physics and Maths plus one listed third subject.",
+          "allOf": [
+            "physics",
+            "maths"
+          ],
+          "anyOf": [
+            [
+              "chemistry"
+            ],
+            [
+              "biology"
+            ],
+            [
+              "technical_vocational_subject"
+            ],
+            [
+              "computer_science"
+            ],
+            [
+              "information_technology"
+            ],
+            [
+              "informatics_practices"
+            ],
+            [
+              "engineering_graphics"
+            ],
+            [
+              "business_studies"
+            ]
+          ]
+        },
+        "rule": "10+2: Physics and Maths plus one listed third subject.",
+        "source": "https://www.cee.kerala.gov.in/keam2026/pdf/Prospectus.pdf",
+        "fetchedOn": "2026-10-29",
+        "cycle": "2026-27",
+        "quote": null,
+        "notes": ""
+      },
+      {
+        "name": "Council of Architecture / NATA",
+        "programme": "BArch eligibility, 10+2 route",
+        "requiredSubjects": {
+          "rule": "10+2: Physics and Maths plus one listed third subject.",
+          "allOf": [
+            "physics",
+            "maths"
+          ],
+          "anyOf": [
+            [
+              "chemistry"
+            ],
+            [
+              "biology"
+            ],
+            [
+              "technical_vocational_subject"
+            ],
+            [
+              "computer_science"
+            ],
+            [
+              "information_technology"
+            ],
+            [
+              "informatics_practices"
+            ],
+            [
+              "engineering_graphics"
+            ],
+            [
+              "business_studies"
+            ]
+          ]
+        },
+        "rule": "10+2: Physics and Maths plus one listed third subject.",
+        "source": "https://www.nata.in/assets/pdf/Final-NATA-BROCHURE-2026.pdf",
+        "fetchedOn": "2026-10-29",
+        "cycle": "2026-27",
+        "quote": "Physics and Mathematics as compulsory subjects",
+        "notes": "NATA 2026 brochure section 5.2. Also has separate 10+3 diploma route. Official indexed text."
+      }
+    ],
+    "confidence": "high",
+    "notes": "CEE clause 6.2.3, printed pages 45-46. Also permits a 10+3 diploma with Maths; this alternative cannot be inferred from a Plus Two subject group. NATA and other conditions apply. Institutional variation is null: comparable current rules across institutions were not established."
+  },
+  {
+    "courseId": "puresci",
+    "requiredSubjects": null,
+    "appliesTo": "Mahatma Gandhi University: BSc Mathematics and BSc Physics",
+    "quote": "Mathematics as one of the optional subjects",
+    "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+    "fetchedOn": "2026-10-29",
+    "cycle": null,
+    "variesByInstitution": true,
+    "institutions": [
+      {
+        "name": "Mahatma Gandhi University",
+        "programme": "BSc Mathematics",
+        "requiredSubjects": {
+          "rule": "Maths as optional subject, including Maths in Commerce group.",
+          "allOf": [
+            "maths"
+          ],
+          "anyOf": []
+        },
+        "rule": "Maths as optional subject, including Maths in Commerce group.",
+        "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+        "fetchedOn": "2026-10-29",
+        "cycle": null,
+        "quote": null,
+        "notes": ""
+      },
+      {
+        "name": "Mahatma Gandhi University",
+        "programme": "BSc Physics",
+        "requiredSubjects": {
+          "rule": "Physics as an optional subject at Plus Two.",
+          "allOf": [
+            "physics"
+          ],
+          "anyOf": []
+        },
+        "rule": "Physics as an optional subject at Plus Two.",
+        "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+        "fetchedOn": "2026-10-29",
+        "cycle": null,
+        "quote": null,
+        "notes": ""
+      },
+      {
+        "name": "University of Kerala",
+        "programme": "BSc Mathematics",
+        "requiredSubjects": {
+          "rule": "Science group with Maths.",
+          "allOf": [
+            "maths"
+          ],
+          "anyOf": [],
+          "stream": "science"
+        },
+        "rule": "Science group with Maths.",
+        "source": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf",
+        "fetchedOn": "2026-10-29",
+        "cycle": "2026-27",
+        "quote": null,
+        "notes": "Science-group restriction differs from MGU live table."
+      },
+      {
+        "name": "University of Kerala",
+        "programme": "BSc Physics",
+        "requiredSubjects": {
+          "rule": "Science group with Physics.",
+          "allOf": [
+            "physics"
+          ],
+          "anyOf": [],
+          "stream": "science"
+        },
+        "rule": "Science group with Physics.",
+        "source": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf",
+        "fetchedOn": "2026-10-29",
+        "cycle": "2026-27",
+        "quote": null,
+        "notes": ""
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Composite catalog Course: no universal subject rule. MGU BSc Maths wording includes Commerce Maths and does not restrict to science; Kerala requires science group. Physics separately needs Physics. Space Tech is null: no official programme rule verified. MGU cycle unknown; Kerala 2026-27."
+  },
+  {
+    "courseId": "marine",
+    "requiredSubjects": null,
+    "appliesTo": "IMU: BSc Nautical Science",
+    "quote": "Physics, Chemistry, and Mathematics (PCM) as mandatory subjects",
+    "source": "https://www.imu.edu.in/imunew/course-programs?course=8",
+    "fetchedOn": "2026-10-29",
+    "cycle": null,
+    "variesByInstitution": null,
+    "institutions": [
+      {
+        "name": "Indian Maritime University",
+        "programme": "BSc Nautical Science",
+        "requiredSubjects": {
+          "rule": "Physics, Chemistry and Maths compulsory, with English at 10+2.",
+          "allOf": [
+            "physics",
+            "chemistry",
+            "maths",
+            "english"
+          ],
+          "anyOf": []
+        },
+        "rule": "Physics, Chemistry and Maths compulsory, with English at 10+2.",
+        "source": "https://www.imu.edu.in/imunew/course-programs?course=8",
+        "fetchedOn": "2026-10-29",
+        "cycle": null,
+        "quote": null,
+        "notes": "Official indexed text retrieved; Jina timed out. English requirement also applies; medical/age and other conditions not represented by this subject-only rule."
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Catalog combines Nautical Science and Marine Engineering. BSc Nautical Science verified from official indexed page: 60% PCM and 50% English, medical/age conditions also apply. Page header mentions 2026-27 but body uses a 2024 age reference; cycle unconfirmed. Current prospectus could not be read. Marine Engineering-specific rule is null: not separately verified. Institutional variation is null: comparable current rules across institutions were not established."
+  }
+]

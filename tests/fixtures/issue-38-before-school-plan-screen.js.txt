@@ -1,0 +1,29 @@
+/* About your plans is separate from scoring and the results/feedback screen. */
+(function () {
+  'use strict';
+  const labels = { years: 'How many years of study after Class 12 feel right?',
+    where: 'Where would you like to study?', district: 'Which district do you live in?' };
+  function mount(state, show, button, back, complete) {
+    function render(reask = false) {
+      const keys = reask ? ['district'] : Object.keys(SchoolPlans.options);
+      const inputs = keys.map(key => `<div class="plan-input"><label for="plan-${key}">${labels[key]}</label>
+        <select id="plan-${key}" name="${key}" required><option value="">Choose an answer</option>${SchoolPlans.options[key].map(([id, label]) =>
+          `<option value="${id}"${state.plans?.[key] === id ? ' selected' : ''}>${label}</option>`).join('')}</select></div>`).join('');
+      show('About your plans', `<p>${reask ? "To find colleges near you in the future, which district do you live in? You can still choose 'Prefer not to say'." : 'It is okay if you are still deciding. These answers help us understand your plans.'}</p>
+        <form id="plans">${inputs}<p class="error" id="planError" role="alert"></p><div class="actions">${button('back', 'Back', true)}<button type="submit">${reask ? 'Continue' : 'See my results'}</button></div></form>`, 'About your plans');
+      const form = document.getElementById('plans');
+      const remember = () => { state.plans = { ...state.plans, ...Object.fromEntries(new FormData(form)) }; };
+      document.getElementById('back').onclick = () => { remember(); if (reask) render(); else back(); };
+      form.onsubmit = event => {
+        event.preventDefault(); remember();
+        if (!SchoolPlans.valid(state.plans)) { document.getElementById('planError').textContent = 'Please choose an answer for each question.'; return; }
+        if (!state.districtReasked && state.plans.where === 'near_home' && state.plans.district === 'prefer_not') {
+          state.districtReasked = true; render(true); return;
+        }
+        complete();
+      };
+    }
+    render();
+  }
+  window.SchoolPlanScreen = { mount };
+}());

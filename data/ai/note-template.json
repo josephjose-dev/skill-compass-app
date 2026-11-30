@@ -1,0 +1,44 @@
+{
+  "version": "2026-10-10.1",
+  "status": "DRAFT: owner review (HANDOFF-20 Part B)",
+  "rules": [
+    "Used when the AI is off, slow, over the cap, or its note fails a check. The student cannot tell it apart from an AI note.",
+    "Variant 'close' when the Spread between #1 and #2 is at most AMBIGUITY_SPREAD; otherwise 'clear'.",
+    "{c1} {c2} {c3} = the short names (abbr) of the top three Courses from catalog.js, in rank order. Full names already appear on the result cards and links.",
+    "{a1} {a2} = the labels of the student's two highest-rated activities (ties: catalog order), in double quotes. If fewer than two activities are rated 2 or 3, use 'activities_missing' in place of 'activities'.",
+    "The template never quotes a Written answer: without the Honesty screen we cannot check it.",
+    "closing is appended to every note, AI or template, by the server. Links come from data/ by Course ID, never from the model.",
+    "Rendered length, closing included, must be 80 to 120 words."
+  ],
+  "clear": {
+    "opening": {
+      "messageId": "note.clear.opening"
+    },
+    "activities": {
+      "messageId": "note.clear.activities"
+    },
+    "activities_missing": {
+      "messageId": "note.clear.activities_missing"
+    },
+    "body": {
+      "messageId": "note.clear.body"
+    }
+  },
+  "close": {
+    "opening": {
+      "messageId": "note.close.opening"
+    },
+    "activities": {
+      "messageId": "note.close.activities"
+    },
+    "activities_missing": {
+      "messageId": "note.close.activities_missing"
+    },
+    "body": {
+      "messageId": "note.close.body"
+    }
+  },
+  "closing": {
+    "messageId": "note.closing"
+  }
+}

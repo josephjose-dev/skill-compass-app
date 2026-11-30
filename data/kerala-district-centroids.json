@@ -1,0 +1,104 @@
+{
+  "attribution": "District centres: © OpenStreetMap contributors, licensed under Open Data Commons Open Database License (ODbL) 1.0. https://www.openstreetmap.org/copyright",
+  "method": "Centre point Nominatim returns for each district boundary relation (nominatim.openstreetmap.org/search, one polite request each). Used only as the starting point for a district-based distance, shown as approximate.",
+  "districts": [
+    {
+      "name": "Thiruvananthapuram",
+      "lat": 8.5769705,
+      "lon": 77.0501246,
+      "source": "https://www.openstreetmap.org/relation/1818784",
+      "verifiedOn": "2026-10-13"
+    },
+    {
+      "name": "Kollam",
+      "lat": 8.9674039,
+      "lon": 76.8585783,
+      "source": "https://www.openstreetmap.org/relation/2018154",
+      "verifiedOn": "2026-10-13"
+    },
+    {
+      "name": "Pathanamthitta",
+      "lat": 9.2780841,
+      "lon": 76.9737443,
+      "source": "https://www.openstreetmap.org/relation/2018176",
+      "verifiedOn": "2026-10-13"
+    },
+    {
+      "name": "Alappuzha",
+      "lat": 9.5003416,
+      "lon": 76.4123364,
+      "source": "https://www.openstreetmap.org/relation/3743889",
+      "verifiedOn": "2026-10-13"
+    },
+    {
+      "name": "Kottayam",
+      "lat": 9.6287383,
+      "lon": 76.6455326,
+      "source": "https://www.openstreetmap.org/relation/3743996",
+      "verifiedOn": "2026-10-13"
+    },
+    {
+      "name": "Idukki",
+      "lat": 9.8154785,
+      "lon": 76.9991599,
+      "source": "https://www.openstreetmap.org/relation/1819274",
+      "verifiedOn": "2026-10-13"
+    },
+    {
+      "name": "Ernakulam",
+      "lat": 10.0383947,
+      "lon": 76.5074145,
+      "source": "https://www.openstreetmap.org/relation/3740342",
+      "verifiedOn": "2026-10-13"
+    },
+    {
+      "name": "Thrissur",
+      "lat": 10.4786969,
+      "lon": 76.2736512,
+      "source": "https://www.openstreetmap.org/relation/2018177",
+      "verifiedOn": "2026-10-13"
+    },
+    {
+      "name": "Palakkad",
+      "lat": 10.7873692,
+      "lon": 76.4742172,
+      "source": "https://www.openstreetmap.org/relation/1819321",
+      "verifiedOn": "2026-10-13"
+    },
+    {
+      "name": "Malappuram",
+      "lat": 11.1065685,
+      "lon": 76.1101742,
+      "source": "https://www.openstreetmap.org/relation/2018186",
+      "verifiedOn": "2026-10-13"
+    },
+    {
+      "name": "Kozhikode",
+      "lat": 11.4655936,
+      "lon": 75.89194,
+      "source": "https://www.openstreetmap.org/relation/2018249",
+      "verifiedOn": "2026-10-13"
+    },
+    {
+      "name": "Wayanad",
+      "lat": 11.7151291,
+      "lon": 76.1271185,
+      "source": "https://www.openstreetmap.org/relation/2018203",
+      "verifiedOn": "2026-10-13"
+    },
+    {
+      "name": "Kannur",
+      "lat": 11.9863343,
+      "lon": 75.5479704,
+      "source": "https://www.openstreetmap.org/relation/2018247",
+      "verifiedOn": "2026-10-13"
+    },
+    {
+      "name": "Kasaragod",
+      "lat": 12.4221964,
+      "lon": 75.1904446,
+      "source": "https://www.openstreetmap.org/relation/2018248",
+      "verifiedOn": "2026-10-13"
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+[
+  {
+    "id": "ca",
+    "abbr": "Chartered Accountancy",
+    "name": "Chartered Accountancy (ICAI Route)",
+    "officialName": "Chartered Accountancy",
+    "field": "business",
+    "eligibleGroups": [
+      "bio_math",
+      "bio",
+      "math",
+      "commerce",
+      "humanities"
+    ],
+    "eligibilitySource": "https://icai-call-sahayata.icai.org/assets/pdf/FAQs_on_CA_Course.pdf",
+    "eligibilityVerifiedOn": "2026-11-01",
+    "blurb": "Master auditing, financial accounting, taxation, and corporate governance through the statutory professional qualification of the Institute of Chartered Accountants of India.",
+    "colleges": [
+      "The Institute of Chartered Accountants of India (ICAI Headquarters, New Delhi)",
+      "Ernakulam Branch of SIRC of ICAI (Kochi)",
+      "Kozhikode Branch of SIRC of ICAI (Kozhikode)"
+    ],
+    "collegeLinks": [
+      {
+        "name": "The Institute of Chartered Accountants of India (ICAI Headquarters, New Delhi)",
+        "url": "https://www.icai.org/post/new-scheme-of-education-and-training",
+        "source": "https://www.icai.org/post/new-scheme-of-education-and-training",
+        "verifiedOn": "2026-11-01"
+      },
+      {
+        "name": "Ernakulam Branch of SIRC of ICAI (Kochi)",
+        "url": "https://ernakulam.icai.org/",
+        "source": "https://ernakulam.icai.org/",
+        "verifiedOn": "2026-11-01"
+      },
+      {
+        "name": "Kozhikode Branch of SIRC of ICAI (Kozhikode)",
+        "url": "https://kozhikode.icai.org/",
+        "source": "https://kozhikode.icai.org/",
+        "verifiedOn": "2026-11-01"
+      }
+    ],
+    "entrance": "ICAI Foundation Examination (held thrice yearly in January, May, and September)",
+    "careers": [
+      {
+        "title": "Statutory & Tax Auditor",
+        "hot": true,
+        "desc": "Audit company financial statements and ensure regulatory compliance with tax laws and accounting standards"
+      },
+      {
+        "title": "Chief Financial Officer / Financial Controller",
+        "hot": true,
+        "desc": "Oversee corporate financial strategy, capital budgeting, and treasury operations for organizations"
+      },
+      {
+        "title": "Forensic Accountant & Fraud Investigator",
+        "hot": false,
+        "desc": "Investigate financial discrepancies, regulatory breaches, and corporate transaction integrity"
+      }
+    ],
+    "studyCore": "Financial accounting, business laws, cost and management accounting, direct and indirect taxation, auditing and ethics, and financial management.",
+    "workDay": "Auditing financial statements, reconciling ledger balances, advising corporate leadership on tax compliance, analyzing investment risks, and drafting statutory filings.",
+    "profileSource": "https://www.icai.org/post/new-scheme-of-education-and-training",
+    "profileVerifiedOn": "2026-11-01"
+  },
+  {
+    "id": "baecon",
+    "abbr": "BA Economics",
+    "name": "B.A. (Hons) Economics",
+    "officialName": "B.A. (Hons) Economics",
+    "field": "society",
+    "eligibleGroups": [
+      "bio_math",
+      "bio",
+      "math",
+      "commerce",
+      "humanities"
+    ],
+    "eligibilitySource": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+    "eligibilityVerifiedOn": "2026-11-01",
+    "blurb": "Analyze how societies allocate resources, how markets set prices, and how government monetary and fiscal policies shape national growth and welfare.",
+    "colleges": [
+      "University College (Thiruvananthapuram)",
+      "St. Teresa's College (Autonomous, Ernakulam)",
+      "St. Stephen's College (Delhi)"
+    ],
+    "collegeLinks": [
+      {
+        "name": "University College (Thiruvananthapuram)",
+        "url": "http://universitycollege.ac.in/",
+        "source": "http://universitycollege.ac.in/",
+        "verifiedOn": "2026-11-01"
+      },
+      {
+        "name": "St. Teresa's College (Autonomous, Ernakulam)",
+        "url": "https://teresas.ac.in/department/economics/",
+        "source": "https://teresas.ac.in/department/economics/",
+        "verifiedOn": "2026-11-01"
+      },
+      {
+        "name": "St. Stephen's College (Delhi)",
+        "url": "https://www.ststephens.edu/",
+        "source": "https://www.ststephens.edu/",
+        "verifiedOn": "2026-11-01"
+      }
+    ],
+    "entrance": "CUET-UG / Kerala University FYUGP / MGU CAP / Calicut University UGCAP / University Merit",
+    "careers": [
+      {
+        "title": "Economic Policy Analyst",
+        "hot": true,
+        "desc": "Evaluate government policies, macroeconomic trends, and public expenditure programs for think tanks and public bodies"
+      },
+      {
+        "title": "Financial Market Economist",
+        "hot": true,
+        "desc": "Forecast inflation, interest rate movements, and market trends for banking and financial institutions"
+      },
+      {
+        "title": "Development Research Associate",
+        "hot": false,
+        "desc": "Design socio-economic impact surveys and analyze field data for non-governmental and multilateral development programs"
+      }
+    ],
+    "studyCore": "Microeconomics, macroeconomics, public economics, international trade, econometrics, developmental economics, and Indian economic history.",
+    "workDay": "Building econometric models, analyzing economic indicators, writing briefing reports on public expenditure, interpreting market statistics, and presenting policy findings.",
+    "profileSource": "https://admission.uoc.ac.in/eligibility",
+    "profileVerifiedOn": "2026-11-01"
+  },
+  {
+    "id": "agri",
+    "abbr": "BSc Agriculture",
+    "name": "B.Sc. (Hons) Agriculture",
+    "officialName": "B.Sc. (Hons) Agriculture",
+    "field": "tech",
+    "eligibleGroups": [
+      "bio_math",
+      "bio"
+    ],
+    "eligibilitySource": "https://www.cee.kerala.gov.in/keam2026/pdf/Prospectus.pdf",
+    "eligibilityVerifiedOn": "2026-11-01",
+    "blurb": "Apply scientific and technological principles to sustainable crop production, soil management, plant genetics, and agribusiness enterprise.",
+    "colleges": [
+      "College of Agriculture, Vellayani (Thiruvananthapuram)",
+      "College of Agriculture, Vellanikkara (Thrissur)",
+      "Tamil Nadu Agricultural University (TNAU, Coimbatore)"
+    ],
+    "collegeLinks": [
+      {
+        "name": "College of Agriculture, Vellayani (Thiruvananthapuram)",
+        "url": "https://coavellayani.kau.in/",
+        "source": "https://kau.in/",
+        "verifiedOn": "2026-11-01"
+      },
+      {
+        "name": "College of Agriculture, Vellanikkara (Thrissur)",
+        "url": "https://kau.in/",
+        "source": "https://kau.in/",
+        "verifiedOn": "2026-11-01"
+      },
+      {
+        "name": "Tamil Nadu Agricultural University (TNAU, Coimbatore)",
+        "url": "https://tnau.ac.in/",
+        "source": "https://tnau.ac.in/",
+        "verifiedOn": "2026-11-01"
+      }
+    ],
+    "entrance": "NEET-UG qualification with CEE Kerala centralised allotment (Medical & Allied stream) / ICAR CUET-UG (National quota)",
+    "careers": [
+      {
+        "title": "Agricultural Research Scientist",
+        "hot": true,
+        "desc": "Breed pest-resistant and climate-resilient crop strains at agricultural research institutes"
+      },
+      {
+        "title": "Precision Agronomist",
+        "hot": true,
+        "desc": "Optimize soil health, irrigation efficiency, and crop yields for agribusinesses and commercial farms"
+      },
+      {
+        "title": "Agriculture Development Officer (ADO)",
+        "hot": false,
+        "desc": "Supervise rural farm schemes, seed certification, and agricultural extension services for state departments"
+      }
+    ],
+    "studyCore": "Agronomy, soil science, plant pathology, genetics & plant breeding, agricultural entomology, horticulture, and Rural Agricultural Work Experience (RAWE).",
+    "workDay": "Conducting field plot trials, assessing crop pests and soil nutrients, inspecting greenhouse experiments, advising farmers on sustainable practices, and compiling crop yield data.",
+    "profileSource": "https://kau.in/",
+    "profileVerifiedOn": "2026-11-01"
+  },
+  {
+    "id": "mlt",
+    "abbr": "Medical Lab Science",
+    "name": "Medical Lab Science (BMLS, earlier BSc MLT)",
+    "officialName": "Bachelor of Medical Laboratory Science (B.MLS)",
+    "field": "health",
+    "eligibleGroups": [
+      "bio_math",
+      "bio"
+    ],
+    "eligibilitySource": "https://lbscentre.in/nursingparam2026/downloads/tutorial.pdf",
+    "eligibilityVerifiedOn": "2026-11-01",
+    "blurb": "Perform precise diagnostic laboratory analyses on clinical specimens to detect diseases, monitor treatment, and support clinical decision-making.",
+    "colleges": [
+      "Government Medical College (Thiruvananthapuram)",
+      "Government Medical College (Kannur)",
+      "Jawaharlal Institute of Postgraduate Medical Education and Research (JIPMER, Puducherry)"
+    ],
+    "collegeLinks": [
+      {
+        "name": "Government Medical College (Thiruvananthapuram)",
+        "url": "https://tmc.kerala.gov.in/updates/courses",
+        "source": "https://tmc.kerala.gov.in/updates/courses",
+        "verifiedOn": "2026-11-01"
+      },
+      {
+        "name": "Government Medical College (Kannur)",
+        "url": "https://gmckannur.edu.in/courses.php",
+        "source": "https://gmckannur.edu.in/courses.php",
+        "verifiedOn": "2026-11-01"
+      },
+      {
+        "name": "Jawaharlal Institute of Postgraduate Medical Education and Research (JIPMER, Puducherry)",
+        "url": "https://jipmer.edu.in/",
+        "source": "https://jipmer.edu.in/",
+        "verifiedOn": "2026-11-01"
+      }
+    ],
+    "entrance": "LBS Centre for Science and Technology centralised allotment under G.O.(Ms)165/2026/H&FWD based on Plus Two marks; NEET-UG for JIPMER All India Quota",
+    "careers": [
+      {
+        "title": "Medical Laboratory Technologist",
+        "hot": true,
+        "desc": "Process clinical blood, serum, and tissue samples using automated diagnostic analyzers in hospital laboratories"
+      },
+      {
+        "title": "Molecular Diagnostics Specialist",
+        "hot": true,
+        "desc": "Perform PCR, real-time viral load testing, and DNA extraction assays in specialized diagnostic labs"
+      },
+      {
+        "title": "Clinical Laboratory Quality Manager",
+        "hot": false,
+        "desc": "Oversee calibration, quality assurance standards, and NABL accreditation compliance in diagnostic centres"
+      }
+    ],
+    "studyCore": "Clinical biochemistry, microbiology and serology, pathology, haematology & blood banking, histotechnology, clinical parasitology, and hospital laboratory management.",
+    "workDay": "Processing biological specimens, operating automated clinical chemistry and haematology analyzers, conducting microscopic evaluations, logging diagnostic reports, and calibrating instruments.",
+    "profileSource": "https://lbscentre.in/nursingparam2026/downloads/tutorial.pdf",
+    "profileVerifiedOn": "2026-11-01"
+  },
+  {
+    "id": "radiology",
+    "abbr": "Medical Imaging (B.MRIT)",
+    "name": "Medical Radiology and Imaging Technology (B.MRIT)",
+    "officialName": "Bachelor of Medical Radiology and Imaging Technology (B.MRIT)",
+    "field": "health",
+    "eligibleGroups": [
+      "bio_math",
+      "bio"
+    ],
+    "eligibilitySource": "https://lbscentre.in/nursingparam2026/downloads/tutorial.pdf",
+    "eligibilityVerifiedOn": "2026-11-01",
+    "blurb": "Operate high-technology diagnostic imaging and therapeutic equipment including MRI, CT scanners, digital radiography, and radiation therapy systems.",
+    "colleges": [
+      "Government Medical College (Thiruvananthapuram)",
+      "Malabar Cancer Centre (Autonomous, Thalassery)",
+      "All India Institute of Medical Sciences (AIIMS, New Delhi)"
+    ],
+    "collegeLinks": [
+      {
+        "name": "Government Medical College (Thiruvananthapuram)",
+        "url": "https://tmc.kerala.gov.in/updates/courses",
+        "source": "https://tmc.kerala.gov.in/updates/courses (lists Bsc MIT, Medical Imaging Technology; renamed B.MRIT by G.O.(Ms)165/2026)",
+        "verifiedOn": "2026-11-01"
+      },
+      {
+        "name": "Malabar Cancer Centre (Autonomous, Thalassery)",
+        "url": "https://mcc.kerala.gov.in/courses/b-sc-medical-radiology-technology",
+        "source": "https://mcc.kerala.gov.in/",
+        "verifiedOn": "2026-11-01"
+      },
+      {
+        "name": "All India Institute of Medical Sciences (AIIMS, New Delhi)",
+        "url": "https://docs.aiimsexams.ac.in/sites/BSC/BSC%202024/Prospectus%202024%20B.Sc%20-%20v3.pdf",
+        "source": "https://docs.aiimsexams.ac.in/sites/BSC/BSC%202024/Prospectus%202024%20B.Sc%20-%20v3.pdf",
+        "verifiedOn": "2026-11-01"
+      }
+    ],
+    "entrance": "LBS Centre for Science & Technology centralised allotment under G.O.(Ms)165/2026/H&FWD based on Plus Two marks / AIIMS B.Sc. (Paramedical Courses) Entrance Examination (named so in the AIIMS 2024 prospectus; 2026 cycle not confirmed)",
+    "careers": [
+      {
+        "title": "Radiological / Medical Imaging Technologist",
+        "hot": true,
+        "desc": "Perform diagnostic cross-sectional CT and high-field MRI examinations under medical supervision in hospitals"
+      },
+      {
+        "title": "Radiation Therapy Technologist",
+        "hot": true,
+        "desc": "Deliver precise linear-accelerator radiation treatments to cancer patients following oncology treatment plans"
+      },
+      {
+        "title": "Medical Imaging Systems Specialist",
+        "hot": false,
+        "desc": "Calibrate complex radiological scanning equipment, manage PACS digital archiving, and train clinical operators"
+      }
+    ],
+    "studyCore": "Human anatomy and physiology, radiation physics, radiation biology and radiation protection, diagnostic radiography, CT and MRI imaging protocols, and radiotherapy planning.",
+    "workDay": "Positioning patients comfortably for medical scans, operating console software for multi-slice CT and MRI, monitoring radiation shielding safety protocols, and transferring digital images to PACS.",
+    "profileSource": "https://lbscentre.in/nursingparam2026/downloads/tutorial.pdf",
+    "profileVerifiedOn": "2026-11-01"
+  },
+  {
+    "id": "itep",
+    "abbr": "ITEP Teaching",
+    "name": "Integrated Teacher Education Programme (ITEP B.Sc/B.A/B.Com B.Ed)",
+    "officialName": "Integrated Teacher Education Programme (ITEP)",
+    "field": "society",
+    "eligibleGroups": [
+      "bio_math",
+      "bio",
+      "math",
+      "commerce",
+      "humanities"
+    ],
+    "eligibilitySource": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/202603101597501371.pdf",
+    "eligibilityVerifiedOn": "2026-11-01",
+    "blurb": "Complete a four-year integrated dual-major degree combining advanced disciplinary subject mastery with modern pedagogy and school teaching practice under NEP.",
+    "colleges": [
+      "National Institute of Technology Calicut (NIT Calicut)",
+      "Central University of Kerala (Kasaragod)",
+      "Regional Institute of Education (RIE, Mysuru)"
+    ],
+    "collegeLinks": [
+      {
+        "name": "National Institute of Technology Calicut (NIT Calicut)",
+        "url": "https://nitc.ac.in/",
+        "source": "https://nitc.ac.in/",
+        "verifiedOn": "2026-11-01"
+      },
+      {
+        "name": "Central University of Kerala (Kasaragod)",
+        "url": "https://cukerala.ac.in/",
+        "source": "https://cukerala.ac.in/",
+        "verifiedOn": "2026-11-01"
+      },
+      {
+        "name": "Regional Institute of Education (RIE, Mysuru)",
+        "url": "https://riemysore.ac.in/",
+        "source": "https://riemysore.ac.in/",
+        "verifiedOn": "2026-11-01"
+      }
+    ],
+    "entrance": "National Common Entrance Test (NCET) conducted by the National Testing Agency (NTA)",
+    "careers": [
+      {
+        "title": "Secondary / Senior Secondary School Educator",
+        "hot": true,
+        "desc": "Teach disciplinary subjects in secondary and senior secondary schools with modern student-centred pedagogies"
+      },
+      {
+        "title": "Curriculum & Pedagogical Designer",
+        "hot": true,
+        "desc": "Develop innovative learning materials, teacher training modules, and pedagogical frameworks for education bodies"
+      },
+      {
+        "title": "Educational Assessment Specialist",
+        "hot": false,
+        "desc": "Design competency-based diagnostic assessments and evaluate learning outcomes for schools and educational institutions"
+      }
+    ],
+    "studyCore": "Disciplinary major subjects (sciences, humanities, or commerce), educational psychology, child development, curriculum and pedagogical studies, inclusive education, and structured school internships.",
+    "workDay": "Preparing engaging instructional lesson plans, facilitating classroom discussions, assessing student learning progress, creating educational media resources, and collaborating on school development.",
+    "profileSource": "https://exams.nta.nic.in/ncet/",
+    "profileVerifiedOn": "2026-11-01"
+  }
+]

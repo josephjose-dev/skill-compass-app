@@ -1,0 +1,246 @@
+[
+  {
+    "courseId": "aiml",
+    "claim": "AI is driving demand in areas such as data science, data curation, AI engineering, and analytics.",
+    "notes": "Dated 12 October 2025. Skill-area demand, not an undergraduate placement forecast. Replaces the candidate data-science excerpt with a directly verified government statement.",
+    "publisher": "Press Information Bureau, Government of India",
+    "publisherType": "government",
+    "year": 2025,
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251012664501.pdf",
+    "fetchedOn": "2026-10-29",
+    "confidence": "medium"
+  },
+  {
+    "courseId": "cyber",
+    "claim": null,
+    "notes": "No directly applicable dated quote verified. An industry cybersecurity report lead was outside the explicitly named publisher set and was not promoted to evidence."
+  },
+  {
+    "courseId": "bca",
+    "claim": null,
+    "notes": "No directly applicable dated government quote verified for this broad software/cloud Course. Global occupation evidence was not fully readable; no label inferred from general technology growth."
+  },
+  {
+    "courseId": "vfx",
+    "claim": "India’s animation sector is witnessing remarkable growth, driven by increasing demand for films, visual effects (VFX), gaming animation and engaging mobile content.",
+    "notes": "Dated 29 September 2024. Sector/content demand and animator opportunities; no graduate hiring guarantee. Not extended to general filmmaking or design.",
+    "publisher": "Ministry of Information and Broadcasting, Government of India",
+    "publisherType": "government",
+    "year": 2024,
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?lang=1&ModuleId=3&NoteId=153219&reg=3",
+    "fetchedOn": "2026-10-29",
+    "confidence": "medium"
+  },
+  {
+    "courseId": "vc",
+    "claim": null,
+    "notes": "The animation source concerns animation/VFX content and animators; it is not sufficient evidence for general visual communication and filmmaking."
+  },
+  {
+    "courseId": "bba",
+    "claim": null,
+    "notes": "No dated claim verified for this broad management Course. A logistics-specific workforce statement is not extended to generic BBA."
+  },
+  {
+    "courseId": "bcom",
+    "claim": null,
+    "notes": "No dated positive demand claim verified for this broad commerce Course. A professional accountancy event is not evidence for B.Com demand."
+  },
+  {
+    "courseId": "bsw",
+    "claim": null,
+    "notes": "Removed in fix round 1: the WEF global care-profession forecast was confirmed only in a search snippet, not a readable official body. No readable Indian official demand source dated 2023 or later was established."
+  },
+  {
+    "courseId": "nutr",
+    "claim": null,
+    "notes": "No dated demand claim verified for clinical nutrition/dietetics. A conditional overseas professional registration route does not establish workforce demand."
+  },
+  {
+    "courseId": "bpharm",
+    "claim": null,
+    "notes": "No dated workforce-demand quote verified from an allowed publisher for pharmacy; general industry expansion is insufficient."
+  },
+  {
+    "courseId": "barch",
+    "claim": null,
+    "notes": "No dated workforce-demand quote verified for architecture from the allowed publishers."
+  },
+  {
+    "courseId": "nursing",
+    "claim": null,
+    "notes": "Removed in fix round 1: the WEF global care-profession forecast was confirmed only in a search snippet, not a readable official body. No readable Indian official demand source dated 2023 or later was established."
+  },
+  {
+    "courseId": "bpt",
+    "claim": "imaging, physiotherapy, emergency care and anaesthesia technology are witnessing growing demand",
+    "notes": "Dated 9 March 2026. Physiotherapy is explicitly named in both the demand statement and priority training disciplines. Not a guarantee for BPT graduates. Medium confidence matches imaging because the identical quote names sectors rather than degree outcomes.",
+    "publisher": "Ministry of Health and Family Welfare, Government of India",
+    "publisherType": "government",
+    "year": 2026,
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2236913&lang=1&reg=3",
+    "fetchedOn": "2026-10-29",
+    "confidence": "medium"
+  },
+  {
+    "courseId": "bhm",
+    "claim": null,
+    "notes": "A sector skill-council report appeared in search but was not verified against the allowed publisher set. A ministry short-term training release does not establish BHM demand."
+  },
+  {
+    "courseId": "coreeng",
+    "claim": null,
+    "notes": "The verified chip-design workforce statement is too narrow for the grouped robotics/mechanical/electric-vehicle Course. No general claim is inferred."
+  },
+  {
+    "courseId": "med",
+    "claim": null,
+    "notes": "No dated demand claim verified covering this grouped medical/dental Course. Professional recognition or education rules alone would not establish demand."
+  },
+  {
+    "courseId": "law",
+    "claim": null,
+    "notes": "No dated workforce-demand quote verified for law from the allowed publishers."
+  },
+  {
+    "courseId": "uiux",
+    "claim": null,
+    "notes": "The animation statement does not establish UI/UX or product-design workforce demand. No directly applicable dated claim verified."
+  },
+  {
+    "courseId": "psych",
+    "claim": null,
+    "notes": "The allied-health source names Applied Psychology and Behavioural Health as training priorities; this does not establish demand for a general psychology undergraduate Course."
+  },
+  {
+    "courseId": "biotech",
+    "claim": null,
+    "notes": "No dated workforce-demand quote verified for biotechnology; a general manufacturing initiative does not establish Course demand."
+  },
+  {
+    "courseId": "puresci",
+    "claim": null,
+    "notes": "No dated workforce-demand quote verified covering the grouped physics/mathematics/space Course."
+  },
+  {
+    "courseId": "stats",
+    "claim": null,
+    "notes": "The AI source names analytics, but does not establish statistics or actuarial workforce demand. No extrapolation from adjacent skill areas."
+  },
+  {
+    "courseId": "marine",
+    "claim": null,
+    "notes": "No dated workforce-demand quote verified covering the grouped nautical science/marine engineering Course."
+  },
+  {
+    "courseId": "aviation",
+    "claim": null,
+    "notes": "The verified logistics source concerns logistics training, not aviation management. No dated claim verified for this grouped Course."
+  },
+  {
+    "courseId": "fashion",
+    "claim": null,
+    "notes": "No dated workforce-demand quote verified for fashion design from the allowed publishers."
+  },
+  {
+    "courseId": "fintech",
+    "claim": null,
+    "notes": "An engineering occupation forecast is not evidence for this commerce/finance Course. No directly applicable dated claim verified."
+  },
+  {
+    "courseId": "civilservices",
+    "claim": null,
+    "notes": "No dated workforce-demand quote verified for economics/public administration. Competitive public recruitment is not a general demand label."
+  },
+  {
+    "courseId": "sports",
+    "claim": null,
+    "notes": "No dated workforce-demand quote verified for sports management from the allowed publishers."
+  },
+  {
+    "courseId": "bvsc-ah",
+    "claim": "the acute shortage of veterinary professionals across the country",
+    "notes": "Reused candidate quote and verified in the World Veterinary Day 2025 ministry release. National professional shortage, not a count of vacancies or guaranteed employment.",
+    "publisher": "Ministry of Fisheries, Animal Husbandry and Dairying, Government of India",
+    "publisherType": "government",
+    "year": 2025,
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2124587",
+    "fetchedOn": "2026-10-29",
+    "confidence": "high"
+  },
+  {
+    "courseId": "bsc-mlt",
+    "claim": "rising demand for allied health professionals",
+    "notes": "Reused candidate quote and verified against the ministry release dated 9 March 2026. The ministry names Medical Laboratory Sciences and Radiology and Imaging Technology as priority disciplines. Broad workforce scope includes multiple qualification levels.",
+    "publisher": "Ministry of Health and Family Welfare, Government of India",
+    "publisherType": "government",
+    "year": 2026,
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2236913&lang=1&reg=3",
+    "fetchedOn": "2026-10-29",
+    "confidence": "medium"
+  },
+  {
+    "courseId": "bsc-radiology-imaging",
+    "claim": "imaging, physiotherapy, emergency care and anaesthesia technology are witnessing growing demand",
+    "notes": "Reused candidate quote and verified against the ministry release dated 9 March 2026. The ministry names Medical Laboratory Sciences and Radiology and Imaging Technology as priority disciplines. Broad workforce scope includes multiple qualification levels.",
+    "publisher": "Ministry of Health and Family Welfare, Government of India",
+    "publisherType": "government",
+    "year": 2026,
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2236913&lang=1&reg=3",
+    "fetchedOn": "2026-10-29",
+    "confidence": "medium"
+  },
+  {
+    "courseId": "bsc-data-science",
+    "claim": "AI is driving demand in areas such as data science, data curation, AI engineering, and analytics.",
+    "notes": "Dated 12 October 2025. Skill-area demand, not an undergraduate placement forecast. Replaces the candidate data-science excerpt with a directly verified government statement.",
+    "publisher": "Press Information Bureau, Government of India",
+    "publisherType": "government",
+    "year": 2025,
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251012664501.pdf",
+    "fetchedOn": "2026-10-29",
+    "confidence": "medium"
+  },
+  {
+    "courseId": "food-technology",
+    "claim": null,
+    "notes": "Removed in fix round 1: the ministry annual report describes a human-resource scheme objective, not observed demand or a hiring forecast. No suitable demand claim verified."
+  },
+  {
+    "courseId": "electronics-vlsi",
+    "claim": "global semiconductor design companies are now rapidly expanding their workforce in India to design cutting-edge chips.",
+    "notes": "Dated 25 July 2025. Replaces the candidate training-target quote with the same release’s actual workforce-expansion statement. Chip-design context only; not extended to all core engineering.",
+    "publisher": "Ministry of Electronics and Information Technology, Government of India",
+    "publisherType": "government",
+    "year": 2025,
+    "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2148393&lang=2&reg=48",
+    "fetchedOn": "2026-10-29",
+    "confidence": "high"
+  },
+  {
+    "courseId": "chartered-accountancy",
+    "claim": null,
+    "notes": "Candidate evidence counts offers at one placement event. It does not establish growing demand over time; the underlying document was not re-fetched."
+  },
+  {
+    "courseId": "itep-bed",
+    "claim": null,
+    "notes": "Candidate evidence is a global teaching-occupation forecast. Full source body could not be verified in this audit; no India-specific undergraduate teaching label inferred."
+  },
+  {
+    "courseId": "logistics-supply-chain",
+    "claim": "India’s logistics sector is entering a high-growth decade; it needs a modern and future ready workforce",
+    "notes": "Reused candidate quote and verified in the release heading; direct official HTML confirms 20 November 2025. Sector workforce demand across qualification levels; not restricted to BBA graduates.",
+    "publisher": "Ministry of Skill Development and Entrepreneurship, Government of India",
+    "publisherType": "government",
+    "year": 2025,
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192215",
+    "fetchedOn": "2026-10-29",
+    "confidence": "medium"
+  },
+  {
+    "courseId": "renewable-energy-management",
+    "claim": null,
+    "notes": "The dated official source projects jobs under a solar scheme across manufacturing, installation and other services. It does not establish demand for renewable-energy management graduates; retained as null."
+  }
+]

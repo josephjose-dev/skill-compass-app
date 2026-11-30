@@ -1,0 +1,12 @@
+/* Nearby colleges: trust-first 3 / 2 / 4. Reuses the results palette, native controls and 48px targets. */
+.school-quiz #nearbyPanel { margin: 28px 0; padding: 24px; background: #eaf0f3; border-radius: 8px; }
+.school-quiz #nearbyPanel h2 { font-size: 24px; line-height: 1.3; margin: 0 0 12px; }
+.school-quiz .nearby-controls { display: grid; gap: 8px; max-width: 420px; margin-top: 20px; }
+.school-quiz .nearby-controls label { font-weight: 500; line-height: 1.5; margin-top: 12px; }
+.school-quiz #nearbyStatus { min-height: 1.65em; font-weight: 500; }
+.school-quiz .nearby-list { margin-top: 24px; }
+.school-quiz .nearby-distance, .school-quiz .nearby-meta { display: block; }
+.school-quiz .nearby-meta { color: #535b64; font-size: 15px; }
+.school-quiz .nearby-attribution { font-size: 15px; color: #535b64; }
+@media (max-width: 600px) { .school-quiz #nearbyPanel { padding: 20px; } }
+@media print { .school-quiz .nearby-controls { display: none !important; } .school-quiz #nearbyPanel { padding: 0; background: #fff; } .school-quiz .nearby-list li { break-inside: avoid; } }

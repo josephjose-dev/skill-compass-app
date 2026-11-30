@@ -1,0 +1,946 @@
+{
+  "$schema": "./bvm-college.schema.json",
+  "meta": {
+    "version": "2026-09-26.1",
+    "generatedOn": "2026-09-26",
+    "method": "Polite targeted crawl of bvmcollege.com (Scrapling 0.4.15; robots.txt Crawl-delay 3 s obeyed; 93 public pages + 3 fee tables re-parsed). Faculty/gallery pages skipped; no personal data recorded.",
+    "defaultSource": "https://bvmcollege.com/",
+    "caveat": "Website content only. Facts marked verifiedByOwner:false must be confirmed by the college office before being shown to students as authoritative.",
+    "changes": [
+      "2026-09-25.2: owner decision — feature every BVM programme that exists on the website: aiml → BCA (Hons) AI&ML specialisation + Integrated MSc; B.Sc Statistics featured WITH 'subject to approval' label; extras (PG pathways, professional hub, career college) added. Minors/coaching are extras only, never degree matches (rule P1).",
+      "2026-09-25.3: added brand (colours, logo, tagline, font) read from the live homepage for UI work; noted the college's own chatbot.",
+      "2026-09-26.1: owner confirmed current programmes from the printed 2026 fee sheets (10 remain: BCA, BCom, BSW, BBA, BA VisCom, BA Animation & VFX, B.Sc Cyber Forensics, B.Sc Clinical Nutrition, Integrated M.Sc AI&ML, MSW; each tagged ownerConfirmed). REMOVED: MCA, M.Sc Actuarial Science (not offered), B.Sc Statistics (blank fee table, not yet approved). Their fee structures and PG-pathway links removed. Owner decisions: hide seats and fees in the Skill Compass."
+    ]
+  },
+  "institution": {
+    "name": "Bishop Vayalil Memorial Holy Cross College",
+    "shortName": "BVM Holy Cross College",
+    "location": {
+      "locality": "Cherpunkal",
+      "town": "Pala",
+      "district": "Kottayam",
+      "state": "Kerala",
+      "pin": "686584"
+    },
+    "type": "Self-financing college",
+    "affiliation": "Mahatma Gandhi University, Kottayam",
+    "founded": 1995,
+    "management": "Holy Cross Forane Church Educational and Charitable Trust (Roman Catholic Syrian Christian community; Bishop of Pala is ex-officio patron)",
+    "website": "https://bvmcollege.com/",
+    "curriculumFramework": "MG University Four-Year Undergraduate Programme (FYUGP) under NEP 2020 — 3-year degree exit or 4-year Honours",
+    "feePolicyStatement": "Follows MG University fee regulations; the college advertises 'Only fees. No donation.'",
+    "accreditation": [
+      {
+        "body": "NAAC",
+        "status": "IIQA (pre-accreditation) documents published; NO NAAC grade found on the website",
+        "verifiedByOwner": false,
+        "sources": [
+          {
+            "url": "https://bvmcollege.com/nacc/",
+            "fetchedOn": "2026-09-25"
+          }
+        ]
+      },
+      {
+        "body": "NIRF",
+        "status": "Participated in NIRF 2026 (Overall + College category data published). No rank stated on the site.",
+        "verifiedByOwner": false,
+        "sources": [
+          {
+            "url": "https://bvmcollege.com/nirf/",
+            "fetchedOn": "2026-09-25"
+          }
+        ]
+      },
+      {
+        "body": "AICTE",
+        "status": "BCA (Hons), BBA (Hons) and MCA are described as AICTE-approved; mandatory disclosure PDF published",
+        "verifiedByOwner": false,
+        "sources": [
+          {
+            "url": "https://bvmcollege.com/academics/ug/",
+            "fetchedOn": "2026-09-25"
+          },
+          {
+            "url": "https://bvmcollege.com/aictemandatorydisclosure/",
+            "fetchedOn": "2026-09-25"
+          }
+        ]
+      }
+    ],
+    "officialContacts": [
+      {
+        "type": "email",
+        "value": "info@bvmcollege.com",
+        "label": "General enquiries (site-wide)",
+        "verifiedByOwner": false,
+        "sources": [
+          {
+            "url": "https://bvmcollege.com/contact-us/",
+            "fetchedOn": "2026-09-25"
+          }
+        ]
+      },
+      {
+        "type": "phone",
+        "value": "+919846540157",
+        "label": "Published on contact/admission/application pages — candidate admissions line; confirm WhatsApp use before wiring into any app",
+        "verifiedByOwner": false,
+        "sources": [
+          {
+            "url": "https://bvmcollege.com/contact-us/",
+            "fetchedOn": "2026-09-25"
+          },
+          {
+            "url": "https://bvmcollege.com/admission/",
+            "fetchedOn": "2026-09-25"
+          }
+        ]
+      },
+      {
+        "type": "phone",
+        "value": "+914822268343",
+        "label": "College landline (site footer)",
+        "verifiedByOwner": false,
+        "sources": [
+          {
+            "url": "https://bvmcollege.com/about-us/",
+            "fetchedOn": "2026-09-25"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://bvmcollege.com/about-us/",
+        "fetchedOn": "2026-09-25"
+      },
+      {
+        "url": "https://bvmcollege.com/",
+        "fetchedOn": "2026-09-25"
+      }
+    ]
+  },
+  "admissions": {
+    "status": "Site banner: 'Admission is closed for this academic year.' (as of 2026-09-25)",
+    "channels": [
+      "College online application form (https://bvmcollege.com/application/)",
+      "MG University Centralised Allotment Process (CAP) portal — explicitly for the Integrated MSc; programmes page links CAP for 'CAP allocations'"
+    ],
+    "openQuestion": "Which UG programmes admit via MGU CAP vs direct college admission (management/community quota)? Not stated per programme on the site.",
+    "verifiedByOwner": false,
+    "sources": [
+      {
+        "url": "https://bvmcollege.com/admission-message/",
+        "fetchedOn": "2026-09-25"
+      },
+      {
+        "url": "https://bvmcollege.com/programmes/",
+        "fetchedOn": "2026-09-25"
+      },
+      {
+        "url": "https://bvmcollege.com/admission/ug-admission/",
+        "fetchedOn": "2026-09-25"
+      }
+    ]
+  },
+  "programmes": [
+    {
+      "id": "bvm-bca-hons",
+      "name": "BCA (Honours)",
+      "level": "UG",
+      "degree": "Bachelor of Computer Applications",
+      "durationYears": {
+        "degree": 3,
+        "honours": 4
+      },
+      "seats": 100,
+      "since": 1995,
+      "approvals": [
+        "AICTE"
+      ],
+      "specialisations": [
+        "Artificial Intelligence & Machine Learning",
+        "Data Science"
+      ],
+      "eligibility": "Plus Two/equivalent with Computer Science/Mathematics/Statistics/Accountancy/Informatics Practices as one optional subject.",
+      "streamsEligible": [
+        "Science",
+        "Commerce"
+      ],
+      "feesRef": "fee-bca-cyber",
+      "url": "https://bvmcollege.com/academics/ug/bca/",
+      "compassMatch": {
+        "courseIds": [
+          "bca",
+          "aiml"
+        ],
+        "status": "direct",
+        "note": "Matches 'aiml' via its Artificial Intelligence & Machine Learning / Data Science specialisations (owner decision 2026-09-25)."
+      },
+      "sources": [
+        {
+          "url": "https://bvmcollege.com/academics/ug/bca/",
+          "fetchedOn": "2026-09-25"
+        }
+      ],
+      "extras": {
+        "addOns": [
+          "Python for automation",
+          "Web development",
+          "Version control"
+        ],
+        "careerCollege": true
+      },
+      "ownerConfirmed": {
+        "on": "2026-09-26",
+        "source": "Owner-provided printed \"2026 Admission Fee Structure\" sheets (photo shared in session; not stored, contains handwritten student data)"
+      }
+    },
+    {
+      "id": "bvm-bba-hons",
+      "name": "BBA (Honours)",
+      "level": "UG",
+      "degree": "Bachelor of Business Administration",
+      "durationYears": {
+        "degree": 3,
+        "honours": 4
+      },
+      "seats": 40,
+      "since": 2024,
+      "approvals": [
+        "AICTE"
+      ],
+      "specialisations": [
+        "Human Resource Management",
+        "Business Analytics"
+      ],
+      "eligibility": "Plus Two or equivalent recognised by the University.",
+      "streamsEligible": [
+        "Science",
+        "Commerce",
+        "Humanities"
+      ],
+      "feesRef": "fee-bba-bsw",
+      "url": "https://bvmcollege.com/academics/ug/bba/",
+      "compassMatch": {
+        "courseIds": [
+          "bba"
+        ],
+        "status": "direct"
+      },
+      "sources": [
+        {
+          "url": "https://bvmcollege.com/academics/ug/bba/",
+          "fetchedOn": "2026-09-25"
+        }
+      ],
+      "extras": {
+        "careerCollege": true
+      },
+      "ownerConfirmed": {
+        "on": "2026-09-26",
+        "source": "Owner-provided printed \"2026 Admission Fee Structure\" sheets (photo shared in session; not stored, contains handwritten student data)"
+      }
+    },
+    {
+      "id": "bvm-bcom-hons",
+      "name": "BCom (Honours)",
+      "level": "UG",
+      "degree": "Bachelor of Commerce",
+      "durationYears": {
+        "degree": 3,
+        "honours": 4
+      },
+      "seats": 80,
+      "since": 2003,
+      "specialisations": [
+        "Finance & Taxation",
+        "Accounting"
+      ],
+      "extras": {
+        "professionalHub": [
+          "CA",
+          "CMA (India)",
+          "CMA (US)",
+          "ACCA"
+        ],
+        "addOns": [
+          "Business analytics",
+          "Financial modelling",
+          "FinTech essentials",
+          "Tally",
+          "Advanced Excel"
+        ],
+        "careerCollege": true
+      },
+      "eligibility": "Plus Two with Bookkeeping & Accountancy plus any two listed commerce/maths/CS subjects as Part III optionals; OR other Part III optionals with ≥45% aggregate.",
+      "streamsEligible": [
+        "Commerce",
+        "Science",
+        "Humanities"
+      ],
+      "feesRef": "fee-bcom",
+      "url": "https://bvmcollege.com/academics/ug/bcom/",
+      "compassMatch": {
+        "courseIds": [
+          "bcom"
+        ],
+        "status": "direct",
+        "note": "Compass 'fintech' (B.Com FinTech & International Finance/ACCA) is NOT a direct match: BVM's degree is B.Com F&T/Accounting; ACCA is a coaching hub and FinTech an add-on. Owner decision Q-008."
+      },
+      "sources": [
+        {
+          "url": "https://bvmcollege.com/academics/ug/bcom/",
+          "fetchedOn": "2026-09-25"
+        }
+      ],
+      "ownerConfirmed": {
+        "on": "2026-09-26",
+        "source": "Owner-provided printed \"2026 Admission Fee Structure\" sheets (photo shared in session; not stored, contains handwritten student data)"
+      }
+    },
+    {
+      "id": "bvm-ba-viscom-hons",
+      "name": "BA (Honours) Visual Communication",
+      "level": "UG",
+      "degree": "Bachelor of Arts",
+      "durationYears": {
+        "degree": 3,
+        "honours": 4
+      },
+      "seats": 40,
+      "since": 2014,
+      "specialisations": [
+        "Advertisement",
+        "New Media Journalism"
+      ],
+      "eligibility": "Plus Two or equivalent recognised by the University.",
+      "streamsEligible": [
+        "Science",
+        "Commerce",
+        "Humanities"
+      ],
+      "feesRef": "fee-viscom-animation",
+      "facilities": [
+        "Television studio",
+        "Sound studio",
+        "Mini theatre",
+        "Scenic studio",
+        "Media lab"
+      ],
+      "url": "https://bvmcollege.com/academics/ug/b-a-visual-communication/",
+      "compassMatch": {
+        "courseIds": [
+          "vc"
+        ],
+        "status": "direct"
+      },
+      "sources": [
+        {
+          "url": "https://bvmcollege.com/academics/ug/b-a-visual-communication/",
+          "fetchedOn": "2026-09-25"
+        }
+      ],
+      "extras": {
+        "addOns": [
+          "Avid Pro Tools"
+        ],
+        "careerCollege": true
+      },
+      "ownerConfirmed": {
+        "on": "2026-09-26",
+        "source": "Owner-provided printed \"2026 Admission Fee Structure\" sheets (photo shared in session; not stored, contains handwritten student data)"
+      }
+    },
+    {
+      "id": "bvm-ba-animation-vfx-hons",
+      "name": "BA (Honours) Animation & VFX",
+      "level": "UG",
+      "degree": "Bachelor of Arts",
+      "durationYears": {
+        "degree": 3,
+        "honours": 4
+      },
+      "seats": 20,
+      "specialisations": [
+        "Visual Effects",
+        "Animation Production"
+      ],
+      "eligibility": "Plus Two or equivalent recognised by the University.",
+      "streamsEligible": [
+        "Science",
+        "Commerce",
+        "Humanities"
+      ],
+      "feesRef": "fee-viscom-animation",
+      "facilities": [
+        "2D animation lab",
+        "Animation lab"
+      ],
+      "url": "https://bvmcollege.com/academics/ug/ba-honors-animation-vfx/",
+      "compassMatch": {
+        "courseIds": [
+          "vfx"
+        ],
+        "status": "direct"
+      },
+      "sources": [
+        {
+          "url": "https://bvmcollege.com/academics/ug/ba-honors-animation-vfx/",
+          "fetchedOn": "2026-09-25"
+        }
+      ],
+      "extras": {
+        "addOns": [
+          "3D modelling & texturing",
+          "Compositing & green screen",
+          "ZBrush digital sculpting",
+          "Lighting & rendering"
+        ],
+        "careerCollege": true
+      },
+      "ownerConfirmed": {
+        "on": "2026-09-26",
+        "source": "Owner-provided printed \"2026 Admission Fee Structure\" sheets (photo shared in session; not stored, contains handwritten student data)"
+      }
+    },
+    {
+      "id": "bvm-bsw-hons",
+      "name": "BSW (Honours)",
+      "level": "UG",
+      "degree": "Bachelor of Social Work",
+      "durationYears": {
+        "degree": 3,
+        "honours": 4
+      },
+      "seats": 60,
+      "since": 2020,
+      "specialisations": [
+        "Medical and Psychiatric Social Work",
+        "Multicultural Social Work"
+      ],
+      "eligibility": "Plus Two or equivalent recognised by the University.",
+      "streamsEligible": [
+        "Science",
+        "Commerce",
+        "Humanities"
+      ],
+      "feesRef": "fee-bba-bsw",
+      "url": "https://bvmcollege.com/academics/ug/bsw/",
+      "compassMatch": {
+        "courseIds": [
+          "bsw"
+        ],
+        "status": "direct"
+      },
+      "sources": [
+        {
+          "url": "https://bvmcollege.com/academics/ug/bsw/",
+          "fetchedOn": "2026-09-25"
+        }
+      ],
+      "extras": {
+        "pgPathwaysAtBvm": [
+          "bvm-msw"
+        ],
+        "careerCollege": true
+      },
+      "ownerConfirmed": {
+        "on": "2026-09-26",
+        "source": "Owner-provided printed \"2026 Admission Fee Structure\" sheets (photo shared in session; not stored, contains handwritten student data)"
+      }
+    },
+    {
+      "id": "bvm-bsc-cyber-forensics-hons",
+      "name": "B.Sc. (Honours) Cyber Forensics",
+      "level": "UG",
+      "degree": "Bachelor of Science",
+      "durationYears": {
+        "degree": 3,
+        "honours": 4
+      },
+      "seats": 24,
+      "specialisations": [
+        "Network Security",
+        "Operating System Architecture"
+      ],
+      "eligibility": "Plus Two with 55% aggregate in any three of Physics, Chemistry, Mathematics, Biology, Computer Science AND 50% in Mathematics alone.",
+      "streamsEligible": [
+        "Science"
+      ],
+      "feesRef": "fee-bca-cyber",
+      "url": "https://bvmcollege.com/academics/ug/b-sc-hons-cyber-forensics/",
+      "compassMatch": {
+        "courseIds": [
+          "cyber"
+        ],
+        "status": "direct"
+      },
+      "sources": [
+        {
+          "url": "https://bvmcollege.com/academics/ug/b-sc-hons-cyber-forensics/",
+          "fetchedOn": "2026-09-25"
+        }
+      ],
+      "extras": {
+        "addOns": [
+          "EnCase",
+          "Autopsy",
+          "FTK",
+          "X-Ways Forensics",
+          "Cellebrite UFED"
+        ],
+        "careerCollege": true
+      },
+      "ownerConfirmed": {
+        "on": "2026-09-26",
+        "source": "Owner-provided printed \"2026 Admission Fee Structure\" sheets (photo shared in session; not stored, contains handwritten student data)"
+      }
+    },
+    {
+      "id": "bvm-bsc-clinical-nutrition",
+      "name": "B.Sc. (Honours) Clinical Nutrition and Dietetics",
+      "level": "UG",
+      "degree": "Bachelor of Science",
+      "durationYears": {
+        "degree": 3,
+        "honours": 4
+      },
+      "keyAreas": [
+        "Human Nutrition & Nutritional Biochemistry",
+        "Food Science & Food Safety",
+        "Clinical & Therapeutic Nutrition",
+        "Diet Planning & Counselling",
+        "Community & Public Health Nutrition",
+        "Food Service Management"
+      ],
+      "careerRoles": [
+        "Clinical Dietitian",
+        "Nutritionist",
+        "Diet Counsellor",
+        "Wellness Consultant",
+        "Community Nutritionist",
+        "Food Service Professional",
+        "Nutrition Research Assistant"
+      ],
+      "eligibility": null,
+      "seats": null,
+      "feesRef": null,
+      "gaps": [
+        "Eligibility, seats and fees not published on the programme page"
+      ],
+      "url": "https://bvmcollege.com/academics/ug/bsc-clinical-nutrition-and-dietetics/",
+      "compassMatch": {
+        "courseIds": [
+          "nutr"
+        ],
+        "status": "direct"
+      },
+      "sources": [
+        {
+          "url": "https://bvmcollege.com/academics/ug/bsc-clinical-nutrition-and-dietetics/",
+          "fetchedOn": "2026-09-25"
+        }
+      ],
+      "extras": {
+        "careerCollege": true
+      },
+      "ownerConfirmed": {
+        "on": "2026-09-26",
+        "source": "Owner-provided printed \"2026 Admission Fee Structure\" sheets (photo shared in session; not stored, contains handwritten student data)"
+      }
+    },
+    {
+      "id": "bvm-int-msc-cs-aiml",
+      "name": "Integrated M.Sc. Computer Science (AI & Machine Learning)",
+      "level": "Integrated",
+      "degree": "Integrated Master of Science",
+      "durationYears": {
+        "total": 5
+      },
+      "seats": 12,
+      "admissionRoute": "MG University CAP",
+      "eligibility": "Plus Two/equivalent in the Science stream with Mathematics/Computer Science/Informatics Practices/Information Technology as an optional subject.",
+      "streamsEligible": [
+        "Science"
+      ],
+      "feesRef": "fee-integrated-aiml",
+      "url": "https://bvmcollege.com/academics/integrated/msc-computer-science-ai-ml/",
+      "compassMatch": {
+        "courseIds": [
+          "aiml"
+        ],
+        "status": "direct",
+        "note": "5-year integrated route into AI/ML after +2 (owner decision 2026-09-25)."
+      },
+      "sources": [
+        {
+          "url": "https://bvmcollege.com/academics/integrated/msc-computer-science-ai-ml/",
+          "fetchedOn": "2026-09-25"
+        }
+      ],
+      "extras": {
+        "addOns": [
+          "Applied ML & data science",
+          "Deep learning & neural networks",
+          "NLP & chatbot development"
+        ],
+        "careerCollege": true
+      },
+      "ownerConfirmed": {
+        "on": "2026-09-26",
+        "source": "Owner-provided printed \"2026 Admission Fee Structure\" sheets (photo shared in session; not stored, contains handwritten student data)"
+      }
+    },
+    {
+      "id": "bvm-msw",
+      "name": "MSW (Master of Social Work)",
+      "level": "PG",
+      "durationYears": {
+        "total": 2
+      },
+      "seats": 50,
+      "specialisations": [
+        "Medical & Psychiatric Social Work",
+        "Family & Child Welfare",
+        "Community Development"
+      ],
+      "eligibility": "Any MGU-recognised degree with ≥55% (Science/Commerce) or ≥50% (Arts/Law).",
+      "feesRef": "fee-msw",
+      "url": "https://bvmcollege.com/academics/pg/msw/",
+      "compassMatch": {
+        "courseIds": [],
+        "status": "not-applicable-12th"
+      },
+      "sources": [
+        {
+          "url": "https://bvmcollege.com/academics/pg/msw/",
+          "fetchedOn": "2026-09-25"
+        }
+      ],
+      "ownerConfirmed": {
+        "on": "2026-09-26",
+        "source": "Owner-provided printed \"2026 Admission Fee Structure\" sheets (photo shared in session; not stored, contains handwritten student data)"
+      }
+    }
+  ],
+  "minors": {
+    "framework": "MGU FYUGP minor programmes (taken alongside a major)",
+    "list": [
+      "Statistics",
+      "Computer Application",
+      "Multimedia",
+      "Sound Design & Visual Editing",
+      "Digital Media",
+      "Visual Development",
+      "Psychology",
+      "Political Science",
+      "Computer Science"
+    ],
+    "note": "Psychology and Political Science exist ONLY as minors at BVM — never present BVM as offering a Psychology or Political Science degree.",
+    "sources": [
+      {
+        "url": "https://bvmcollege.com/programmes/",
+        "fetchedOn": "2026-09-25"
+      },
+      {
+        "url": "https://bvmcollege.com/departments/psychology/about-us/",
+        "fetchedOn": "2026-09-25"
+      }
+    ]
+  },
+  "addOnPrograms": {
+    "summary": "Semester-wise add-on certifications per programme (e.g. BCA: Python automation, web dev; Cyber: EnCase, Autopsy, FTK, X-Ways, Cellebrite UFED; Animation: 3D modelling, compositing, ZBrush; VisCom: Avid Pro Tools; B.Com: analytics, financial modelling), plus language (IELTS, PTE, German, Japanese), entrance coaching (CAT, CMAT, NET) and finance certifications (CA, ACCA, CMA, CMA-US, CFA).",
+    "careerEveningCollege": {
+      "name": "HOPES Career Evening College",
+      "description": "Three-year (six-semester, ~2000 hours) employability programme run alongside UG studies: self-discovery & core employability, skill development & practical exposure, career readiness; plus certifications & entrance coaching.",
+      "url": "https://bvmcollege.com/hope-career-evening-college/",
+      "id": "bvm-career-evening-college"
+    },
+    "sources": [
+      {
+        "url": "https://bvmcollege.com/academics/add-on-courses/",
+        "fetchedOn": "2026-09-25"
+      },
+      {
+        "url": "https://bvmcollege.com/hope-career-evening-college/4-competitive-exams-global-certifications/",
+        "fetchedOn": "2026-09-25"
+      }
+    ]
+  },
+  "fees": {
+    "currency": "INR",
+    "academicYear": "2026",
+    "note": "Per-semester amounts as published. Pages list only 6 semesters (UG/Integrated) — Honours years 4 (and Integrated years 4–5) are NOT published. 'listedTotal' is our sum of the listed semesters, not an official course total.",
+    "structures": [
+      {
+        "id": "fee-bca-cyber",
+        "appliesTo": [
+          "bvm-bca-hons",
+          "bvm-bsc-cyber-forensics-hons"
+        ],
+        "semesterFee": 21000,
+        "perSemesterTotals": [
+          27715,
+          25540,
+          25035,
+          25540,
+          25035,
+          25540
+        ],
+        "listedTotal": 154405
+      },
+      {
+        "id": "fee-bcom",
+        "appliesTo": [
+          "bvm-bcom-hons"
+        ],
+        "semesterFee": 10080,
+        "perSemesterTotals": [
+          16670,
+          14620,
+          13990,
+          14620,
+          13990,
+          14620
+        ],
+        "listedTotal": 88510
+      },
+      {
+        "id": "fee-bba-bsw",
+        "appliesTo": [
+          "bvm-bba-hons",
+          "bvm-bsw-hons"
+        ],
+        "semesterFee": 10080,
+        "perSemesterTotals": [
+          16795,
+          14620,
+          14115,
+          14620,
+          14115,
+          14620
+        ],
+        "listedTotal": 88885
+      },
+      {
+        "id": "fee-viscom-animation",
+        "appliesTo": [
+          "bvm-ba-viscom-hons",
+          "bvm-ba-animation-vfx-hons"
+        ],
+        "semesterFee": 26880,
+        "perSemesterTotals": [
+          33595,
+          31420,
+          30915,
+          31420,
+          30915,
+          31420
+        ],
+        "listedTotal": 189685
+      },
+      {
+        "id": "fee-integrated-aiml",
+        "appliesTo": [
+          "bvm-int-msc-cs-aiml"
+        ],
+        "semesterFee": 26460,
+        "perSemesterTotals": [
+          34960,
+          31000,
+          32280,
+          31000,
+          32280,
+          31000
+        ],
+        "listedTotal": 192520,
+        "gap": "Semesters 7–10 not published"
+      },
+      {
+        "id": "fee-msw",
+        "appliesTo": [
+          "bvm-msw"
+        ],
+        "semesterFee": 21000,
+        "perSemesterTotals": [
+          28015,
+          25540,
+          25545,
+          25540
+        ],
+        "listedTotal": 104640
+      }
+    ],
+    "components": "Semester fee + University fee (odd semesters) + College special fee",
+    "sources": [
+      {
+        "url": "https://bvmcollege.com/academics/ug/ug-fee-structure/",
+        "fetchedOn": "2026-09-25"
+      },
+      {
+        "url": "https://bvmcollege.com/academics/integrated/integrated-fee-structure/",
+        "fetchedOn": "2026-09-25"
+      },
+      {
+        "url": "https://bvmcollege.com/academics/pg/fee-structure/",
+        "fetchedOn": "2026-09-25"
+      }
+    ]
+  },
+  "scholarships": {
+    "needBased": [
+      "BVM Freeship — management financial assistance for financially disadvantaged students (application, principal's approval)",
+      "Bishop Vayalil Scholarship — fee benefit for selected batches"
+    ],
+    "meritEndowments": "About ten named endowments, mostly for third-year UG or PG top performers in specific programmes (e.g. BCA, B.Com, BSW, VisCom); typically ₹5,000–10,000.",
+    "alumniPG": "Holy Cross Scholarship — fee concession for BVM graduates joining a BVM PG programme (except MSW).",
+    "externalLinked": [
+      "AICTE Pragati (girl students)",
+      "AICTE Saksham (differently abled)",
+      "PM Special Scholarship Scheme (PMSS)",
+      "National Scholarship Portal (NSP)"
+    ],
+    "sources": [
+      {
+        "url": "https://bvmcollege.com/scholarships/",
+        "fetchedOn": "2026-09-25"
+      },
+      {
+        "url": "https://bvmcollege.com/aicte/",
+        "fetchedOn": "2026-09-25"
+      }
+    ]
+  },
+  "campus": {
+    "hostels": [
+      "Boys' hostel (Youth Home), run by college staff",
+      "Girls' hostel (Chavara Hostel), run by Carmelite sisters"
+    ],
+    "facilities": [
+      "UG & PG computer labs",
+      "Language lab (40 seats)",
+      "Television studio",
+      "Sound studio",
+      "Mini theatre",
+      "Scenic studio",
+      "2D animation lab",
+      "Library",
+      "Indoor badminton court / indoor stadium",
+      "Fitness centre",
+      "Medical aid room",
+      "Barrier-free environment",
+      "Free internet access for students",
+      "Counselling services"
+    ],
+    "placement": "Placement & Internship Cell with department coordinators, pre-placement training and campus drives. No verified placement statistics published.",
+    "sources": [
+      {
+        "url": "https://bvmcollege.com/hostel/",
+        "fetchedOn": "2026-09-25"
+      },
+      {
+        "url": "https://bvmcollege.com/our-facilities/special-features/",
+        "fetchedOn": "2026-09-25"
+      },
+      {
+        "url": "https://bvmcollege.com/placement-cell/about/",
+        "fetchedOn": "2026-09-25"
+      }
+    ]
+  },
+  "policies": {
+    "privacyPolicy": {
+      "summary": "College collects names, contact details, academic records and payment info for academic/administrative/communication purposes; does not share with third parties without explicit consent except as legally required; site uses cookies.",
+      "relevance": "Skill Compass consent text and data handling must not contradict this; college-level DPDP alignment still needs legal review (Q-004).",
+      "url": "https://bvmcollege.com/privacy-policy/"
+    },
+    "refundPolicy": {
+      "summary": "Refunds governed by internal college policy; admission and application fees are non-refundable.",
+      "url": "https://bvmcollege.com/refund-policy/"
+    },
+    "feePolicy": {
+      "summary": "Follows MG University fee regulations.",
+      "url": "https://bvmcollege.com/fee-policyfee/"
+    },
+    "sources": [
+      {
+        "url": "https://bvmcollege.com/privacy-policy/",
+        "fetchedOn": "2026-09-25"
+      }
+    ]
+  },
+  "websiteIssues": [
+    {
+      "issue": "'Download Prospectus' link points to the literal placeholder 'YOUR_MEDIA_URL/prospectus-2025.pdf' (broken)",
+      "foundOn": "site-wide",
+      "fetchedOn": "2026-09-25"
+    },
+    {
+      "issue": "Old programme URLs used in earlier docs now return the site's 404 page with HTTP 500 (e.g. /academics/ug/b-a-animation-and-graphic-design/, /b-sc-cyber-forensics/, /b-com-finance-and-taxation/)",
+      "fetchedOn": "2026-09-25"
+    },
+    {
+      "issue": "About page says '6 UG courses and 2 PG courses with 1000 students and 55 teaching staff' — stale vs. 9 UG + 1 integrated + 3 PG listed elsewhere",
+      "url": "https://bvmcollege.com/about-us/",
+      "fetchedOn": "2026-09-25"
+    },
+    {
+      "issue": "Programme pages mix 'BSc Clinical Nutrition' and 'B.Sc. (Honours) Clinical Nutrition'; many WordPress pages live under a stray '/b-sc-physics-model-1/' parent slug",
+      "fetchedOn": "2026-09-25"
+    },
+    {
+      "issue": "NAAC menu item is labelled/slugged 'nacc' and holds IIQA documents, which may be read as an accreditation claim",
+      "url": "https://bvmcollege.com/nacc/",
+      "fetchedOn": "2026-09-25"
+    }
+  ],
+  "unverified": [
+    "Whether each UG programme admits via MGU CAP, direct admission, or both",
+    "Fees for Honours year 4 and Integrated years 4–5",
+    "Official admissions WhatsApp number (candidate: +919846540157)",
+    "Fees: the owner-provided 2026 fee sheet is ₹10 lower per first semester than the website for every programme (e.g. BCA ₹27,705 vs ₹27,715). Owner decision 2026-09-26: show NO fees in the Skill Compass; link to the website instead.",
+    "Seats: handwritten seat counts on the owner fee sheet differ from the website and are unconfirmed. Owner decision 2026-09-26: show NO seat numbers in the Skill Compass.",
+    "Specialisations: handwritten notes on the owner fee sheet suggest updated specialisations (VisCom: Advertising, New Media; Animation & VFX: Animation Production, Visual Effects; BSW: Medical & Psychiatric, Multicultural; Cyber Forensics: OS Architecture, Network Security). Not recorded until confirmed in print.",
+    "B.Sc. (Honours) Statistics (Data Analytics): listed on the 2026 fee sheet with a blank fee table. Removed from programmes 2026-09-26 until approved and priced."
+  ],
+  "brand": {
+    "tagline": "Evidently Excellent",
+    "established": 1995,
+    "addressLine": "Cherpunkal PO, Kottayam-686584",
+    "colours": {
+      "primaryNavy": "#182F41",
+      "accentMaroon": "#92210F",
+      "background": "#FFFFFF",
+      "note": "Navy = top bar and main nav; maroon = news ticker text and the college chatbot header. The rest of the site stylesheet is Bootstrap defaults (#007BFF etc.), which are NOT brand colours. Logo ribbon is a mid blue: sample it from the logo file."
+    },
+    "typography": {
+      "cssFamilies": [
+        "Poppins",
+        "Roboto"
+      ],
+      "note": "Poppins appears in the theme CSS; confirm computed font on live headings before adopting."
+    },
+    "logo": {
+      "url": "https://bvmcollege.com/wp-content/themes/bvm/assets/images/logo.png",
+      "size": "423x128 PNG",
+      "description": "Round crest (Igniting the Light of Life) + 'Bishop Vayalil Memorial Holy Cross College' + blue ribbon 'Evidently Excellent' + address and ESTD 1995",
+      "usage": "Self-host a copy; never hotlink. Owner to confirm permitted uses (Q-013)."
+    },
+    "existingDigitalAssets": [
+      {
+        "name": "BVM Assistant (website chatbot)",
+        "vendor": "SimplyBoost (shown as 'Powered by SimplyBoost')",
+        "note": "Answers admissions questions on bvmcollege.com. Coordinate with it rather than duplicate (Q-014)."
+      }
+    ],
+    "verifiedByOwner": false,
+    "sources": [
+      {
+        "url": "https://bvmcollege.com/",
+        "fetchedOn": "2026-09-25"
+      }
+    ]
+  }
+}

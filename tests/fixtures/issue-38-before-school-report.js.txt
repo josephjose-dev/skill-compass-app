@@ -1,0 +1,103 @@
+/* Optional feedback. No contact details or promise of a follow-up. */
+(function () {
+  'use strict';
+  let reportId = null;
+  const escapeHtml = SchoolText.escapeHtml;
+  const select = (id, label, options) => `<label for="${id}">${escapeHtml(label)}</label><select id="${id}" name="${id}"><option value="">Choose an answer</option>${options.map(([value, text]) => `<option value="${escapeHtml(value)}">${escapeHtml(text)}</option>`).join('')}</select>`;
+  const originalTitle = document.title;
+  // The student result and admin reprint share this base copy and Course layout.
+  function base({ ranking, reportId = null }) {
+    const saving = reportId == null;
+    const status = saving
+      ? '<p id="saveStatus">Keep this screen open while your answers are saved.</p>' : '';
+    const courses = ranking.map((row, index) => {
+      const course = CATALOG.courses[row.id];
+      const score = row.pct == null ? '' : `<p>Match score: ${escapeHtml(row.pct)}%</p>`;
+      return `<article class="course-result"><h2>${index + 1}. ${escapeHtml(course.name)}</h2>` +
+        score + `<p>${escapeHtml(course.blurb || '')}</p></article>`;
+    }).join('');
+    return '<p>Your answers point to these courses. This is a starting point for exploring your choices.</p>' +
+      '<div class="report" role="status" aria-live="polite"><span>Your Report ID</span>' +
+      `<strong id="reportId">${escapeHtml(saving ? 'Saving your answers…' : reportId)}</strong>` +
+      status + '</div>' + courses;
+  }
+  function details(course) {
+    const links = CourseLinks(course, ReportData.exams);
+    const list = kind => links.filter(l => l.kind === kind).map(l => `<li><a href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(l.label)}</a><span class="full-url">${escapeHtml(l.url)}</span><small>Verified ${escapeHtml(l.verifiedOn)}</small></li>`).join('');
+    return `<h3>Entrance exams and admission</h3><p>${escapeHtml(course.entrance || 'Check the official admission pages for entry requirements.')}</p>${links.some(l => l.kind === 'exam') ? `<ul class="sourced-links">${list('exam')}</ul>` : ''}<h3>Colleges to explore</h3>${links.some(l => l.kind === 'college') ? `<ul class="sourced-links">${list('college')}</ul>` : '<p>No verified college links are available for this course yet.</p>'}`;
+  }
+  function mount({ ranking, ratings = {}, note, quotes = [], choiceQuestions = [], choiceAnswers = {} }) {
+    reportId = null;
+    document.querySelectorAll('.course-result').forEach((article, i) => {
+      const course = CATALOG.courses[ranking[i].id];
+      const liked = CATALOG.ACTIVITIES.filter(a => ratings[a.id] >= 2 && course.activityW[a.id] > 0).slice(0, 2);
+      const why = liked.length ? 'Your ratings for ' + liked.map(a => a.label).join(' and ') + ' helped this course match your answers.' : 'Your activity ratings and choice answers together pointed to this course.';
+      const quote = quotes.find(q => q.course_id === course.id)?.quote;
+      article.insertAdjacentHTML('beforeend', `<h3>Why it fits</h3><p>${escapeHtml(why)}</p>${quote ? `<p>Based on what you wrote: <q>${escapeHtml(quote)}</q></p>` : ''}${details(course)}`);
+    });
+    document.querySelector('.report').insertAdjacentHTML('beforeend', `<p id="reportDate">Date: ${escapeHtml(new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }))}</p>`);
+    document.querySelector('.course-result').insertAdjacentHTML('beforebegin', `<section id="counsellorNote" aria-labelledby="noteHeading"><h2 id="noteHeading">Your counsellor note</h2><p>${escapeHtml(note || NoteText(ranking, ratings, CATALOG, ReportData.template))}</p></section>`);
+    const answers = choiceQuestions.filter(q => q.options && choiceAnswers[q.id] != null).map(q => {
+      const labels = Scoring.choiceIds(choiceAnswers[q.id]).map(id => id === 'other' ? 'Other: your written answer' : q.options.find(o => o.id === id)?.text || id);
+      return `<dt>${escapeHtml(q.question || q.text)}</dt><dd><ul>${labels.map(text => `<li>${escapeHtml(text)}</li>`).join('')}</ul></dd>`;
+    }).join('');
+    if (answers) document.getElementById('quizMain').insertAdjacentHTML('beforeend', `<section id="choiceAnswers" aria-labelledby="choiceAnswersHeading"><h2 id="choiceAnswersHeading">Your choice answers</h2><dl>${answers}</dl></section>`);
+    document.getElementById('quizMain').insertAdjacentHTML('beforeend', `<section id="nextSteps" aria-labelledby="nextHeading"><h2 id="nextHeading">What to find out next</h2><ul><li>Compare what you would study in each course.</li><li>Check eligibility, entrance exams and application dates on the official pages.</li><li>Ask current students what an ordinary study week is like.</li><li>Talk through your choices with your teachers and family.</li></ul></section>`);
+    document.getElementById('quizMain').insertAdjacentHTML('beforeend', `<section id="feedbackCard" aria-labelledby="feedbackHeading"><h2 id="feedbackHeading">How was your result?</h2><p>Feedback is optional. You can skip it and save your report.</p><form id="feedbackForm" novalidate><p id="feedbackError" class="error" role="alert" tabindex="-1"></p>${select('felt_right', 'How right did your result feel?', [1,2,3,4,5].map(n => [n, n + (n === 1 ? ' — Not right' : n === 5 ? ' — Very right' : '')]))}${select('learned_new', 'Did you learn something new?', [['yes','Yes'],['no','No']])}${select('recommend', 'Would you recommend Skill Compass?', Array.from({ length: 11 }, (_, n) => [n, n + (n === 0 ? ' — Not at all likely' : n === 10 ? ' — Very likely' : '')]))}${select('wanted_course_id', 'Which course did you want?', [...CATALOG.COURSES.map(c => [c.id,c.name]), ['other','Other']])}<div id="otherCourse" hidden><label for="wanted_other">Other course</label><textarea id="wanted_other" name="wanted_other" rows="2" aria-describedby="otherCount"></textarea><p id="otherCount" class="counter">0 / 300 characters</p></div><label for="why">Why? (optional)</label><textarea id="why" name="why" rows="3" aria-describedby="whyCount"></textarea><p id="whyCount" class="counter">0 / 300 characters</p>${select('followup_interest', 'If you could keep chatting with an AI guide about your result and your doubts, for example about courses, entrance exams or what to ask your parents, would you use it?', [['yes','Yes'],['maybe','Maybe'],['no','No']])}<p>This isn't available yet. Your answer helps us decide whether to build it.</p><button id="sendFeedback" type="submit" disabled>Send feedback</button></form><p id="feedbackStatus" role="status"></p><button type="button" class="secondary" id="skipFeedback">Skip feedback</button></section><div class="report-actions"><button id="printReport" type="button" disabled>Save / print my report</button><p id="printHelp">Your report will be ready to print once your answers are saved.</p></div>`);
+    const form = document.getElementById('feedbackForm');
+    document.getElementById('wanted_course_id').onchange = event => {
+      document.getElementById('otherCourse').hidden = event.target.value !== 'other';
+    };
+    for (const [id, count] of [['wanted_other', 'otherCount'], ['why', 'whyCount']]) {
+      document.getElementById(id).oninput = event => {
+        event.target.value = Array.from(event.target.value).slice(0, 300).join('');
+        document.getElementById(count).textContent = `${Array.from(event.target.value).length} / 300 characters`;
+      };
+    }
+    document.getElementById('skipFeedback').onclick = () => {
+      form.hidden = true;
+      document.getElementById('feedbackStatus').textContent = 'Feedback skipped. You can save your report.';
+      document.getElementById('skipFeedback').hidden = true;
+      document.getElementById('printReport').focus();
+    };
+    form.onsubmit = async event => {
+      event.preventDefault();
+      if (!reportId) return;
+      const data = new FormData(form), error = document.getElementById('feedbackError');
+      const missing = ['felt_right', 'learned_new', 'recommend'].filter(id => !data.get(id));
+      error.textContent = '';
+      for (const id of ['felt_right', 'learned_new', 'recommend']) document.getElementById(id).removeAttribute('aria-invalid');
+      if (missing.length) {
+        error.textContent = 'To send feedback, choose answers for the first three questions. You can also skip feedback.';
+        missing.forEach(id => document.getElementById(id).setAttribute('aria-invalid', 'true'));
+        error.focus(); return;
+      }
+      const send = document.getElementById('sendFeedback'), status = document.getElementById('feedbackStatus');
+      send.disabled = true; status.textContent = 'Sending feedback…';
+      const body = { report_id: reportId, felt_right: Number(data.get('felt_right')), learned_new: data.get('learned_new') === 'yes', recommend: Number(data.get('recommend')), wanted_course_id: data.get('wanted_course_id'), wanted_other: data.get('wanted_course_id') === 'other' ? data.get('wanted_other') : '', why: data.get('why'), ...(data.get('followup_interest') ? { followup_interest: data.get('followup_interest') } : {}) };
+      try {
+        const response = await fetch('/.netlify/functions/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(10000) });
+        if (!response.ok || (await response.json()).ok !== true) throw new Error('Feedback unavailable');
+        status.textContent = 'Thank you for your feedback.';
+        form.hidden = true; document.getElementById('skipFeedback').hidden = true;
+      } catch {
+        status.textContent = 'Feedback could not be sent. Try again, or skip feedback and save your report.';
+        send.disabled = false;
+      }
+    };
+  }
+  function saved(id) {
+    if (!/^[0-9]{4}-[1-9][0-9]{2}$/.test(id)) return;
+    reportId = id;
+    document.getElementById('printReport').disabled = false;
+    document.getElementById('printHelp').textContent = 'Use your browser to print or save as PDF. Your Report ID will be in the file name.';
+    document.getElementById('printReport').onclick = () => {
+      document.title = `SkillCompass-${reportId}`;
+      window.print();
+    };
+    document.getElementById('sendFeedback').disabled = false;
+  }
+  window.addEventListener('beforeprint', () => { if (reportId) document.title = `SkillCompass-${reportId}`; });
+  window.addEventListener('afterprint', () => { document.title = originalTitle; });
+  window.SchoolReport = { base, title: 'Courses to explore', mount, saved };
+}());

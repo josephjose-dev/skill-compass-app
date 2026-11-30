@@ -1,0 +1,23 @@
+/* Same-origin plans contract, shared by the browser and submit. Never scoring input. */
+(function (root, factory) {
+  const contract = factory();
+  if (typeof module === 'object' && module.exports) module.exports = contract;
+  else root.SchoolPlans = contract;
+}(typeof globalThis !== 'undefined' ? globalThis : this, function () {
+  'use strict';
+  const options = {
+    years: [['3', '3 years'], ['4', '4 years'], ['5plus', '5 years or more'], ['not_sure', 'Not sure yet']],
+    where: [['near_home', 'Near my home'], ['kerala', 'Anywhere in Kerala'], ['outside_ok', 'Outside Kerala too']],
+    district: [['alappuzha', 'Alappuzha'], ['ernakulam', 'Ernakulam'], ['idukki', 'Idukki'],
+      ['kannur', 'Kannur'], ['kasaragod', 'Kasaragod'], ['kollam', 'Kollam'], ['kottayam', 'Kottayam'],
+      ['kozhikode', 'Kozhikode'], ['malappuram', 'Malappuram'], ['palakkad', 'Palakkad'],
+      ['pathanamthitta', 'Pathanamthitta'], ['thiruvananthapuram', 'Thiruvananthapuram'],
+      ['thrissur', 'Thrissur'], ['wayanad', 'Wayanad'], ['outside_kerala', 'Outside Kerala'], ['prefer_not', 'Prefer not to say']]
+  };
+  function valid(value) {
+    return value !== null && typeof value === 'object' && !Array.isArray(value) &&
+      Object.keys(value).length === 3 && Object.keys(value).every(key => Object.hasOwn(options, key)) &&
+      Object.entries(options).every(([key, choices]) => Object.hasOwn(value, key) && choices.some(([id]) => id === value[key]));
+  }
+  return { options, valid };
+}));

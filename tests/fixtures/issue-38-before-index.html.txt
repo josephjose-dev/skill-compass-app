@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Skill Compass — BVM Holy Cross College</title>
+<link rel="icon" type="image/png" href="assets/brand/bvm-logo.png">
+<meta name="description" content="Discover your ideal undergraduate degree, top colleges in India &amp; Kerala, and example careers. An educational service by BVM Holy Cross College.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="school-quiz.css">
+<link rel="stylesheet" href="school-inputs.css">
+</head>
+<body class="school-quiz">
+<a class="skip-link" href="#quizMain">Skip to content</a>
+<header class="school-header"><div class="wrap"><div class="school-identity"><img src="assets/brand/bvm-logo.png" alt="BVM Holy Cross College" width="118" height="36"><span class="school-brand">Skill Compass</span></div><span class="school-tagline">Find a course that fits you</span></div></header>
+<main id="quizMain" class="wrap" tabindex="-1" aria-busy="true"><p>Checking your school's link…</p></main>
+<footer><div class="wrap">Built by BVM Holy Cross College</div></footer>
+<script src="catalog.js"></script>
+<script src="scoring.js"></script>
+<script>var APP_VERSION = (typeof CATALOG !== "undefined" && CATALOG.version) ? CATALOG.version : "2026-10-09.1";</script>
+<script src="school-contract.js"></script>
+<script src="course-links.js"></script>
+<script src="report-data.js"></script>
+<script src="note-text.js"></script>
+<script src="school-text.js"></script>
+<script src="school-report.js"></script>
+<script src="school-plans.js"></script>
+<script src="school-plan-screen.js"></script>
+<script src="school-written.js"></script>
+<script src="school-section.js"></script>
+<script src="school-personalised.js"></script>
+<script src="ai-mode.js"></script>
+<script src="ai-mode-config.js"></script>
+<script src="school-quiz.js"></script>
+</body>
+</html>

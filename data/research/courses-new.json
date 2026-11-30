@@ -1,0 +1,732 @@
+[
+  {
+    "id": "bvsc-ah",
+    "abbr": "Veterinary Science",
+    "name": "Bachelor of Veterinary Science and Animal Husbandry (BVSc & AH)",
+    "field": "health",
+    "eligibleGroups": [
+      "bio_math",
+      "bio"
+    ],
+    "eligibilitySource": "https://www.kvasu.ac.in/bvscah",
+    "eligibilityVerifiedOn": "2026-10-10",
+    "blurb": "Study veterinary science and animal husbandry.",
+    "colleges": [
+      "College of Veterinary and Animal Sciences, Mannuthy",
+      "College of Veterinary and Animal Sciences, Pookode",
+      "Madras Veterinary College, Chennai"
+    ],
+    "collegeLinks": [
+      {
+        "name": "College of Veterinary and Animal Sciences, Mannuthy",
+        "url": "https://www.kvasu.ac.in/bvscah",
+        "source": "https://www.kvasu.ac.in/bvscah",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      },
+      {
+        "name": "College of Veterinary and Animal Sciences, Pookode",
+        "url": "https://www.kvasu.ac.in/bvscah",
+        "source": "https://www.kvasu.ac.in/bvscah",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      },
+      {
+        "name": "Madras Veterinary College, Chennai",
+        "url": "https://adm.tanuvas.ac.in/menudoc/New%20Doc/TANUVAS%20UG%20Prospectus%2022.05.2026.pdf",
+        "source": "https://adm.tanuvas.ac.in/menudoc/New%20Doc/TANUVAS%20UG%20Prospectus%2022.05.2026.pdf",
+        "verifiedOn": "2026-10-10",
+        "state": "Tamil Nadu"
+      }
+    ],
+    "entrance": "Kerala admission uses NEET-UG merit through CEE/VCI; Tamil Nadu quota procedures differ.",
+    "careers": null,
+    "studyCore": null,
+    "workDay": null,
+    "profileSource": "https://www.kvasu.ac.in/bvscah",
+    "profileVerifiedOn": "2026-10-10",
+    "admission": {
+      "type": "allotment",
+      "examIds": [
+        "neet-ug",
+        "kerala-veterinary-route"
+      ],
+      "summary": "Kerala admission uses NEET-UG merit through CEE/VCI; Tamil Nadu quota procedures differ.",
+      "source": "https://www.kvasu.ac.in/bvscah"
+    },
+    "demand": {
+      "claim": "the acute shortage of veterinary professionals across the country",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2124587",
+      "publisher": "Ministry of Fisheries, Animal Husbandry and Dairying, Government of India",
+      "year": 2025
+    },
+    "sources": [
+      {
+        "url": "https://www.kvasu.ac.in/bvscah",
+        "fetchedOn": "2026-10-10",
+        "supports": "degree/programme identity and non-null profile facts; field is an editorial category"
+      },
+      {
+        "url": "https://adm.tanuvas.ac.in/menudoc/New%20Doc/TANUVAS%20UG%20Prospectus%2022.05.2026.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "college programme listing, eligibility/admission or demand as identified in notes"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "KVASU programme table confirms both Kerala colleges and 50% aggregate in English/PCB, with other KEAM criteria. The KVASU page is undated; no current-cycle age/fee is inferred. TANUVAS 2026-27 prospectus PDF page 9 confirms the Chennai college; Tamil Nadu state-quota selection is not represented as uniformly NEET-based. Unverified: careers, workDay, studyCore. Those profile details were not established by the inspected sources; null is intentional. Course availability does not establish current open seats, accreditation status, placements or a guaranteed job. Group labels are preliminary filters, never a substitute for institution subject/mark rules. Demand: the Ministry reports a nationwide veterinary-professional shortage; this is not a quantified vacancy count or guaranteed employment for graduates."
+  },
+  {
+    "id": "bsc-mlt",
+    "abbr": "Medical Laboratory Technology",
+    "name": "B.Sc Medical Laboratory Technology",
+    "field": "health",
+    "eligibleGroups": null,
+    "eligibilitySource": null,
+    "eligibilityVerifiedOn": null,
+    "blurb": "An undergraduate medical laboratory technology programme.",
+    "colleges": [
+      "Dr. Somervell Memorial CSI Medical College, Karakonam",
+      "Westfort College of Allied Health Sciences",
+      "Lisie College of Allied Health Sciences, Ernakulam"
+    ],
+    "collegeLinks": [
+      {
+        "name": "Dr. Somervell Memorial CSI Medical College, Karakonam",
+        "url": "http://www.smcsimch.ac.in/karkonammc/Para-Medical.php",
+        "source": "http://www.smcsimch.ac.in/karkonammc/Para-Medical.php",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      },
+      {
+        "name": "Westfort College of Allied Health Sciences",
+        "url": "https://lbscentre.in/nursingparam2026/",
+        "source": "https://lbscentre.in/nursingparam2026/",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      },
+      {
+        "name": "Lisie College of Allied Health Sciences, Ernakulam",
+        "url": "https://lbscentre.in/nursingparam2026/",
+        "source": "https://lbscentre.in/nursingparam2026/",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      }
+    ],
+    "entrance": "LBS Kerala nursing/allied-health degree allotment; verify programme and quota eligibility.",
+    "careers": null,
+    "studyCore": null,
+    "workDay": null,
+    "profileSource": "http://www.smcsimch.ac.in/karkonammc/Para-Medical.php",
+    "profileVerifiedOn": "2026-10-10",
+    "admission": {
+      "type": "allotment",
+      "examIds": [
+        "lbs-nursing-paramedical"
+      ],
+      "summary": "LBS Kerala nursing/allied-health degree allotment; verify programme and quota eligibility.",
+      "source": "https://lbscentre.in/nursingparam2026/"
+    },
+    "demand": {
+      "claim": "rising demand for allied health professionals",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2236913&lang=1&reg=3",
+      "publisher": "Ministry of Health and Family Welfare, Government of India",
+      "year": 2026
+    },
+    "sources": [
+      {
+        "url": "http://www.smcsimch.ac.in/karkonammc/Para-Medical.php",
+        "fetchedOn": "2026-10-10",
+        "supports": "degree/programme identity and non-null profile facts; field is an editorial category"
+      },
+      {
+        "url": "https://lbscentre.in/nursingparam2026/",
+        "fetchedOn": "2026-10-10",
+        "supports": "college programme listing, eligibility/admission or demand as identified in notes"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Somervell official para-medical page lists B.Sc MLT. The LBS 2026 notice dated 7 October names Westfort and Lisie B.Sc MLT in sixth allotment. No institute-independent PCB/mark rule was established. Unverified: careers, workDay, eligibleGroups, eligibilitySource, eligibilityVerifiedOn, studyCore. Those profile details were not established by the inspected sources; null is intentional. Course availability does not establish current open seats, accreditation status, placements or a guaranteed job. Group labels are preliminary filters, never a substitute for institution subject/mark rules. Demand: the dated Health Ministry release describes rising allied-health demand and explicitly includes Medical Laboratory Sciences among priority disciplines; its workforce initiative includes multiple qualification levels, not just this degree."
+  },
+  {
+    "id": "bsc-radiology-imaging",
+    "abbr": "Medical Imaging",
+    "name": "B.Sc Medical Radiological Technology / B.MRIT",
+    "field": "health",
+    "eligibleGroups": null,
+    "eligibilitySource": null,
+    "eligibilityVerifiedOn": null,
+    "blurb": "Train in medical radiology and imaging technology.",
+    "colleges": [
+      "Malabar Cancer Centre, Thalassery",
+      "Baby Memorial College of Allied Medical Sciences, Kozhikode",
+      "Amrita Vishwa Vidyapeetham, Kochi"
+    ],
+    "collegeLinks": [
+      {
+        "name": "Malabar Cancer Centre, Thalassery",
+        "url": "https://mcc.kerala.gov.in/courses/b-sc-medical-radiology-technology",
+        "source": "https://mcc.kerala.gov.in/courses/b-sc-medical-radiology-technology",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      },
+      {
+        "name": "Baby Memorial College of Allied Medical Sciences, Kozhikode",
+        "url": "https://bmhacademy.org/courses-and-programmes/college-of-allied-medical-services/",
+        "source": "https://bmhacademy.org/courses-and-programmes/college-of-allied-medical-services/",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      },
+      {
+        "name": "Amrita Vishwa Vidyapeetham, Kochi",
+        "url": "https://www.amrita.edu/admissions/kochi/",
+        "source": "https://www.amrita.edu/admissions/kochi/",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      }
+    ],
+    "entrance": "Kerala LBS lists B.Sc MRT allotment; Amrita lists its own B.MRIT admission route.",
+    "careers": null,
+    "studyCore": "The Malabar Cancer Centre programme includes laboratory work, clinical postings and practical training.",
+    "workDay": null,
+    "profileSource": "https://mcc.kerala.gov.in/courses/b-sc-medical-radiology-technology",
+    "profileVerifiedOn": "2026-10-10",
+    "admission": {
+      "type": "mixed",
+      "examIds": [
+        "lbs-nursing-paramedical"
+      ],
+      "summary": "Kerala LBS lists B.Sc MRT allotment; Amrita lists its own B.MRIT admission route.",
+      "source": "https://lbscentre.kerala.gov.in/articles/view/Centralized-Allotments/2"
+    },
+    "demand": {
+      "claim": "imaging, physiotherapy, emergency care and anaesthesia technology are witnessing growing demand",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2236913&lang=1&reg=3",
+      "publisher": "Ministry of Health and Family Welfare, Government of India",
+      "year": 2026
+    },
+    "sources": [
+      {
+        "url": "https://mcc.kerala.gov.in/courses/b-sc-medical-radiology-technology",
+        "fetchedOn": "2026-10-10",
+        "supports": "degree/programme identity and non-null profile facts; field is an editorial category"
+      },
+      {
+        "url": "https://bmhacademy.org/courses-and-programmes/college-of-allied-medical-services/",
+        "fetchedOn": "2026-10-10",
+        "supports": "college programme listing, eligibility/admission or demand as identified in notes"
+      },
+      {
+        "url": "https://www.amrita.edu/admissions/kochi/",
+        "fetchedOn": "2026-10-10",
+        "supports": "college programme listing, eligibility/admission or demand as identified in notes"
+      },
+      {
+        "url": "https://lbscentre.kerala.gov.in/articles/view/Centralized-Allotments/2",
+        "fetchedOn": "2026-10-10",
+        "supports": "college programme listing, eligibility/admission or demand as identified in notes"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "MCC and Baby Memorial list B.Sc MRT; Amrita Kochi lists Bachelor of Medical Radiology and Imaging Technology. Award variants are explicitly grouped, not claimed identical. MCC describes four years. Somervell DRT is a diploma and was excluded. Amrita entrance name/current-cycle criteria were not established. Unverified: careers, workDay, eligibleGroups, eligibilitySource, eligibilityVerifiedOn. Those profile details were not established by the inspected sources; null is intentional. Course availability does not establish current open seats, accreditation status, placements or a guaranteed job. Group labels are preliminary filters, never a substitute for institution subject/mark rules. Demand: the dated Health Ministry release describes growth in imaging and explicitly includes Radiology and Imaging Technology among priority disciplines; it does not forecast degree-specific placements."
+  },
+  {
+    "id": "bsc-data-science",
+    "abbr": "Data Science",
+    "name": "B.Sc / B.Sc (Hons.) Data Science",
+    "field": "tech",
+    "eligibleGroups": null,
+    "eligibilitySource": null,
+    "eligibilityVerifiedOn": null,
+    "blurb": "Study data analysis and computational methods.",
+    "colleges": [
+      "Loyola College of Social Sciences, Thiruvananthapuram",
+      "Central University of Kerala",
+      "K.R. Mangalam University, Gurugram"
+    ],
+    "collegeLinks": [
+      {
+        "name": "Loyola College of Social Sciences, Thiruvananthapuram",
+        "url": "https://admissions.loyolacollegekerala.edu.in/academics/departments/data-science",
+        "source": "https://admissions.loyolacollegekerala.edu.in/academics/departments/data-science",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      },
+      {
+        "name": "Central University of Kerala",
+        "url": "https://cukerala.ac.in/Admissions_hi/Admissions_CUK_UG_2026_27_hi",
+        "source": "https://cukerala.ac.in/Admissions_hi/Admissions_CUK_UG_2026_27_hi",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      },
+      {
+        "name": "K.R. Mangalam University, Gurugram",
+        "url": "https://krmangalam.edu.in/programs/bsc-hons-data-science",
+        "source": "https://krmangalam.edu.in/programs/bsc-hons-data-science",
+        "verifiedOn": "2026-10-10",
+        "state": "Haryana"
+      }
+    ],
+    "entrance": "CUK lists UG admissions; K.R. Mangalam names an entrance/interview; routes vary by university.",
+    "careers": null,
+    "studyCore": "Loyola describes data analysis, machine learning, artificial intelligence and big-data technologies.",
+    "workDay": null,
+    "profileSource": "https://admissions.loyolacollegekerala.edu.in/academics/departments/data-science",
+    "profileVerifiedOn": "2026-10-10",
+    "admission": {
+      "type": "mixed",
+      "examIds": [
+        "cuet-ug"
+      ],
+      "summary": "CUK lists UG admissions; K.R. Mangalam names an entrance/interview; routes vary by university.",
+      "source": "https://cukerala.ac.in/Admissions_hi/Admissions_CUK_UG_2026_27_hi"
+    },
+    "demand": {
+      "claim": "fastest growing jobs list are roles such as Big Data Specialist",
+      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/2-jobs-outlook/",
+      "publisher": "World Economic Forum",
+      "year": 2025
+    },
+    "sources": [
+      {
+        "url": "https://admissions.loyolacollegekerala.edu.in/academics/departments/data-science",
+        "fetchedOn": "2026-10-10",
+        "supports": "degree/programme identity and non-null profile facts; field is an editorial category"
+      },
+      {
+        "url": "https://cukerala.ac.in/Admissions_hi/Admissions_CUK_UG_2026_27_hi",
+        "fetchedOn": "2026-10-10",
+        "supports": "college programme listing, eligibility/admission or demand as identified in notes"
+      },
+      {
+        "url": "https://krmangalam.edu.in/programs/bsc-hons-data-science",
+        "fetchedOn": "2026-10-10",
+        "supports": "college programme listing, eligibility/admission or demand as identified in notes"
+      },
+      {
+        "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/2-jobs-outlook/",
+        "fetchedOn": "2026-10-10",
+        "supports": "college programme listing, eligibility/admission or demand as identified in notes"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "CUK 2026-27 title is B.Sc (Hons.) Data Science and AI, explicitly an adjacent award variant. Loyola lists B.Sc Data Science. This research theme was requested despite existing aiml; architect must resolve any catalogue overlap. St Thomas Pala prospectus was skipped after robots 403; its eligibility was not used. Course-wide subject eligibility and Loyola selection route remain unverified. WEF is a global employer forecast through 2030, not Indian vacancies or a degree placement statistic. Unverified: careers, workDay, eligibleGroups, eligibilitySource, eligibilityVerifiedOn. Those profile details were not established by the inspected sources; null is intentional. Course availability does not establish current open seats, accreditation status, placements or a guaranteed job. Group labels are preliminary filters, never a substitute for institution subject/mark rules."
+  },
+  {
+    "id": "food-technology",
+    "abbr": "Food Technology",
+    "name": "B.Sc Food Technology and Quality Assurance",
+    "field": "science",
+    "eligibleGroups": [
+      "bio_math",
+      "bio",
+      "math"
+    ],
+    "eligibilitySource": "https://cap.mgu.ac.in/ugcap/docs/UG_Prospectus.pdf",
+    "eligibilityVerifiedOn": "2026-10-10",
+    "blurb": "Study food technology and quality assurance.",
+    "colleges": [
+      "College of Indigenous Food Technology, Konni",
+      "Mar Athanasios College for Advanced Studies, Thiruvalla",
+      "MES Kalladi College, Mannarkkad"
+    ],
+    "collegeLinks": [
+      {
+        "name": "College of Indigenous Food Technology, Konni",
+        "url": "https://cap.mgu.ac.in/ugcap/docs/UG_Prospectus.pdf",
+        "source": "https://cap.mgu.ac.in/ugcap/docs/UG_Prospectus.pdf",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      },
+      {
+        "name": "Mar Athanasios College for Advanced Studies, Thiruvalla",
+        "url": "https://cap.mgu.ac.in/ugcap/docs/UG_Prospectus.pdf",
+        "source": "https://cap.mgu.ac.in/ugcap/docs/UG_Prospectus.pdf",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      },
+      {
+        "name": "MES Kalladi College, Mannarkkad",
+        "url": "https://meskc.ac.in/programme-detail/food-technology/pgm19",
+        "source": "https://meskc.ac.in/programme-detail/food-technology/pgm19",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      }
+    ],
+    "entrance": "MGU CAP for its affiliated B.Sc programmes; autonomous/university routes can differ.",
+    "careers": null,
+    "studyCore": null,
+    "workDay": null,
+    "profileSource": "https://cap.mgu.ac.in/ugcap/docs/UG_Prospectus.pdf",
+    "profileVerifiedOn": "2026-10-10",
+    "admission": {
+      "type": "allotment",
+      "examIds": [
+        "mgu-cap"
+      ],
+      "summary": "MGU CAP for its affiliated B.Sc programmes; autonomous/university routes can differ.",
+      "source": "https://cap.mgu.ac.in/ugcap/docs/UG_Prospectus.pdf"
+    },
+    "demand": {
+      "claim": "Developing human resources to meet the growing requirement of managers, entrepreneurs and skilled workers in the food processing sector.",
+      "url": "https://www.mofpi.gov.in/sites/default/files/mofpi_annual_report_2024-25_english_21.08.2025.pdf",
+      "publisher": "Ministry of Food Processing Industries, Government of India",
+      "year": 2025
+    },
+    "sources": [
+      {
+        "url": "https://cap.mgu.ac.in/ugcap/docs/UG_Prospectus.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "degree/programme identity and non-null profile facts; field is an editorial category"
+      },
+      {
+        "url": "https://meskc.ac.in/programme-detail/food-technology/pgm19",
+        "fetchedOn": "2026-10-10",
+        "supports": "college programme listing, eligibility/admission or demand as identified in notes"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "high",
+    "notes": "MGU 2026 prospectus PDF pages 21, 82 and 108 verifies science-subject combinations and the Konni/Thiruvalla degrees. MES Kalladi official page lists B.Sc Food Technology Honours, an award variant; do not assert all three colleges participate in MGU CAP. MGU science combinations do not override the separate Science-and-Mathematics rule at MES Kalladi. B.Tech Food Technology was not silently substituted for this B.Sc. Unverified: careers, workDay, studyCore. Those profile details were not established by the inspected sources; null is intentional. Course availability does not establish current open seats, accreditation status, placements or a guaranteed job. Group labels are preliminary filters, never a substitute for institution subject/mark rules. Demand: MoFPI identifies growing workforce requirements in food processing; this sector-level objective does not establish placements for any particular B.Sc. or B.Tech. programme."
+  },
+  {
+    "id": "electronics-vlsi",
+    "abbr": "VLSI Electronics",
+    "name": "B.Tech Electronics Engineering (VLSI Design and Technology)",
+    "field": "tech",
+    "eligibleGroups": null,
+    "eligibilitySource": null,
+    "eligibilityVerifiedOn": null,
+    "blurb": "Study semiconductor design and electronics.",
+    "colleges": [
+      "Saintgits College of Engineering, Kottayam",
+      "Sreepathy Institute of Management and Technology",
+      "Model Engineering College, Kochi"
+    ],
+    "collegeLinks": [
+      {
+        "name": "Saintgits College of Engineering, Kottayam",
+        "url": "https://saintgits.org/saintgits-college-of-engineering/b-tech-vlsi-design/",
+        "source": "https://saintgits.org/saintgits-college-of-engineering/b-tech-vlsi-design/",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      },
+      {
+        "name": "Sreepathy Institute of Management and Technology",
+        "url": "https://simat.ac.in/vlsi/",
+        "source": "https://simat.ac.in/vlsi/",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      },
+      {
+        "name": "Model Engineering College, Kochi",
+        "url": "https://www.mec.ac.in/admissions",
+        "source": "https://www.mec.ac.in/admissions",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      }
+    ],
+    "entrance": "Check CEE/college engineering admission notices for the KEAM route and individual quotas.",
+    "careers": null,
+    "studyCore": "Saintgits describes chip design, embedded systems, digital electronics and fabrication processes.",
+    "workDay": null,
+    "profileSource": "https://saintgits.org/saintgits-college-of-engineering/b-tech-vlsi-design/",
+    "profileVerifiedOn": "2026-10-10",
+    "admission": {
+      "type": "allotment",
+      "examIds": [
+        "keam"
+      ],
+      "summary": "Check CEE/college engineering admission notices for the KEAM route and individual quotas.",
+      "source": "https://cee.kerala.gov.in/"
+    },
+    "demand": {
+      "claim": "Developing 85,000 skilled manpower in semiconductor design sector & providing EDA tools to design semiconductor chips",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2148393&lang=2&reg=48",
+      "publisher": "Ministry of Electronics and Information Technology, Government of India",
+      "year": 2025
+    },
+    "sources": [
+      {
+        "url": "https://saintgits.org/saintgits-college-of-engineering/b-tech-vlsi-design/",
+        "fetchedOn": "2026-10-10",
+        "supports": "degree/programme identity and non-null profile facts; field is an editorial category"
+      },
+      {
+        "url": "https://simat.ac.in/vlsi/",
+        "fetchedOn": "2026-10-10",
+        "supports": "college programme listing, eligibility/admission or demand as identified in notes"
+      },
+      {
+        "url": "https://www.mec.ac.in/admissions",
+        "fetchedOn": "2026-10-10",
+        "supports": "college programme listing, eligibility/admission or demand as identified in notes"
+      },
+      {
+        "url": "https://cee.kerala.gov.in/",
+        "fetchedOn": "2026-10-10",
+        "supports": "college programme listing, eligibility/admission or demand as identified in notes"
+      },
+      {
+        "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2148393&lang=2&reg=48",
+        "fetchedOn": "2026-10-10",
+        "supports": "college programme listing, eligibility/admission or demand as identified in notes"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Exact VLSI undergraduate titles verified on the three official college pages. Generic ECE and M.Tech VLSI listings were excluded. Detailed current admission subject/mark and quota rules were not verified. The demand quotation is a government training target, not a vacancy count or placement guarantee. Unverified: careers, workDay, eligibleGroups, eligibilitySource, eligibilityVerifiedOn. Those profile details were not established by the inspected sources; null is intentional. Course availability does not establish current open seats, accreditation status, placements or a guaranteed job. Group labels are preliminary filters, never a substitute for institution subject/mark rules."
+  },
+  {
+    "id": "chartered-accountancy",
+    "abbr": "CA",
+    "name": "Chartered Accountancy",
+    "field": "business",
+    "eligibleGroups": null,
+    "eligibilitySource": null,
+    "eligibilityVerifiedOn": null,
+    "blurb": "A professional qualification administered by ICAI.",
+    "colleges": [],
+    "collegeLinks": [],
+    "entrance": "Register with the professional institute; entry examination and later qualification stages are separate.",
+    "careers": null,
+    "studyCore": null,
+    "workDay": null,
+    "profileSource": "https://icai-call-sahayata.icai.org/assets/pdf/FAQs_on_CA_Course.pdf",
+    "profileVerifiedOn": "2026-10-10",
+    "admission": {
+      "type": "registration",
+      "examIds": [
+        "ca-foundation"
+      ],
+      "summary": "Register with the professional institute; entry examination and later qualification stages are separate.",
+      "source": "https://www.icai.org/post/exam-sep-nov-2026"
+    },
+    "demand": {
+      "claim": "2480 Number of jobs offered by the participating organizations",
+      "url": "https://icaiplacements.icai.org/api/v1.0/GetAllImages?filename=campus_639086372834793689.pdf&type=documentuploads",
+      "publisher": "The Institute of Chartered Accountants of India",
+      "year": 2026
+    },
+    "sources": [
+      {
+        "url": "https://icai-call-sahayata.icai.org/assets/pdf/FAQs_on_CA_Course.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "degree/programme identity and non-null profile facts; field is an editorial category"
+      },
+      {
+        "url": "https://www.icai.org/post/exam-sep-nov-2026",
+        "fetchedOn": "2026-10-10",
+        "supports": "college programme listing, eligibility/admission or demand as identified in notes"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "College coverage exception: this is a statutory professional qualification, not a university degree with three admitting colleges. Private coaching centres are not represented as awarding institutions. Foundation/CSEET is an entry stage, not the completed qualification. Current exemptions, registration cut-offs and training conditions must be checked with the institute. CA FAQ downloaded and read locally. Unverified: careers, workDay, eligibleGroups, eligibilitySource, eligibilityVerifiedOn, studyCore. Those profile details were not established by the inspected sources; null is intentional. Course availability does not establish current open seats, accreditation status, placements or a guaranteed job. Group labels are preliminary filters, never a substitute for institution subject/mark rules. Demand: the ICAI April-May 2026 brochure reports 2,480 job offers in its December 2025-January 2026 campus programme for newly qualified CAs. The claim collapses table-cell whitespace, retaining the number-before-label order. These are historical programme offers, not current open vacancies, a growth-rate claim or a placement guarantee."
+  },
+  {
+    "id": "itep-bed",
+    "abbr": "Integrated Teacher Education",
+    "name": "Four-year ITEP B.Sc B.Ed",
+    "field": "social",
+    "eligibleGroups": [
+      "bio_math",
+      "bio",
+      "math"
+    ],
+    "eligibilitySource": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__7074fe45-95c1-44bd-a009-a5a9a758e4c9_.pdf",
+    "eligibilityVerifiedOn": "2026-10-10",
+    "blurb": "Combine a science major with teacher education.",
+    "colleges": [
+      "National Institute of Technology Calicut"
+    ],
+    "collegeLinks": [
+      {
+        "name": "National Institute of Technology Calicut",
+        "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__7074fe45-95c1-44bd-a009-a5a9a758e4c9_.pdf",
+        "source": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__7074fe45-95c1-44bd-a009-a5a9a758e4c9_.pdf",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      }
+    ],
+    "entrance": "NCET score plus a separate NIT Calicut application and institute eligibility checks.",
+    "careers": null,
+    "studyCore": "NIT Calicut lists Mathematics, Physics and Chemistry majors.",
+    "workDay": null,
+    "profileSource": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__7074fe45-95c1-44bd-a009-a5a9a758e4c9_.pdf",
+    "profileVerifiedOn": "2026-10-10",
+    "admission": {
+      "type": "entrance",
+      "examIds": [
+        "ncet-itep"
+      ],
+      "summary": "NCET score plus a separate NIT Calicut application and institute eligibility checks.",
+      "source": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__7074fe45-95c1-44bd-a009-a5a9a758e4c9_.pdf"
+    },
+    "demand": {
+      "claim": "Teachers are also predicted to be among the biggest job creators",
+      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/2-jobs-outlook/",
+      "publisher": "World Economic Forum",
+      "year": 2025
+    },
+    "sources": [
+      {
+        "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__7074fe45-95c1-44bd-a009-a5a9a758e4c9_.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "degree/programme identity and non-null profile facts; field is an editorial category"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "high",
+    "notes": "College coverage exception: NIT Calicut current 2026-27 ITEP verified; other retrieved RIE pages were historical, personal-profile pages or failed searches, so no two-year B.Ed or unverified current ITEP was substituted. PDF pages 4-6 specify first XII appearance 2024/25/26, 50% aggregate, matching major subject at XII and NCET, and age limits/relaxations. Science group filter remains major-specific. Unverified: careers, workDay. Those profile details were not established by the inspected sources; null is intentional. Course availability does not establish current open seats, accreditation status, placements or a guaranteed job. Group labels are preliminary filters, never a substitute for institution subject/mark rules. Demand: WEF Future of Jobs 2025 forecasts global growth in education roles, explicitly including Secondary Education Teachers. The quote starts at the final word of that role title. It supports a school-teaching pathway, not India-specific vacancies, a guarantee that ITEP is required for every post, or a placement forecast for NIT Calicut."
+  },
+  {
+    "id": "logistics-supply-chain",
+    "abbr": "Logistics",
+    "name": "BBA Logistics / BBA Logistics specialisation",
+    "field": "business",
+    "eligibleGroups": null,
+    "eligibilitySource": null,
+    "eligibilityVerifiedOn": null,
+    "blurb": "Study logistics and supply-chain operations.",
+    "colleges": [
+      "Christian College, Chengannur",
+      "College of Applied Science, Karthikapally",
+      "MICAS, Mavelikkara"
+    ],
+    "collegeLinks": [
+      {
+        "name": "Christian College, Chengannur",
+        "url": "https://www.christiancollege.ac.in/business-administration/",
+        "source": "https://www.christiancollege.ac.in/business-administration/",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      },
+      {
+        "name": "College of Applied Science, Karthikapally",
+        "url": "https://caskarthikapally.ihrd.ac.in/coursedetails/bba",
+        "source": "https://caskarthikapally.ihrd.ac.in/coursedetails/bba",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      },
+      {
+        "name": "MICAS, Mavelikkara",
+        "url": "https://micasmvk.ac.in/Welcome/Programs/9",
+        "source": "https://micasmvk.ac.in/Welcome/Programs/9",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      }
+    ],
+    "entrance": "University of Kerala FYUGP allotment; check programme and institution-specific options.",
+    "careers": null,
+    "studyCore": "Christian College lists supply-chain management, transportation, inventory and warehousing.",
+    "workDay": null,
+    "profileSource": "https://www.christiancollege.ac.in/business-administration/",
+    "profileVerifiedOn": "2026-10-10",
+    "admission": {
+      "type": "allotment",
+      "examIds": [
+        "kerala-university-cap"
+      ],
+      "summary": "University of Kerala FYUGP allotment; check programme and institution-specific options.",
+      "source": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf"
+    },
+    "demand": {
+      "claim": "India\u2019s logistics sector is entering a high-growth decade; it needs a modern and future ready workforce",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192215",
+      "publisher": "Ministry of Skill Development and Entrepreneurship, Government of India",
+      "year": 2025
+    },
+    "sources": [
+      {
+        "url": "https://www.christiancollege.ac.in/business-administration/",
+        "fetchedOn": "2026-10-10",
+        "supports": "degree/programme identity and non-null profile facts; field is an editorial category"
+      },
+      {
+        "url": "https://caskarthikapally.ihrd.ac.in/coursedetails/bba",
+        "fetchedOn": "2026-10-10",
+        "supports": "college programme listing, eligibility/admission or demand as identified in notes"
+      },
+      {
+        "url": "https://micasmvk.ac.in/Welcome/Programs/9",
+        "fetchedOn": "2026-10-10",
+        "supports": "college programme listing, eligibility/admission or demand as identified in notes"
+      },
+      {
+        "url": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "college programme listing, eligibility/admission or demand as identified in notes"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Official pages identify Logistics-specific BBA programmes, not generic BBA. Karthikapally is BBA Honours with Logistics specialisation; awards differ. Existing bba overlap needs architect resolution; research adds only the requested specialisation theme. Current institution-specific CAP eligibility and quotas were not fully verified. Unverified: careers, workDay, eligibleGroups, eligibilitySource, eligibilityVerifiedOn. Those profile details were not established by the inspected sources; null is intentional. Course availability does not establish current open seats, accreditation status, placements or a guaranteed job. Group labels are preliminary filters, never a substitute for institution subject/mark rules. Demand: the government describes a growing logistics sector and a need for a modern workforce. This is sector-level demand across job/skill levels, not guaranteed BBA placements."
+  },
+  {
+    "id": "renewable-energy-management",
+    "abbr": "Renewable Energy",
+    "name": "B.Voc (Hons.) Renewable Energy Management",
+    "field": "science",
+    "eligibleGroups": [
+      "bio_math",
+      "bio",
+      "math",
+      "commerce",
+      "humanities"
+    ],
+    "eligibilitySource": "https://cap.mgu.ac.in/ugcap/docs/UG_Prospectus.pdf",
+    "eligibilityVerifiedOn": "2026-10-10",
+    "blurb": "An undergraduate vocational programme in renewable energy management.",
+    "colleges": [
+      "Sree Sankara College, Kalady"
+    ],
+    "collegeLinks": [
+      {
+        "name": "Sree Sankara College, Kalady",
+        "url": "https://ssc.edu.in/b-voc-rem/",
+        "source": "https://ssc.edu.in/b-voc-rem/",
+        "verifiedOn": "2026-10-10",
+        "state": "Kerala"
+      }
+    ],
+    "entrance": "Plus Two/equivalent admission to the listed MGU B.Voc Renewable Energy Management programme.",
+    "careers": null,
+    "studyCore": null,
+    "workDay": null,
+    "profileSource": "https://ssc.edu.in/b-voc-rem/",
+    "profileVerifiedOn": "2026-10-10",
+    "admission": {
+      "type": "allotment",
+      "examIds": [
+        "mgu-cap"
+      ],
+      "summary": "Plus Two/equivalent admission to the listed MGU B.Voc Renewable Energy Management programme.",
+      "source": "https://cap.mgu.ac.in/ugcap/docs/UG_Prospectus.pdf"
+    },
+    "demand": {
+      "claim": "The scheme is also expected to create approximately 17 lakh direct jobs",
+      "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=153238&lang=1&reg=3",
+      "publisher": "Ministry of New and Renewable Energy, Government of India",
+      "year": 2024
+    },
+    "sources": [
+      {
+        "url": "https://ssc.edu.in/b-voc-rem/",
+        "fetchedOn": "2026-10-10",
+        "supports": "degree/programme identity and non-null profile facts; field is an editorial category"
+      },
+      {
+        "url": "https://cap.mgu.ac.in/ugcap/docs/UG_Prospectus.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "college programme listing, eligibility/admission or demand as identified in notes"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "high",
+    "notes": "College coverage exception: only one exact current Kerala award verified. Generic electrical engineering electives and renewable-energy postgraduate programmes were excluded. MGU 2026 prospectus PDF pages 23 and 133 confirm eligibility and the Kalady college. The degree is vocational management, not an engineering licence. Unverified: careers, workDay, studyCore. Those profile details were not established by the inspected sources; null is intentional. Course availability does not establish current open seats, accreditation status, placements or a guaranteed job. Group labels are preliminary filters, never a substitute for institution subject/mark rules. Demand: the MNRE October 2024 publication forecasts jobs under PM Surya Ghar across manufacturing, logistics, installation and operations/maintenance. The number is a scheme projection, not realized jobs, managerial vacancies or guaranteed B.Voc. placements."
+  }
+]

@@ -1,0 +1,877 @@
+{
+  "author": "Claude Haiku 5.5 (draft, coordinator-dispatched)",
+  "written": "2026-10-12",
+  "expectations_source": "tests/ai/personas-draft-2026-10-12.json",
+  "answers_source": "tests/ai/persona-answers-2026-10-12.json",
+  "answers_author": "Claude Haiku 5.5 (in character, blind to expected_top3)",
+  "personas": [
+    {
+      "id": "biomath-sure-1",
+      "subject_group": "bio_math",
+      "sureness": "sure",
+      "grade": 12,
+      "profile": "I have wanted to become a doctor since Class 9. On bus rides from Kottayam I watch surgery videos and pause them to guess the diagnosis before the doctor says it. On Sundays I help at a neighbourhood health camp, checking blood pressure for the elderly and reading their old reports. My friends joke that I explain symptoms in the group chat like a doctor. My mother worries about the long years of study, but my father says I should go for it.",
+      "activity_leanings": {
+        "code": 0,
+        "data": 1,
+        "body": 3,
+        "care": 3,
+        "listen": 2,
+        "visual": 0,
+        "lead": 1,
+        "money": 0,
+        "debate": 1,
+        "build": 1
+      },
+      "expected_top3": [
+        {
+          "course_id": "med",
+          "reason": "Diagnosing and treating patients is the core of the day the student describes."
+        },
+        {
+          "course_id": "nursing",
+          "reason": "Close bedside care is the second thing the student enjoys, and it is a real alternative route into patient work."
+        },
+        {
+          "course_id": "bpharm",
+          "reason": "Knowing how medicines work in the body is a fallback if the clinical route does not suit the student."
+        }
+      ],
+      "written_answer_style": "Short, clinical-sounding sentences with a bit of warmth, often naming a symptom or a patient they read about.",
+      "ratings": {
+        "code": 0,
+        "data": 1,
+        "body": 3,
+        "care": 3,
+        "listen": 2,
+        "visual": 0,
+        "lead": 1,
+        "money": 0,
+        "debate": 1,
+        "build": 1
+      },
+      "field": "health",
+      "answers": {
+        "H1": [
+          "H1_med"
+        ],
+        "H2": [
+          "H2_hospital"
+        ]
+      }
+    },
+    {
+      "id": "biomath-torn-1",
+      "subject_group": "bio_math",
+      "sureness": "torn",
+      "grade": 12,
+      "profile": "I help my grandmother with her daily injections and dressings, and I like it more than I expected. In the school biology lab I spend lunch breaks looking at yeast and bacteria under the microscope and I forget to eat. My biology teacher says I could do research, but my cousin says nurses always get jobs abroad. I keep switching between wanting to be at a bedside and wanting to be in a lab, and I post my lab photos on Instagram to show my friends.",
+      "activity_leanings": {
+        "code": 0,
+        "data": 1,
+        "body": 3,
+        "care": 3,
+        "listen": 2,
+        "visual": 0,
+        "lead": 0,
+        "money": 0,
+        "debate": 0,
+        "build": 1
+      },
+      "expected_top3": [
+        {
+          "course_id": "nursing",
+          "reason": "Bedside care for the grandmother is the strongest signal, and it is the first direction."
+        },
+        {
+          "course_id": "biotech",
+          "reason": "The lab microscope work is the second direction, research on cells and microbes."
+        },
+        {
+          "course_id": "bpharm",
+          "reason": "Medicines and lab assays sit between the bedside and the lab, so it is a plausible third."
+        }
+      ],
+      "written_answer_style": "Mixes lab words and bedside stories in the same answer, and often ends by saying she still cannot pick one.",
+      "ratings": {
+        "code": 0,
+        "data": 1,
+        "body": 3,
+        "care": 3,
+        "listen": 2,
+        "visual": 0,
+        "lead": 0,
+        "money": 0,
+        "debate": 0,
+        "build": 1
+      },
+      "field": "health",
+      "answers": {
+        "H1": [
+          "H1_nursing",
+          "H1_biotech"
+        ],
+        "H2": [
+          "H2_hospital",
+          "H2_clinic"
+        ]
+      }
+    },
+    {
+      "id": "biomath-unsure-1",
+      "subject_group": "bio_math",
+      "sureness": "unsure",
+      "grade": 12,
+      "profile": "I like biology and maths about equally and cannot say which one I enjoy more. In school I am the one who fixes the broken bench fan and the projector, but I also play football every evening and feel good after a match. I scroll reels about gadgets and sports injuries and wonder why athletes get hurt so often. My parents want engineering or medicine, and I am not sure either one is really me.",
+      "activity_leanings": {
+        "code": 1,
+        "data": 2,
+        "body": 2,
+        "care": 1,
+        "listen": 0,
+        "visual": 1,
+        "lead": 1,
+        "money": 0,
+        "debate": 0,
+        "build": 3
+      },
+      "expected_top3": [
+        {
+          "course_id": "bpt",
+          "reason": "Injury, movement and sport recovery match the body and football interests most directly."
+        },
+        {
+          "course_id": "coreeng",
+          "reason": "Fixing and building machines is the strongest hands-on rating."
+        },
+        {
+          "course_id": "sports",
+          "reason": "Team and event side of sport is a plausible third if the student wants to stay around football."
+        }
+      ],
+      "written_answer_style": "Typed fast in casual English with a few Malayalam words, full of 'maybe' and 'I think', and a sudden mention of a game or a gadget.",
+      "ratings": {
+        "code": 1,
+        "data": 2,
+        "body": 2,
+        "care": 1,
+        "listen": 0,
+        "visual": 1,
+        "lead": 1,
+        "money": 0,
+        "debate": 0,
+        "build": 3
+      },
+      "field": "tech",
+      "answers": {
+        "T1": [
+          "T1_coreeng",
+          "T1_puresci"
+        ],
+        "T2": [
+          "T2_workshop",
+          "T2_move"
+        ]
+      }
+    },
+    {
+      "id": "bio-sure-1",
+      "subject_group": "bio",
+      "sureness": "sure",
+      "grade": 12,
+      "profile": "I am the friend everyone messages at night when their parents are fighting or exam panic hits. I read about why people procrastinate and bought a second-hand psychology book from a stall in Kozhikode. At school fests I organise the quiz, but I always end up in a corner talking to a classmate who is having a bad time. I dropped maths in Class 11 and I am happy with biology, but I want to understand minds, not just bodies.",
+      "activity_leanings": {
+        "code": 0,
+        "data": 1,
+        "body": 1,
+        "care": 1,
+        "listen": 3,
+        "visual": 1,
+        "lead": 1,
+        "money": 0,
+        "debate": 1,
+        "build": 0
+      },
+      "expected_top3": [
+        {
+          "course_id": "psych",
+          "reason": "Understanding why people think and feel as they do is the stated direction."
+        },
+        {
+          "course_id": "bsw",
+          "reason": "One-to-one support and community help come second, and this is a genuinely plausible alternative, not the main pull."
+        },
+        {
+          "course_id": "nursing",
+          "reason": "Patient listening and care are a weaker third, close to the people side of the stated interests."
+        }
+      ],
+      "written_answer_style": "Long, reflective answers about feelings and friends, written in full sentences with careful word choice.",
+      "ratings": {
+        "b_body": 1,
+        "b_care": 1,
+        "b_fitness": 0,
+        "b_food": 0,
+        "b_lab": 1,
+        "b_digital": 0,
+        "b_design": 0,
+        "b_people": 3,
+        "b_society": 1,
+        "b_business": 2
+      },
+      "field": null,
+      "answers": {
+        "B1": [
+          "B1_bhm"
+        ],
+        "B2": [
+          "B2_hospitality"
+        ],
+        "S1": [
+          "S1_psych"
+        ],
+        "S2": [
+          "S2_conversations"
+        ]
+      }
+    },
+    {
+      "id": "bio-torn-1",
+      "subject_group": "bio",
+      "sureness": "torn",
+      "grade": 12,
+      "profile": "At home I plan the family's meals during festivals and read food labels for sugar and salt. My uncle has diabetes, and I helped him track his diet charts for a school project, which I really loved. My pharmacist cousin counts tablets at the counter, and I was fascinated by how medicines get made and tested. I keep changing my mind every week, and I do not like the sight of blood.",
+      "activity_leanings": {
+        "code": 0,
+        "data": 1,
+        "body": 3,
+        "care": 1,
+        "listen": 1,
+        "visual": 0,
+        "lead": 0,
+        "money": 0,
+        "debate": 0,
+        "build": 0
+      },
+      "expected_top3": [
+        {
+          "course_id": "nutr",
+          "reason": "Diet planning for chronic illness is the first direction, from the uncle's diet chart project."
+        },
+        {
+          "course_id": "bpharm",
+          "reason": "How medicines are made and tested is the second direction, from the cousin's pharmacy."
+        },
+        {
+          "course_id": "biotech",
+          "reason": "Lab research on cells and genes is a third option that also fits the interest in how things work."
+        }
+      ],
+      "written_answer_style": "Practical and short, citing a family meal or a tablet strip, and changes direction halfway through the answer.",
+      "ratings": {
+        "b_body": 2,
+        "b_care": 1,
+        "b_fitness": 1,
+        "b_food": 3,
+        "b_lab": 3,
+        "b_digital": 0,
+        "b_design": 0,
+        "b_people": 2,
+        "b_society": 0,
+        "b_business": 1
+      },
+      "field": null,
+      "answers": {
+        "H1": [
+          "H1_nutr",
+          "H1_bpharm"
+        ],
+        "H2": [
+          "H2_clinic"
+        ]
+      }
+    },
+    {
+      "id": "bio-unsure-1",
+      "subject_group": "bio",
+      "sureness": "unsure",
+      "grade": 12,
+      "profile": "I am honestly not sure what I want. I run the 400 metres on sports day, but I also draw posters for the school fest and make short reels for my friends. Biology is fine but not my favourite subject. My father says choose a course with good jobs, my mother says choose what you enjoy, and I cannot decide. Sometimes I think I would like to work outside with a team.",
+      "activity_leanings": {
+        "code": 0,
+        "data": 0,
+        "body": 2,
+        "care": 1,
+        "listen": 1,
+        "visual": 2,
+        "lead": 2,
+        "money": 0,
+        "debate": 0,
+        "build": 1
+      },
+      "expected_top3": [
+        {
+          "course_id": "bpt",
+          "reason": "Running and sport suggest movement and injury work as the first pull."
+        },
+        {
+          "course_id": "sports",
+          "reason": "Working outside with a team and events is the other stated direction."
+        },
+        {
+          "course_id": "vc",
+          "reason": "Posters and short reels point to visual storytelling, a realistic third."
+        }
+      ],
+      "written_answer_style": "Brief and a bit unsure, with an aside about sports or friends, and no strong opinion stated outright.",
+      "ratings": {
+        "b_body": 1,
+        "b_care": 0,
+        "b_fitness": 3,
+        "b_food": 0,
+        "b_lab": 0,
+        "b_digital": 1,
+        "b_design": 3,
+        "b_people": 0,
+        "b_society": 0,
+        "b_business": 2
+      },
+      "field": null,
+      "answers": {
+        "C1": [
+          "C1_vc",
+          "C1_vfx"
+        ],
+        "C2": [
+          "C2_story"
+        ],
+        "B1": [
+          "B1_sports"
+        ],
+        "B2": [
+          "B2_stadium"
+        ]
+      }
+    },
+    {
+      "id": "math-sure-1",
+      "subject_group": "math",
+      "sureness": "sure",
+      "grade": 12,
+      "profile": "I have been coding since Class 10, starting with a timetable app for my school bus and a small quiz website for my class. I am in the computer science batch, I am comfortable with Python, and I solve hard problems on weekend coding contests. I want to build apps people actually use. Friends also ask me to fix their laptops and Wi-Fi, which I enjoy, and I do not care much for physics practicals.",
+      "activity_leanings": {
+        "code": 3,
+        "data": 2,
+        "body": 0,
+        "care": 0,
+        "listen": 0,
+        "visual": 1,
+        "lead": 1,
+        "money": 0,
+        "debate": 0,
+        "build": 2
+      },
+      "expected_top3": [
+        {
+          "course_id": "bca",
+          "reason": "Building full apps and websites is the clearest, repeated interest."
+        },
+        {
+          "course_id": "aiml",
+          "reason": "Coding plus problem solving and data patterns make AI and data science a strong second."
+        },
+        {
+          "course_id": "cyber",
+          "reason": "Fixing laptops and Wi-Fi and solving puzzles suit digital security as a third."
+        }
+      ],
+      "written_answer_style": "Precise and to the point, with logic written step by step and a specific project name given plainly.",
+      "ratings": {
+        "m_code": 3,
+        "m_security": 1,
+        "m_machines": 2,
+        "m_maths": 2,
+        "m_travel": 0,
+        "m_design": 2,
+        "m_chem": 0,
+        "m_money": 0,
+        "m_runbiz": 1,
+        "m_people": 1
+      },
+      "field": null,
+      "answers": {
+        "T1": [
+          "T1_bca"
+        ],
+        "T2": [
+          "T2_desk"
+        ],
+        "C1": [
+          "C1_uiux"
+        ],
+        "C2": [
+          "C2_useful"
+        ]
+      }
+    },
+    {
+      "id": "math-torn-1",
+      "subject_group": "math",
+      "sureness": "torn",
+      "grade": 12,
+      "profile": "In our robotics club I built a line-following robot from a motor and a cheap microcontroller, and it was the best day of my Class 12. I also draw floor plans of imaginary houses in my notebook during maths class, with door swings and sunlight angles. My uncle is a contractor and lets me sketch on site when we visit. I love engineering and drawing equally, and I keep going back and forth.",
+      "activity_leanings": {
+        "code": 1,
+        "data": 2,
+        "body": 0,
+        "care": 0,
+        "listen": 0,
+        "visual": 3,
+        "lead": 0,
+        "money": 0,
+        "debate": 0,
+        "build": 3
+      },
+      "expected_top3": [
+        {
+          "course_id": "coreeng",
+          "reason": "The robot and machines are the first direction, with real hands-on building."
+        },
+        {
+          "course_id": "barch",
+          "reason": "Floor plans and site sketches are the second direction, the design side of building."
+        },
+        {
+          "course_id": "puresci",
+          "reason": "Pure maths and physics suit someone who loves puzzles, a plausible third."
+        }
+      ],
+      "written_answer_style": "Describes a drawing or a robot step by step, using measured and concrete details rather than feelings.",
+      "ratings": {
+        "m_code": 2,
+        "m_security": 0,
+        "m_machines": 3,
+        "m_maths": 1,
+        "m_travel": 1,
+        "m_design": 3,
+        "m_chem": 0,
+        "m_money": 0,
+        "m_runbiz": 0,
+        "m_people": 0
+      },
+      "field": null,
+      "answers": {
+        "C1": [
+          "C1_barch"
+        ],
+        "C2": [
+          "C2_craft",
+          "C2_beautiful"
+        ]
+      }
+    },
+    {
+      "id": "math-unsure-1",
+      "subject_group": "math",
+      "sureness": "unsure",
+      "grade": 12,
+      "profile": "My favourite subject is maths, but I hate the exam pressure. I follow cricket stats on my phone and once made a spreadsheet of every IPL player's strike rate just for fun. My father runs a small provision shop and I sometimes help with the monthly accounts. I joined the school debate club only because a friend asked. Nothing feels like a clear calling yet, but numbers keep showing up.",
+      "activity_leanings": {
+        "code": 1,
+        "data": 2,
+        "body": 0,
+        "care": 0,
+        "listen": 0,
+        "visual": 0,
+        "lead": 0,
+        "money": 2,
+        "debate": 1,
+        "build": 0
+      },
+      "expected_top3": [
+        {
+          "course_id": "stats",
+          "reason": "Cricket stats and spreadsheets point to statistics and analytics as the first pull."
+        },
+        {
+          "course_id": "fintech",
+          "reason": "Numbers with money and the shop accounts make financial technology a plausible second."
+        },
+        {
+          "course_id": "bcom",
+          "reason": "Monthly accounts at the shop make commerce finance a realistic third."
+        }
+      ],
+      "written_answer_style": "Answers with a number or a stat first, then a short, hesitant line about exam pressure or uncertainty.",
+      "ratings": {
+        "m_code": 1,
+        "m_security": 0,
+        "m_machines": 0,
+        "m_maths": 3,
+        "m_travel": 0,
+        "m_design": 0,
+        "m_chem": 0,
+        "m_money": 2,
+        "m_runbiz": 1,
+        "m_people": 1
+      },
+      "field": null,
+      "answers": {
+        "T1": [
+          "T1_stats",
+          "T1_aiml"
+        ],
+        "T2": [
+          "T2_data"
+        ],
+        "B1": [
+          "B1_bcom"
+        ],
+        "B2": [
+          "B2_spreadsheets"
+        ]
+      }
+    },
+    {
+      "id": "commerce-sure-1",
+      "subject_group": "commerce",
+      "sureness": "sure",
+      "grade": 12,
+      "profile": "I have kept the accounts for our class fund since Class 9, and I have tracked my own pocket money in a budget spreadsheet ever since. I read the business pages on the stock app my father uses, and I can explain mutual funds to my friends in simple words. I attend an accountancy coaching class on Saturdays. I want to become a chartered accountant, and I am not really into art or sport.",
+      "activity_leanings": {
+        "code": 0,
+        "data": 2,
+        "body": 0,
+        "care": 0,
+        "listen": 0,
+        "visual": 0,
+        "lead": 1,
+        "money": 3,
+        "debate": 0,
+        "build": 0
+      },
+      "expected_top3": [
+        {
+          "course_id": "bcom",
+          "reason": "Accounts, taxes and the CA route are the clear and repeated direction."
+        },
+        {
+          "course_id": "fintech",
+          "reason": "Markets, banking and money tech are the second interest, from the stock app and mutual funds."
+        },
+        {
+          "course_id": "stats",
+          "reason": "Working with numbers and financial data is a plausible third."
+        }
+      ],
+      "written_answer_style": "Formal and numbers-first, often putting a budget, a rupee figure or a plan in the very first line.",
+      "ratings": {
+        "c_accounts": 3,
+        "c_markets": 3,
+        "c_numbers": 2,
+        "c_code": 0,
+        "c_runbiz": 1,
+        "c_host": 0,
+        "c_sell": 0,
+        "c_design": 0,
+        "c_listen": 1,
+        "c_society": 0
+      },
+      "field": null,
+      "answers": {
+        "B1": [
+          "B1_bcom"
+        ],
+        "B2": [
+          "B2_spreadsheets"
+        ],
+        "T1": [
+          "T1_stats"
+        ],
+        "T2": [
+          "T2_data"
+        ]
+      }
+    },
+    {
+      "id": "commerce-torn-1",
+      "subject_group": "commerce",
+      "sureness": "torn",
+      "grade": 12,
+      "profile": "I help my cousin run a small stationery shop, and I am happy when a whole box sells out on the first day of term. I also love debating in school and I win more rounds than I expected, especially on government policy and court cases. Some days I want to build my own brand, and other days I want to argue cases. Both feel right and I have not picked yet.",
+      "activity_leanings": {
+        "code": 0,
+        "data": 1,
+        "body": 0,
+        "care": 0,
+        "listen": 1,
+        "visual": 0,
+        "lead": 3,
+        "money": 2,
+        "debate": 3,
+        "build": 0
+      },
+      "expected_top3": [
+        {
+          "course_id": "bba",
+          "reason": "Running and growing the shop is the first direction, with clear leadership signals."
+        },
+        {
+          "course_id": "law",
+          "reason": "Debate and arguing a case is the second direction, a genuine alternative."
+        },
+        {
+          "course_id": "bcom",
+          "reason": "Money and accounts for the shop make commerce a plausible third."
+        }
+      ],
+      "written_answer_style": "Confident in short sentences about sales and debate points, then trails off into asking whether both can be picked.",
+      "ratings": {
+        "c_accounts": 1,
+        "c_markets": 0,
+        "c_numbers": 1,
+        "c_code": 0,
+        "c_runbiz": 2,
+        "c_host": 0,
+        "c_sell": 3,
+        "c_design": 0,
+        "c_listen": 0,
+        "c_society": 3
+      },
+      "field": null,
+      "answers": {
+        "B1": [
+          "B1_bba"
+        ],
+        "B2": [
+          "B2_hospitality",
+          "B2_meetings"
+        ]
+      }
+    },
+    {
+      "id": "commerce-unsure-1",
+      "subject_group": "commerce",
+      "sureness": "unsure",
+      "grade": 12,
+      "profile": "I am good at talking to people. During holidays I help at my uncle's small hotel in Idukki, where I like welcoming guests and finding them the right room. I also enjoy making posters for the school fest, though I am not passionate about it. My teachers say commerce suits me, but my friends are in humanities and I worry about changing. I do not know which job I want, only that I like being around people.",
+      "activity_leanings": {
+        "code": 0,
+        "data": 1,
+        "body": 0,
+        "care": 0,
+        "listen": 1,
+        "visual": 2,
+        "lead": 2,
+        "money": 1,
+        "debate": 0,
+        "build": 0
+      },
+      "expected_top3": [
+        {
+          "course_id": "bhm",
+          "reason": "Welcoming guests and running the hotel desk match the people-facing experience."
+        },
+        {
+          "course_id": "bba",
+          "reason": "Leading and organising with people is a plausible second, with a commerce base."
+        },
+        {
+          "course_id": "vc",
+          "reason": "Posters and fest work point to visual communication as a realistic third."
+        }
+      ],
+      "written_answer_style": "Warm and chatty, centred on guests and people, and vague about the actual choice of course.",
+      "ratings": {
+        "c_accounts": 0,
+        "c_markets": 0,
+        "c_numbers": 0,
+        "c_code": 0,
+        "c_runbiz": 1,
+        "c_host": 3,
+        "c_sell": 1,
+        "c_design": 2,
+        "c_listen": 2,
+        "c_society": 0
+      },
+      "field": null,
+      "answers": {
+        "B1": [
+          "B1_bhm"
+        ],
+        "B2": [
+          "B2_hospitality"
+        ]
+      }
+    },
+    {
+      "id": "humanities-sure-1",
+      "subject_group": "humanities",
+      "sureness": "sure",
+      "grade": 12,
+      "profile": "I cut out newspaper stories about bail cases and land disputes and keep them in a scrapbook. In Class 12 I argued the school model parliament motion on water rights and won. I want to represent people who cannot afford a lawyer, and I picture myself as an advocate in a district court one day. I am the debate-club captain and I prefer long speeches to group games.",
+      "activity_leanings": {
+        "code": 0,
+        "data": 0,
+        "body": 0,
+        "care": 0,
+        "listen": 2,
+        "visual": 0,
+        "lead": 2,
+        "money": 0,
+        "debate": 3,
+        "build": 0
+      },
+      "expected_top3": [
+        {
+          "course_id": "law",
+          "reason": "Representing people in court and arguing cases is the clear, repeated direction."
+        },
+        {
+          "course_id": "civilservices",
+          "reason": "Public policy and rights in government is a plausible second, close to the parliament interest."
+        },
+        {
+          "course_id": "bsw",
+          "reason": "Community support for people in hard situations is a weaker third, not the main pull."
+        }
+      ],
+      "written_answer_style": "Argumentative and structured, quoting a case or a newspaper story in a single line before making the point.",
+      "ratings": {
+        "h_draw": 0,
+        "h_film": 0,
+        "h_style": 0,
+        "h_mind": 1,
+        "h_help": 2,
+        "h_debate": 3,
+        "h_news": 3,
+        "h_host": 0,
+        "h_runbiz": 1,
+        "h_accounts": 0
+      },
+      "field": null,
+      "answers": {
+        "S1": [
+          "S1_law"
+        ],
+        "S2": [
+          "S2_arguing"
+        ]
+      }
+    },
+    {
+      "id": "humanities-torn-1",
+      "subject_group": "humanities",
+      "sureness": "torn",
+      "grade": 12,
+      "profile": "I tutor two kids from the neighbourhood in English and history every evening, and I love the moment they finally understand something. I want to explain how the world works, not just help people pass exams. I also like the school model parliament and wonder how government policies get made. Some days I think I should write policy, and other days I think I would rather stand in front of a class, and I cannot tell which is more me.",
+      "activity_leanings": {
+        "code": 0,
+        "data": 1,
+        "body": 0,
+        "care": 1,
+        "listen": 2,
+        "visual": 0,
+        "lead": 2,
+        "money": 0,
+        "debate": 2,
+        "build": 0
+      },
+      "expected_top3": [
+        {
+          "course_id": "civilservices",
+          "reason": "Explaining and shaping public policy is the first direction; no Teaching Course exists in the 28, so this is the closest public-facing fit."
+        },
+        {
+          "course_id": "psych",
+          "reason": "How young people think and learn is the nearest catalogue match to the tutoring interest."
+        },
+        {
+          "course_id": "law",
+          "reason": "Debate and explaining how rules work is a plausible third."
+        }
+      ],
+      "written_answer_style": "Hopeful and explanatory, describing the kids she tutors, then ending with a question about which path to pick.",
+      "ratings": {
+        "h_draw": 0,
+        "h_film": 0,
+        "h_style": 0,
+        "h_mind": 2,
+        "h_help": 3,
+        "h_debate": 2,
+        "h_news": 2,
+        "h_host": 0,
+        "h_runbiz": 0,
+        "h_accounts": 0
+      },
+      "field": null,
+      "answers": {
+        "S1": [
+          "S1_civilservices",
+          "S1_psych"
+        ],
+        "S2": [
+          "S2_conversations",
+          "S2_data"
+        ]
+      }
+    },
+    {
+      "id": "humanities-unsure-1",
+      "subject_group": "humanities",
+      "sureness": "unsure",
+      "grade": 12,
+      "profile": "After the floods in our area last year I spent weekends at a relief camp sorting clothes and listening to families who had lost their homes. I think about it a lot since then, but I also like drawing portraits and I am not sure if that is a hobby or a career. My school says arts or humanities, and my elder sister says choose something stable. I cannot tell whether I want to work with communities or express myself in a more creative way.",
+      "activity_leanings": {
+        "code": 0,
+        "data": 0,
+        "body": 0,
+        "care": 2,
+        "listen": 3,
+        "visual": 1,
+        "lead": 1,
+        "money": 0,
+        "debate": 1,
+        "build": 0
+      },
+      "expected_top3": [
+        {
+          "course_id": "bsw",
+          "reason": "Relief camp work and listening to affected families is the genuine best fit, a real BSW match on the described interests."
+        },
+        {
+          "course_id": "civilservices",
+          "reason": "Making policies for communities after disasters is a plausible second direction."
+        },
+        {
+          "course_id": "psych",
+          "reason": "Listening to people through hard times is a plausible third, close to the counselling side."
+        }
+      ],
+      "written_answer_style": "Quiet and reflective, describing the relief camp in concrete detail, then doubting whether drawing can count as a path.",
+      "ratings": {
+        "h_draw": 2,
+        "h_film": 0,
+        "h_style": 0,
+        "h_mind": 2,
+        "h_help": 3,
+        "h_debate": 0,
+        "h_news": 1,
+        "h_host": 1,
+        "h_runbiz": 0,
+        "h_accounts": 0
+      },
+      "field": null,
+      "answers": {
+        "S1": [
+          "S1_bsw",
+          "S1_psych"
+        ],
+        "S2": [
+          "S2_community",
+          "S2_conversations"
+        ]
+      }
+    }
+  ]
+}

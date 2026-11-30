@@ -1,0 +1,26 @@
+{
+  "version": "2026-10-10.1",
+  "status": "DRAFT: owner review (HANDOFF-20 Part B)",
+  "rules": [
+    "Used when the AI is off, slow, over the cap, or its note fails a check. The student cannot tell it apart from an AI note.",
+    "Variant 'close' when the Spread between #1 and #2 is at most AMBIGUITY_SPREAD; otherwise 'clear'.",
+    "{c1} {c2} {c3} = the short names (abbr) of the top three Courses from catalog.js, in rank order. Full names already appear on the result cards and links.",
+    "{a1} {a2} = the labels of the student's two highest-rated activities (ties: catalog order), in double quotes. If fewer than two activities are rated 2 or 3, use 'activities_missing' in place of 'activities'.",
+    "The template never quotes a Written answer: without the Honesty screen we cannot check it.",
+    "closing is appended to every note, AI or template, by the server. Links come from data/ by Course ID, never from the model.",
+    "Rendered length, closing included, must be 80 to 120 words."
+  ],
+  "clear": {
+    "opening": "Your answers point most clearly to {c1}, with {c2} and {c3} next.",
+    "activities": "You gave your highest ratings to {a1} and {a2}, and that pattern matched {c1} most closely.",
+    "activities_missing": "Your answers to the situation questions carried the most weight in this result.",
+    "body": "Take your time. Ask people studying it now, and your teachers and family, what an ordinary week looks like. Treat this result as a starting point for that conversation, not a final answer."
+  },
+  "close": {
+    "opening": "Your top three courses were close together: {c1}, {c2} and {c3}.",
+    "activities": "That usually means you have more than one strong direction. Your highest ratings went to {a1} and {a2}, which link to all three.",
+    "activities_missing": "That usually means you have more than one strong direction, and that is a good thing.",
+    "body": "Next, find out what students in each course do in a normal week, and ask which week you would enjoy most. Treat this result as a starting point, not a final answer."
+  },
+  "closing": "Before you decide, read the official pages linked below. Entry rules, entrance exams and dates change every year, and those pages are the ones to trust."
+}

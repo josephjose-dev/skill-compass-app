@@ -1,0 +1,516 @@
+{
+  "author": "Claude Haiku 5.5 (in character, blind to expected_top3)",
+  "date": "2026-10-12",
+  "contract": "handoffs/evidence/HANDOFF-28-issue-31-contract.txt",
+  "question_source": "catalog.js TIEBREAKERS (per field, filtered by eligibility via scoring.js visibleTiebreakers); field picker and flow from scoring.js fieldsToAsk and school-quiz.js choices()",
+  "correction": {
+    "date": "2026-10-12",
+    "reason": "Q-025: 12 personas re-answered with their Subject group's real Activity IDs; bio_math unchanged",
+    "author": "Claude Haiku 5.5 (in character, blind to expected_top3 and weights)"
+  },
+  "personas": [
+    {
+      "id": "biomath-sure-1",
+      "subject_group": "bio_math",
+      "ratings": {
+        "code": 0,
+        "data": 1,
+        "body": 3,
+        "care": 3,
+        "listen": 2,
+        "visual": 0,
+        "lead": 1,
+        "money": 0,
+        "debate": 1,
+        "build": 1
+      },
+      "field": "health",
+      "answers": {
+        "H1": [
+          "H1_med"
+        ],
+        "H2": [
+          "H2_hospital"
+        ]
+      },
+      "why": {
+        "field": "Health is where my lab and bedside interests meet, and I have always wanted to be a doctor.",
+        "H1": "Diagnosing and treating is the part I already do in my head on the bus.",
+        "H2": "Blood and long shifts do not scare me. I help at the health camp already."
+      }
+    },
+    {
+      "id": "biomath-torn-1",
+      "subject_group": "bio_math",
+      "ratings": {
+        "code": 0,
+        "data": 1,
+        "body": 3,
+        "care": 3,
+        "listen": 2,
+        "visual": 0,
+        "lead": 0,
+        "money": 0,
+        "debate": 0,
+        "build": 1
+      },
+      "field": "health",
+      "answers": {
+        "H1": [
+          "H1_nursing",
+          "H1_biotech"
+        ],
+        "H2": [
+          "H2_hospital",
+          "H2_clinic"
+        ]
+      },
+      "why": {
+        "field": "I help my grandmother every day, so health is the obvious field for me.",
+        "H1": "Bedside care with my grandmother, but the lab at lunch is where I forget to eat.",
+        "H2": "I like the hospital side of the dressings, but a lab bench is calmer for me."
+      }
+    },
+    {
+      "id": "biomath-unsure-1",
+      "subject_group": "bio_math",
+      "ratings": {
+        "code": 1,
+        "data": 2,
+        "body": 2,
+        "care": 1,
+        "listen": 0,
+        "visual": 1,
+        "lead": 1,
+        "money": 0,
+        "debate": 0,
+        "build": 3
+      },
+      "field": "tech",
+      "answers": {
+        "T1": [
+          "T1_coreeng",
+          "T1_puresci"
+        ],
+        "T2": [
+          "T2_workshop",
+          "T2_move"
+        ]
+      },
+      "why": {
+        "field": "I fix the fan and the projector at school, so the practical side of tech fits me.",
+        "T1": "Fixing machines and understanding how things work, both keep pulling me in.",
+        "T2": "The workshop is where I feel best, but I also love being out on the football pitch."
+      }
+    },
+    {
+      "id": "bio-sure-1",
+      "subject_group": "bio",
+      "ratings": {
+        "b_body": 1,
+        "b_care": 1,
+        "b_fitness": 0,
+        "b_food": 0,
+        "b_lab": 1,
+        "b_digital": 0,
+        "b_design": 0,
+        "b_people": 3,
+        "b_society": 1,
+        "b_business": 2
+      },
+      "field": null,
+      "answers": {
+        "B1": [
+          "B1_bhm"
+        ],
+        "B2": [
+          "B2_hospitality"
+        ],
+        "S1": [
+          "S1_psych"
+        ],
+        "S2": [
+          "S2_conversations"
+        ]
+      },
+      "why": {
+        "field": "The session showed two areas with no pick, so I answered both.",
+        "B1": "I run the school fest quiz, so looking after events and guests is the closest job for me.",
+        "B2": "I am happiest talking with people one on one, not sitting at a desk.",
+        "S1": "I want to understand why people feel what they feel, not just their bodies.",
+        "S2": "I always end up in private talks with the classmate who is having a bad time."
+      }
+    },
+    {
+      "id": "bio-torn-1",
+      "subject_group": "bio",
+      "ratings": {
+        "b_body": 2,
+        "b_care": 1,
+        "b_fitness": 1,
+        "b_food": 3,
+        "b_lab": 3,
+        "b_digital": 0,
+        "b_design": 0,
+        "b_people": 2,
+        "b_society": 0,
+        "b_business": 1
+      },
+      "field": null,
+      "answers": {
+        "H1": [
+          "H1_nutr",
+          "H1_bpharm"
+        ],
+        "H2": [
+          "H2_clinic"
+        ]
+      },
+      "why": {
+        "field": "The session showed only Health, so no pick was needed.",
+        "H1": "Diet charts with my uncle and how medicines are made both pull at me, so I picked both.",
+        "H2": "I can handle it sometimes, but blood makes me queasy, so a clinic or lab suits me better."
+      }
+    },
+    {
+      "id": "bio-unsure-1",
+      "subject_group": "bio",
+      "ratings": {
+        "b_body": 1,
+        "b_care": 0,
+        "b_fitness": 3,
+        "b_food": 0,
+        "b_lab": 0,
+        "b_digital": 1,
+        "b_design": 3,
+        "b_people": 0,
+        "b_society": 0,
+        "b_business": 2
+      },
+      "field": null,
+      "answers": {
+        "C1": [
+          "C1_vc",
+          "C1_vfx"
+        ],
+        "C2": [
+          "C2_story"
+        ],
+        "B1": [
+          "B1_sports"
+        ],
+        "B2": [
+          "B2_stadium"
+        ]
+      },
+      "why": {
+        "field": "The session showed two areas with no pick, so I answered both.",
+        "C1": "I draw posters and make reels, so a short film or a visual piece is what I'd make, and I like the animated side too.",
+        "C2": "I want people to feel something when they see my work.",
+        "B1": "I play football every evening, so running a team is natural to me.",
+        "B2": "I would like to be outside with a team, at a stadium or event, not stuck at a desk."
+      }
+    },
+    {
+      "id": "math-sure-1",
+      "subject_group": "math",
+      "ratings": {
+        "m_code": 3,
+        "m_security": 1,
+        "m_machines": 2,
+        "m_maths": 2,
+        "m_travel": 0,
+        "m_design": 2,
+        "m_chem": 0,
+        "m_money": 0,
+        "m_runbiz": 1,
+        "m_people": 1
+      },
+      "field": null,
+      "answers": {
+        "T1": [
+          "T1_bca"
+        ],
+        "T2": [
+          "T2_desk"
+        ],
+        "C1": [
+          "C1_uiux"
+        ],
+        "C2": [
+          "C2_useful"
+        ]
+      },
+      "why": {
+        "field": "The session showed two areas with no pick, so I answered both.",
+        "T1": "I want to build apps people actually use every day.",
+        "T2": "I like being at a computer writing code for hours.",
+        "C1": "I think about how an app screen feels to use.",
+        "C2": "Something useful that is easy to use is what I care about most."
+      }
+    },
+    {
+      "id": "math-torn-1",
+      "subject_group": "math",
+      "ratings": {
+        "m_code": 2,
+        "m_security": 0,
+        "m_machines": 3,
+        "m_maths": 1,
+        "m_travel": 1,
+        "m_design": 3,
+        "m_chem": 0,
+        "m_money": 0,
+        "m_runbiz": 0,
+        "m_people": 0
+      },
+      "field": null,
+      "answers": {
+        "C1": [
+          "C1_barch"
+        ],
+        "C2": [
+          "C2_craft",
+          "C2_beautiful"
+        ]
+      },
+      "why": {
+        "field": "The session showed only Art and Design, so no pick was needed.",
+        "C1": "I draw floor plans with door swings and sunlight in my notebook all the time.",
+        "C2": "I love the technical side of drawing and I also want rooms that are lovely to live in."
+      }
+    },
+    {
+      "id": "math-unsure-1",
+      "subject_group": "math",
+      "ratings": {
+        "m_code": 1,
+        "m_security": 0,
+        "m_machines": 0,
+        "m_maths": 3,
+        "m_travel": 0,
+        "m_design": 0,
+        "m_chem": 0,
+        "m_money": 2,
+        "m_runbiz": 1,
+        "m_people": 1
+      },
+      "field": null,
+      "answers": {
+        "T1": [
+          "T1_stats",
+          "T1_aiml"
+        ],
+        "T2": [
+          "T2_data"
+        ],
+        "B1": [
+          "B1_bcom"
+        ],
+        "B2": [
+          "B2_spreadsheets"
+        ]
+      },
+      "why": {
+        "field": "The session showed two areas with no pick, so I answered both.",
+        "T1": "Cricket stats and predicting results both pull at me, and I cannot pick one yet.",
+        "T2": "I like working with numbers and research, more than building things.",
+        "B1": "I help my father with the shop accounts every month.",
+        "B2": "I make spreadsheets of cricket stats for fun, so exact numbers feel good."
+      }
+    },
+    {
+      "id": "commerce-sure-1",
+      "subject_group": "commerce",
+      "ratings": {
+        "c_accounts": 3,
+        "c_markets": 3,
+        "c_numbers": 2,
+        "c_code": 0,
+        "c_runbiz": 1,
+        "c_host": 0,
+        "c_sell": 0,
+        "c_design": 0,
+        "c_listen": 1,
+        "c_society": 0
+      },
+      "field": null,
+      "answers": {
+        "B1": [
+          "B1_bcom"
+        ],
+        "B2": [
+          "B2_spreadsheets"
+        ],
+        "T1": [
+          "T1_stats"
+        ],
+        "T2": [
+          "T2_data"
+        ]
+      },
+      "why": {
+        "field": "The session showed two areas with no pick, so I answered both.",
+        "B1": "I have kept our class fund accounts since Class 9, and I want to be a chartered accountant.",
+        "B2": "My budget spreadsheet is my favourite thing, and every number must be right.",
+        "T1": "I like finding what the numbers really say, like stock data and surveys.",
+        "T2": "Research on numbers suits me better than building software."
+      }
+    },
+    {
+      "id": "commerce-torn-1",
+      "subject_group": "commerce",
+      "ratings": {
+        "c_accounts": 1,
+        "c_markets": 0,
+        "c_numbers": 1,
+        "c_code": 0,
+        "c_runbiz": 2,
+        "c_host": 0,
+        "c_sell": 3,
+        "c_design": 0,
+        "c_listen": 0,
+        "c_society": 3
+      },
+      "field": null,
+      "answers": {
+        "B1": [
+          "B1_bba"
+        ],
+        "B2": [
+          "B2_hospitality",
+          "B2_meetings"
+        ]
+      },
+      "why": {
+        "field": "The session showed only Business, so no pick was needed.",
+        "B1": "I want to build my own brand, the way my cousin and I run the stationery shop.",
+        "B2": "I am happy on the shop floor when stock sells out, and I also like the meetings and arguments of debate."
+      }
+    },
+    {
+      "id": "commerce-unsure-1",
+      "subject_group": "commerce",
+      "ratings": {
+        "c_accounts": 0,
+        "c_markets": 0,
+        "c_numbers": 0,
+        "c_code": 0,
+        "c_runbiz": 1,
+        "c_host": 3,
+        "c_sell": 1,
+        "c_design": 2,
+        "c_listen": 2,
+        "c_society": 0
+      },
+      "field": null,
+      "answers": {
+        "B1": [
+          "B1_bhm"
+        ],
+        "B2": [
+          "B2_hospitality"
+        ]
+      },
+      "why": {
+        "field": "The session showed only Business, so no pick was needed.",
+        "B1": "Welcoming guests and finding them the right room at my uncle's hotel is what I enjoy.",
+        "B2": "I like being on my feet with people more than sitting in meetings."
+      }
+    },
+    {
+      "id": "humanities-sure-1",
+      "subject_group": "humanities",
+      "ratings": {
+        "h_draw": 0,
+        "h_film": 0,
+        "h_style": 0,
+        "h_mind": 1,
+        "h_help": 2,
+        "h_debate": 3,
+        "h_news": 3,
+        "h_host": 0,
+        "h_runbiz": 1,
+        "h_accounts": 0
+      },
+      "field": null,
+      "answers": {
+        "S1": [
+          "S1_law"
+        ],
+        "S2": [
+          "S2_arguing"
+        ]
+      },
+      "why": {
+        "field": "The session showed only Society, so no pick was needed.",
+        "S1": "I want to represent people who cannot afford a lawyer in a district court.",
+        "S2": "I win debates by arguing and writing a strong case, and that is how I want to help."
+      }
+    },
+    {
+      "id": "humanities-torn-1",
+      "subject_group": "humanities",
+      "ratings": {
+        "h_draw": 0,
+        "h_film": 0,
+        "h_style": 0,
+        "h_mind": 2,
+        "h_help": 3,
+        "h_debate": 2,
+        "h_news": 2,
+        "h_host": 0,
+        "h_runbiz": 0,
+        "h_accounts": 0
+      },
+      "field": null,
+      "answers": {
+        "S1": [
+          "S1_civilservices",
+          "S1_psych"
+        ],
+        "S2": [
+          "S2_conversations",
+          "S2_data"
+        ]
+      },
+      "why": {
+        "field": "The session showed only Society, so no pick was needed.",
+        "S1": "I want to explain how the world works, and I also wonder how government policy gets made.",
+        "S2": "Tutoring kids one by one is what I love, and I also want to write reports that change policy."
+      }
+    },
+    {
+      "id": "humanities-unsure-1",
+      "subject_group": "humanities",
+      "ratings": {
+        "h_draw": 2,
+        "h_film": 0,
+        "h_style": 0,
+        "h_mind": 2,
+        "h_help": 3,
+        "h_debate": 0,
+        "h_news": 1,
+        "h_host": 1,
+        "h_runbiz": 0,
+        "h_accounts": 0
+      },
+      "field": null,
+      "answers": {
+        "S1": [
+          "S1_bsw",
+          "S1_psych"
+        ],
+        "S2": [
+          "S2_community",
+          "S2_conversations"
+        ]
+      },
+      "why": {
+        "field": "The session showed only Society, so no pick was needed.",
+        "S1": "The relief camp taught me about families losing their homes, and I also want to know why people feel the way they do.",
+        "S2": "I want to be out in the community, and I also love talking with families one on one."
+      }
+    }
+  ]
+}

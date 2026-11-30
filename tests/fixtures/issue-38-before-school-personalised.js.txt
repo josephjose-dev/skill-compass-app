@@ -1,0 +1,37 @@
+/* Native, labelled controls share the existing Written-answer counter/escaping. */
+(function () {
+  'use strict';
+  const escapeHtml = SchoolText.escapeHtml;
+  function mount(state, section, show, button, back, complete) {
+    const drafts = state.sectionDrafts, selected = state.sectionAnswers;
+    show('A few more questions for you', `<p>Choose what feels closest to you. Your own words are welcome too. Please leave out names and contact details.</p><form id="personalised">${section.questions.map((q, i) => {
+      const title = `${i + 1}. ${q.text}`;
+      if (q.type === 'choice') return `<fieldset><legend>${escapeHtml(title)}</legend>${SchoolWritten.choiceMarkup(q, selected[q.id], escapeHtml)}${SchoolWritten.markup(q.id, drafts[q.id], (selected[q.id] || []).includes('other'), escapeHtml)}</fieldset>`;
+      return `<fieldset><legend>${escapeHtml(title)}</legend><div class="written-input"><label for="written-${escapeHtml(q.id)}">Your written answer</label><p id="hint-${escapeHtml(q.id)}">Please leave out names, phone numbers, email addresses and your school's name.</p><textarea id="written-${escapeHtml(q.id)}" data-written="${escapeHtml(q.id)}" rows="3" aria-describedby="hint-${escapeHtml(q.id)} counter-${escapeHtml(q.id)} error-${escapeHtml(q.id)}">${escapeHtml(drafts[q.id] || '')}</textarea><p id="counter-${escapeHtml(q.id)}" data-counter aria-live="polite" aria-atomic="true">${Array.from(drafts[q.id] || '').length} / 300</p><p id="error-${escapeHtml(q.id)}" class="error" role="alert"></p></div></fieldset>`;
+    }).join('')}<p id="sectionError" class="error" role="alert"></p><div class="actions">${button('back', 'Back', true)}<button type="submit">See my results</button></div></form>`, 'Personalised section');
+    const form = document.getElementById('personalised');
+    SchoolWritten.bind(form, drafts);
+    const remember = () => { state.sectionAnswers = SchoolWritten.choices(form, section.questions); };
+    document.getElementById('back').onclick = () => { remember(); back(); };
+    form.onsubmit = async event => {
+      event.preventDefault(); remember();
+      if (section.questions.some(q => q.type === 'choice' && !state.sectionAnswers[q.id]?.length)) {
+        document.getElementById('sectionError').textContent = 'Please choose an answer for each question.'; return;
+      }
+      const written = SchoolWritten.read(form);
+      if (!written) return;
+      state.sectionWritten = written;
+      const submit = form.querySelector('[type=submit]');
+      submit.disabled = true; document.getElementById('back').disabled = true;
+      document.getElementById('sectionError').textContent = '';
+      const status = document.createElement('p'); status.setAttribute('role', 'status');
+      status.textContent = 'Reading your answers…'; form.append(status);
+      try { await complete(); }
+      catch {
+        status.remove(); submit.disabled = false; document.getElementById('back').disabled = false;
+        document.getElementById('sectionError').textContent = 'Your result could not be prepared. Please try again.';
+      }
+    };
+  }
+  window.SchoolPersonalised = { mount };
+}());

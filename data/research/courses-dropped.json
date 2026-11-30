@@ -1,0 +1,91 @@
+[
+  {
+    "id": "bds",
+    "reason": "No qualifying dated demand/growth/shortage claim was established. Registration totals, general health staffing and older dental vacancy notices do not meet the course-specific, 2023-or-later standard.",
+    "whatWasSearched": [
+      "site:pib.gov.in 2023 2024 2025 dentist dental surgeons shortage demand",
+      "site:dciindia.gov.in OR site:kerala.gov.in \"2024\" \"dentists\" \"shortage\""
+    ],
+    "rejectedSources": [
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2053070",
+      "https://dciindia.gov.in/DentistRegistered.aspx"
+    ]
+  },
+  {
+    "id": "optometry-degree",
+    "reason": "Owner decision D1 (2026-10-10): pre-dropped as too niche before research; do not relitigate.",
+    "whatWasSearched": []
+  },
+  {
+    "id": "bsc-agriculture",
+    "reason": "No qualifying dated degree-relevant demand claim was established. Farmer skill training and curriculum/employability discussion do not show growing demand for agricultural graduates; farm-worker forecasts were not generalized to this degree.",
+    "whatWasSearched": [
+      "site:pib.gov.in OR site:icar.gov.in 2023 2024 2025 agricultural graduates skilled manpower demand shortage",
+      "site:icar.gov.in agricultural graduates demand 2024 2025 manpower shortage"
+    ],
+    "rejectedSources": [
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2172960&lang=1&reg=3",
+      "https://icar.gov.in/sites/default/files/2023-05/agri-rise-magazine-2023.pdf"
+    ]
+  },
+  {
+    "id": "bsc-forestry",
+    "reason": "Owner decision D1 (2026-10-10): pre-dropped as too niche before research; do not relitigate.",
+    "whatWasSearched": []
+  },
+  {
+    "id": "company-secretary",
+    "reason": "No qualifying 2023-or-later growth, shortage or body-reported vacancy figure was established. Placement-drive schedules alone are insufficient; an experienced SIDBI post does not establish growing demand for newly qualified company secretaries.",
+    "whatWasSearched": [
+      "site:icsi.edu 2024 2025 company secretaries demand shortage vacancies",
+      "site:icsi.edu \"2025\" \"demand\" \"company secretaries\"",
+      "site:icsi.edu \"2025\" \"growing demand\"",
+      "site:icsi.edu \"2024\" \"opportunities\" \"placement\" \"members\""
+    ],
+    "rejectedSources": [
+      "https://www.icsi.edu/media/webmodules/placement/SmallIndustriesDevelopmentBankIndiaSIDBI05082024.pdf",
+      "https://www.icsi.edu/placement/megaplacementdrivei2024/"
+    ]
+  },
+  {
+    "id": "cost-management-accountancy",
+    "reason": "No qualifying dated demand claim could be verified. An indexed 2025 vacancy table returned 404 on retrieval; accessible/searchable placement schedules do not supply a verified demand/growth/shortage claim or vacancy total. The final additional Exa query hit its free rate limit and was not treated as a completed search.",
+    "whatWasSearched": [
+      "site:icmai.in 2024 2025 campus placement jobs offered demand cost accountants",
+      "site:icmai.in \"2025\" \"offers\" \"placement\"",
+      "site:icmai.in \"2024\" \"job offers\"",
+      "site:icmai.in \"2025\" \"vacancies\" \"150\"",
+      "site:icmai.in \"2025\" \"campus\" \"offers\""
+    ],
+    "rejectedSources": [
+      "https://icmai.in/CPT/placement/CPP_Dec_2024-II.php",
+      "https://icmai.in/ClntStudents/CampusPlacement?termId=6",
+      "https://www.icmai.in/ClntStudents/CampusPlacement?termId=1"
+    ]
+  },
+  {
+    "id": "ba-economics",
+    "reason": "No qualifying Course-relevant demand claim was established. Chief-economist macroeconomic forecasts and general jobs reports do not forecast demand for economists or establish growing employment for BA Economics graduates.",
+    "whatWasSearched": [
+      "site:pib.gov.in OR site:mospi.gov.in OR site:weforum.org 2023 2024 2025 economists demand jobs forecast"
+    ],
+    "rejectedSources": [
+      "https://www.weforum.org/publications/chief-economists-outlook-may-2025/"
+    ]
+  },
+  {
+    "id": "ba-english",
+    "reason": "Owner decision D1 (2026-10-10): pre-dropped as too niche before research; do not relitigate.",
+    "whatWasSearched": []
+  },
+  {
+    "id": "ba-journalism-masscomm",
+    "reason": "Owner decision D1 (2026-10-10): pre-dropped as too niche before research; do not relitigate.",
+    "whatWasSearched": []
+  },
+  {
+    "id": "bdes-product",
+    "reason": "Owner decision D1 (2026-10-10): pre-dropped as too niche before research; do not relitigate.",
+    "whatWasSearched": []
+  }
+]

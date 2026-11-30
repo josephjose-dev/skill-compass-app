@@ -1,0 +1,268 @@
+{
+  "meta": {
+    "name": "BVM Skill Compass — Editorial Minimalist Design DNA",
+    "description": "Quantified Design DNA derived from sort.to (Minimal Gallery) and Mobbin SaaS design patterns, tailored to BVM Holy Cross College brand identity and strict local accessibility standards.",
+    "source_references": [
+      "https://sort.to/?ref=minimal.gallery",
+      "https://minimal.gallery/sort/",
+      "Mobbin SaaS UI Design Patterns (Outseta CRM & Asana Home)"
+    ],
+    "created_at": "2026-10-07T15:45:00Z"
+  },
+  "design_system": {
+    "color": {
+      "palette_type": "editorial_minimalist_bvm",
+      "primary": {
+        "hex": "#182F41",
+        "role": "Deep BVM Navy — used for primary display typography, authoritative headings, and high-impact actions"
+      },
+      "secondary": {
+        "hex": "#0A5FA8",
+        "role": "BVM Royal Blue — used for active tabs, interactive links, primary buttons, and focus rings"
+      },
+      "accent": {
+        "hex": "#92210F",
+        "role": "BVM Crimson Maroon — used for authentic college brand identity, spotlight badges, and warm editorial accents"
+      },
+      "surface": {
+        "background": "#F8FAFC",
+        "card": "#FFFFFF",
+        "elevated": "#FFFFFF"
+      },
+      "neutral": {
+        "scale": [
+          "#FFFFFF",
+          "#F8FAFC",
+          "#F1F5F9",
+          "#E2E8F0",
+          "#CBD5E1",
+          "#94A3B8",
+          "#64748B",
+          "#475569",
+          "#1E293B",
+          "#0F1B26"
+        ],
+        "usage": "Backgrounds at #F8FAFC, crisp borders at #E2E8F0, muted metadata at #64748B, primary text at #0F1B26 and #182F41"
+      },
+      "semantic": {
+        "success": "#166534",
+        "warning": "#854D0E",
+        "error": "#991B1B",
+        "info": "#0A5FA8"
+      },
+      "contrast_strategy": "WCAG 2.2 AAA on primary text (> 7:1 against white and slate surfaces)"
+    },
+    "typography": {
+      "font_families": {
+        "heading": "\"Jost\", system-ui, -apple-system, sans-serif",
+        "body": "\"Jost\", system-ui, -apple-system, sans-serif",
+        "mono": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      },
+      "type_scale": {
+        "display": {
+          "size": "48px",
+          "weight": "500",
+          "line_height": "1.15",
+          "tracking": "-0.025em"
+        },
+        "heading_1": {
+          "size": "36px",
+          "weight": "500",
+          "line_height": "1.2",
+          "tracking": "-0.02em"
+        },
+        "heading_2": {
+          "size": "24px",
+          "weight": "600",
+          "line_height": "1.3",
+          "tracking": "-0.015em"
+        },
+        "heading_3": {
+          "size": "18px",
+          "weight": "600",
+          "line_height": "1.4",
+          "tracking": "-0.01em"
+        },
+        "body": {
+          "size": "16px",
+          "weight": "400",
+          "line_height": "1.6",
+          "tracking": "-0.005em"
+        },
+        "body_small": {
+          "size": "14px",
+          "weight": "400",
+          "line_height": "1.5",
+          "tracking": "0em"
+        },
+        "caption": {
+          "size": "12px",
+          "weight": "500",
+          "line_height": "1.4",
+          "tracking": "0.02em"
+        },
+        "overline": {
+          "size": "11px",
+          "weight": "700",
+          "line_height": "1.4",
+          "tracking": "0.06em"
+        }
+      },
+      "font_style_notes": "Self-hosted variable Jost font (/assets/fonts/jost-var.woff2) conforming to Rule W9 (zero external CDN requests). Calibrated letter-spacing and generous line-heights matching sort.to's distraction-free rhythm."
+    },
+    "spacing": {
+      "base_unit": "4px",
+      "scale": ["0px", "4px", "8px", "12px", "16px", "24px", "32px", "48px", "64px", "96px"],
+      "content_density": "comfortable_editorial",
+      "section_rhythm": "Generous vertical whitespace (64px to 96px between major sections) giving readers full cognitive breathing room"
+    },
+    "layout": {
+      "grid_system": "flexbox_and_css_grid",
+      "max_content_width": "1120px",
+      "columns": 12,
+      "gutter": "24px",
+      "breakpoints": {
+        "mobile": "640px",
+        "tablet": "768px",
+        "desktop": "1024px",
+        "wide": "1280px"
+      },
+      "alignment_tendency": "centered_editorial_hero_with_structured_card_grids"
+    },
+    "shape": {
+      "border_radius": {
+        "small": "6px",
+        "medium": "12px",
+        "large": "20px",
+        "pill": "9999px"
+      },
+      "border_usage": "Subtle, hairline 1px solid #E2E8F0 borders on white cards, replacing heavy shadows with crisp architectural boundaries",
+      "divider_style": "1px solid #F1F5F9"
+    },
+    "elevation": {
+      "shadow_style": "diffuse_ambient",
+      "levels": {
+        "low": "0 1px 2px 0 rgba(15, 27, 38, 0.04)",
+        "medium": "0 4px 16px -2px rgba(15, 27, 38, 0.05), 0 2px 4px -2px rgba(15, 27, 38, 0.03)",
+        "high": "0 20px 40px -10px rgba(15, 27, 38, 0.08)"
+      },
+      "depth_cues": "Borders and tonal contrast provide depth; shadows are purely ambient"
+    },
+    "iconography": {
+      "style": "clean_line_minimalist",
+      "stroke_weight": "1.75px to 2px",
+      "size_scale": ["14px", "18px", "24px", "32px"],
+      "preferred_set": "feather_lucide_style_inline_svg"
+    },
+    "motion": {
+      "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "duration_scale": {
+        "micro": "120ms",
+        "normal": "240ms",
+        "macro": "450ms"
+      },
+      "entrance_pattern": "Gentle upward fade (translateY(4px) -> 0 with opacity 0 -> 1)",
+      "exit_pattern": "Immediate fade with ease-out",
+      "philosophy": "Respects prefers-reduced-motion; micro-interactions feel tactile and responsive"
+    },
+    "components": {
+      "button_style": "Pill (rounded-full) or smooth rounded-md with crisp padding, high-contrast text, subtle hover lift, and accessible 3px focus rings",
+      "input_style": "1px #E2E8F0 border, #FFFFFF background, rounded-md, with #0A5FA8 focus border and soft ring",
+      "card_style": "Pure white surface (#FFFFFF), 1px solid #E2E8F0 border, 16px to 20px corner radius, generous 24px-32px padding, ambient elevation",
+      "navigation_pattern": "Clean top header with brand emblem, subtle links, and prominent pill action button",
+      "modal_style": "Slide-out dossier drawer with backdrop blur and sticky header",
+      "list_style": "Structured data rows with subtle hover highlight (#F8FAFC) and status dot badges",
+      "component_notes": "Interactive tags feature circular status dots (e.g., green dot for DIRECT BVM, slate dot for NATIONAL) matching sort.to device cards"
+    }
+  },
+  "design_style": {
+    "aesthetic": {
+      "mood": "Calm, intellectual, distraction-free, authoritative yet welcoming",
+      "visual_metaphor": "A bespoke academic guidance compass with modern editorial precision",
+      "era_influence": "Contemporary Swiss minimalism meets Scandinavian digital craft",
+      "genre": "High-End Educational Service / Modern SaaS",
+      "personality_traits": ["honest", "composed", "clear", "transparent", "supportive"],
+      "adjectives": ["distraction-free", "refined", "crisp", "understated", "academic"]
+    },
+    "visual_language": {
+      "complexity": "low",
+      "ornamentation": "minimal",
+      "whitespace_usage": "very_generous",
+      "visual_weight_distribution": "top_weighted_calm_hierarchy",
+      "focal_strategy": "typographic_scale_and_strategic_color_accents",
+      "contrast_level": "high_text_contrast_soft_surface_contrast",
+      "texture_usage": "flat_paper_clean_slate"
+    },
+    "composition": {
+      "hierarchy_method": "scale_contrast_and_weight_contrast",
+      "balance_type": "centered_hero_and_balanced_grid",
+      "flow_direction": "natural_vertical_narrative",
+      "grouping_strategy": "proximity_and_subtle_card_enclosures",
+      "negative_space_role": "active_content_separator"
+    },
+    "imagery": {
+      "photo_treatment": "natural_warmth_with_subtle_contrast",
+      "illustration_style": "clean_geometric_line_art",
+      "graphic_elements": "minimal_dividers_and_pill_badges",
+      "pattern_usage": "none",
+      "image_shape": "rounded_2xl_with_ambient_border"
+    },
+    "interaction_feel": {
+      "feedback_style": "tactile_micro_lift",
+      "hover_behavior": "subtle_border_darkening_and_1px_lift",
+      "transition_personality": "smooth_and_deliberate",
+      "loading_style": "skeleton_shimmer_and_clean_pulse",
+      "microinteraction_density": "moderate"
+    },
+    "brand_voice_in_ui": {
+      "tone": "Warm, encouraging, transparent, respectful of students' futures",
+      "formality": "professional_academic_approachable",
+      "cta_style": "direct_and_helpful",
+      "empty_state_approach": "informative_and_reassuring",
+      "error_tone": "clear_and_actionable"
+    }
+  },
+  "visual_effects": {
+    "overview": {
+      "effect_intensity": "subtle",
+      "performance_tier": "lightweight",
+      "fallback_strategy": "graceful_static_css_degradation",
+      "primary_technology": "pure_css_and_svg"
+    },
+    "background_effects": {
+      "type": "none",
+      "description": "Distraction-free solid and subtle slate surfaces; no intrusive animated backgrounds",
+      "technology": "css",
+      "params": {
+        "color_palette": ["#F8FAFC", "#FFFFFF"],
+        "speed": 0,
+        "density": 0,
+        "opacity": 1,
+        "blend_mode": "normal"
+      }
+    },
+    "particle_systems": {
+      "enabled": false
+    },
+    "3d_elements": {
+      "enabled": false
+    },
+    "shader_effects": {
+      "enabled": false
+    },
+    "scroll_effects": {
+      "parallax": {
+        "enabled": false
+      },
+      "scroll_triggered_animations": {
+        "enabled": true,
+        "trigger_points": ["viewport_entry"],
+        "animation_type": "gentle_fade_slide_up",
+        "scrub_behavior": "none"
+      },
+      "scroll_morphing": {
+        "enabled": false
+      }
+    }
+  }
+}

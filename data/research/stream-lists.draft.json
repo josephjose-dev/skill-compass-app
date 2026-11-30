@@ -1,0 +1,1462 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT_OWNER_REVIEW",
+  "preparedOn": "2026-10-26",
+  "cycle": "2026-27 planning; 2027-28 rules not confirmed",
+  "eligibilityBasis": "Current catalog.js eligibleGroups/requiresMaths; all 17 owner-undecided differences remain in pendingEligibility. Conditional suggestions reuse reviewed issue-64 official findings, fetched 2026-10-29; no current eligibility changed.",
+  "fitBasis": "Author proposals using catalog.js studyCore and scoring.js COURSE_SUBJECTS, supplemented by official content sources. Sources support content, never the proposed Yes/Partly boundary.",
+  "groups": [
+    {
+      "id": "bio_math",
+      "label": "Biology with Maths (PCMB)",
+      "subjects": [
+        "physics",
+        "chemistry",
+        "biology",
+        "maths"
+      ],
+      "yes": [
+        {
+          "courseId": "med",
+          "reason": "Biology and chemistry underpin clinical study.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "nursing",
+          "reason": "Biology underpins human anatomy and care.",
+          "source": "https://www.amrita.edu/program/b-sc-nursing/",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official content includes Applied Anatomy/Physiology, Biochemistry/Nutrition and Microbiology; proposed stream fit, not admission confirmation. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        },
+        {
+          "courseId": "bpt",
+          "reason": "Biology and physics connect to movement and rehabilitation.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "nutr",
+          "reason": "Biology and chemistry connect to nutrition.",
+          "source": "https://www.amrita.edu/program/b-sc-nutrition-and-dietetics-honours/",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official content includes anatomy, physiology, biochemistry, microbiology and therapeutic clinical nutrition; proposed stream fit only. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        },
+        {
+          "courseId": "bpharm",
+          "reason": "Chemistry and biology connect to medicines.",
+          "source": "https://www.amrita.edu/program/b-pharm/",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official content includes anatomy, pharmaceutical chemistry, biochemistry and remedial Biology/Maths. Curriculum content does not resolve Q-027 eligibility. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        },
+        {
+          "courseId": "biotech",
+          "reason": "Biology and chemistry underpin laboratory life science.",
+          "source": "https://www.amrita.edu/program/bsc-honours-biotechnology/",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official content includes developmental biology, tissue culture, molecular genetics and chemical biology; proposed stream fit only. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        },
+        {
+          "courseId": "coreeng",
+          "reason": "Physics and Maths underpin engineering.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "puresci",
+          "reason": "Physics and Maths continue directly.",
+          "source": "https://www.ignou.ac.in/schools/programme/BSCM",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official B.Sc content includes Calculus, Linear Algebra, Mechanics, Electricity/Magnetism and Waves/Optics. It does not verify the Space Tech part of the bundled catalog title. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        },
+        {
+          "courseId": "aiml",
+          "reason": "Maths underpins models and data analysis.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "stats",
+          "reason": "Maths continues into probability and inference.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "bca",
+          "reason": "Mathematical problem solving connects to software study.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCA_NEW",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official programme content supports computing study; this is not cycle-specific or nationwide admission proof. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "cyber",
+          "reason": "Logical problem solving connects to computing and security.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        }
+      ],
+      "partly": [
+        {
+          "courseId": "med",
+          "reason": "Biology and chemistry underpin clinical study.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "nursing",
+          "reason": "Biology underpins human anatomy and care.",
+          "source": "https://www.amrita.edu/program/b-sc-nursing/",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official content includes Applied Anatomy/Physiology, Biochemistry/Nutrition and Microbiology; proposed stream fit, not admission confirmation. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        },
+        {
+          "courseId": "bpt",
+          "reason": "Biology and physics connect to movement and rehabilitation.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "nutr",
+          "reason": "Biology and chemistry connect to nutrition.",
+          "source": "https://www.amrita.edu/program/b-sc-nutrition-and-dietetics-honours/",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official content includes anatomy, physiology, biochemistry, microbiology and therapeutic clinical nutrition; proposed stream fit only. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        },
+        {
+          "courseId": "bpharm",
+          "reason": "Chemistry and biology connect to medicines.",
+          "source": "https://www.amrita.edu/program/b-pharm/",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official content includes anatomy, pharmaceutical chemistry, biochemistry and remedial Biology/Maths. Curriculum content does not resolve Q-027 eligibility. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        },
+        {
+          "courseId": "biotech",
+          "reason": "Biology and chemistry underpin laboratory life science.",
+          "source": "https://www.amrita.edu/program/bsc-honours-biotechnology/",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official content includes developmental biology, tissue culture, molecular genetics and chemical biology; proposed stream fit only. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        },
+        {
+          "courseId": "coreeng",
+          "reason": "Physics and Maths underpin engineering.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "puresci",
+          "reason": "Physics and Maths continue directly.",
+          "source": "https://www.ignou.ac.in/schools/programme/BSCM",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official B.Sc content includes Calculus, Linear Algebra, Mechanics, Electricity/Magnetism and Waves/Optics. It does not verify the Space Tech part of the bundled catalog title. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        },
+        {
+          "courseId": "aiml",
+          "reason": "Maths underpins models and data analysis.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "stats",
+          "reason": "Maths continues into probability and inference.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "marine",
+          "reason": "Physics and Maths connect to navigation; geography and specialist marine study add new subjects.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "psych",
+          "reason": "Biological foundations connect to the study of behaviour.",
+          "source": "https://www.ignou.ac.in/schools/programme/BAFPC",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page supports human behaviour and psychology content; biology-to-psychology placement remains a judgement. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "bca",
+          "reason": "Mathematical problem solving connects to software study.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCA_NEW",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official programme content supports computing study; this is not cycle-specific or nationwide admission proof. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "cyber",
+          "reason": "Logical problem solving connects to computing and security.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "barch",
+          "reason": "Physics and Maths connect to structures, alongside new design skills.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "fintech",
+          "reason": "Quantitative analysis connects to finance, with new accounting study.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        }
+      ],
+      "pendingEligibility": [],
+      "notes": []
+    },
+    {
+      "id": "cs_math",
+      "label": "Computer Science with Maths (PCM/CS)",
+      "subjects": [
+        "physics",
+        "chemistry",
+        "maths",
+        "computer_science"
+      ],
+      "yes": [
+        {
+          "courseId": "aiml",
+          "reason": "Maths and computing underpin models and data analysis.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "cyber",
+          "reason": "Computing continues into networks and security.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "bca",
+          "reason": "Computing continues into software and databases.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCA_NEW",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official programme content supports computing study; this is not cycle-specific or nationwide admission proof. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "coreeng",
+          "reason": "Physics and Maths underpin engineering.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "puresci",
+          "reason": "Physics and Maths continue directly.",
+          "source": "https://www.ignou.ac.in/schools/programme/BSCM",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official B.Sc content includes Calculus, Linear Algebra, Mechanics, Electricity/Magnetism and Waves/Optics. It does not verify the Space Tech part of the bundled catalog title. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        },
+        {
+          "courseId": "stats",
+          "reason": "Maths continues into probability and inference.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        }
+      ],
+      "partly": [
+        {
+          "courseId": "aiml",
+          "reason": "Maths and computing underpin models and data analysis.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "cyber",
+          "reason": "Computing continues into networks and security.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "bca",
+          "reason": "Computing continues into software and databases.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCA_NEW",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official programme content supports computing study; this is not cycle-specific or nationwide admission proof. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "coreeng",
+          "reason": "Physics and Maths underpin engineering.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "puresci",
+          "reason": "Physics and Maths continue directly.",
+          "source": "https://www.ignou.ac.in/schools/programme/BSCM",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official B.Sc content includes Calculus, Linear Algebra, Mechanics, Electricity/Magnetism and Waves/Optics. It does not verify the Space Tech part of the bundled catalog title. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        },
+        {
+          "courseId": "stats",
+          "reason": "Maths continues into probability and inference.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "marine",
+          "reason": "Physics and Maths connect to navigation; geography and specialist marine study add new subjects.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "vfx",
+          "reason": "Computing connects to digital graphics, with new art skills.",
+          "source": "https://www.gku.ac.in/public/uploads/page_section_attributes/bsc-animation.pdf",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official syllabus includes Computer Fundamentals/programming concepts and digital animation tools. It does not require CS or establish Yes placement; PC+CS Yes is provisional. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "uiux",
+          "reason": "Digital systems connect to interface design, with new user-research skills.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "barch",
+          "reason": "Physics and Maths connect to structures, alongside new design skills.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "fintech",
+          "reason": "Computing and quantitative analysis connect to digital finance.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "bpharm",
+          "reason": "Chemistry connects to pharmaceutical study; biology would be new.",
+          "source": "https://www.amrita.edu/program/b-pharm/",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official content includes anatomy, pharmaceutical chemistry, biochemistry and remedial Biology/Maths. Curriculum content does not resolve Q-027 eligibility. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        }
+      ],
+      "pendingEligibility": [],
+      "notes": [
+        "The saved combination also covers PCM without CS. Computing Courses remain proposals via Maths; no assumption that every student studied CS. Owner decision D2."
+      ]
+    },
+    {
+      "id": "commerce_maths",
+      "label": "Commerce with Maths",
+      "subjects": [
+        "accountancy",
+        "business_studies",
+        "economics",
+        "maths"
+      ],
+      "yes": [
+        {
+          "courseId": "bcom",
+          "reason": "Accountancy continues into finance and accounting.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCOMF",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page lists accounting, business organisation, business Maths/statistics and economics; fit placement is an author proposal. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "bba",
+          "reason": "Business Studies continues into management.",
+          "source": "https://www.ignou.ac.in/schools/programme/BBA",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page lists accounting, management and business study; fit placement is an author proposal. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "fintech",
+          "reason": "Accountancy and Maths connect to financial analytics.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        }
+      ],
+      "partly": [
+        {
+          "courseId": "bcom",
+          "reason": "Accountancy continues into finance and accounting.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCOMF",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page lists accounting, business organisation, business Maths/statistics and economics; fit placement is an author proposal. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "bba",
+          "reason": "Business Studies continues into management.",
+          "source": "https://www.ignou.ac.in/schools/programme/BBA",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page lists accounting, management and business study; fit placement is an author proposal. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "fintech",
+          "reason": "Accountancy and Maths connect to financial analytics.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "civilservices",
+          "reason": "Economics connects to public policy, but politics adds a new subject.",
+          "source": "https://www.ignou.ac.in/schools/programme/BAM",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official BA page lists Economics, History, Political Science and Sociology; it does not establish the exact catalog degree or any civil-service outcome. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "stats",
+          "reason": "Maths connects to Statistics, but Kerala also needs Physics, Computer Science or Statistics, which this group lacks.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim. Fix round 2: Partly-only proposal. Reviewed eligibility evidence fetched 2026-10-29 says MGU accepts Maths or Statistics, whereas Kerala requires Maths plus Physics, Computer Science or Statistics. This Commerce combination lacks those companion subjects. Reused evidence, not independently fetched; see HANDOFF-30-research-log.md. Content source remains unconfirmed."
+        },
+        {
+          "courseId": "bca",
+          "reason": "Quantitative problem solving connects to software study.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCA_NEW",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official programme content supports computing study; this is not cycle-specific or nationwide admission proof. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "bhm",
+          "reason": "Business operations connect to hospitality management.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "aviation",
+          "reason": "Business operations connect to aviation management.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "sports",
+          "reason": "Business management connects to sports organisations.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "law",
+          "reason": "Commercial rules connect to legal study, with new legal methods.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        }
+      ],
+      "pendingEligibility": [],
+      "notes": []
+    },
+    {
+      "id": "commerce_ca",
+      "label": "Commerce with Computer Applications; no Maths",
+      "subjects": [
+        "accountancy",
+        "business_studies",
+        "economics",
+        "computer_applications"
+      ],
+      "yes": [
+        {
+          "courseId": "bcom",
+          "reason": "Accountancy continues into finance and accounting.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCOMF",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page lists accounting, business organisation, business Maths/statistics and economics; fit placement is an author proposal. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "bba",
+          "reason": "Business Studies continues into management.",
+          "source": "https://www.ignou.ac.in/schools/programme/BBA",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page lists accounting, management and business study; fit placement is an author proposal. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        }
+      ],
+      "partly": [
+        {
+          "courseId": "bcom",
+          "reason": "Accountancy continues into finance and accounting.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCOMF",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page lists accounting, business organisation, business Maths/statistics and economics; fit placement is an author proposal. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "bba",
+          "reason": "Business Studies continues into management.",
+          "source": "https://www.ignou.ac.in/schools/programme/BBA",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page lists accounting, management and business study; fit placement is an author proposal. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "civilservices",
+          "reason": "Economics connects to public policy, but politics adds a new subject.",
+          "source": "https://www.ignou.ac.in/schools/programme/BAM",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official BA page lists Economics, History, Political Science and Sociology; it does not establish the exact catalog degree or any civil-service outcome. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "bhm",
+          "reason": "Business operations connect to hospitality management.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "aviation",
+          "reason": "Business operations connect to aviation management.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "sports",
+          "reason": "Business management connects to sports organisations.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "law",
+          "reason": "Commercial rules connect to legal study, with new legal methods.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "vfx",
+          "reason": "Computer applications connect to digital production, with new art skills.",
+          "source": "https://www.gku.ac.in/public/uploads/page_section_attributes/bsc-animation.pdf",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official syllabus includes Computer Fundamentals/programming concepts and digital animation tools. It does not require CS or establish Yes placement; PC+CS Yes is provisional. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        }
+      ],
+      "pendingEligibility": [
+        {
+          "courseId": "bca",
+          "note": "Awaiting owner approval; remains outside both active lists. See suggestedPlacementIfOwnerFollowsSources.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Placement is conditional, not an eligibility decision. Content-fit source remains unconfirmed here; reviewed eligibility evidence is recorded separately. Rules vary by programme; 2027-28 is unconfirmed.",
+          "suggestedPlacementIfOwnerFollowsSources": {
+            "placement": "PARTLY",
+            "reason": "Computing is a close relative of Commerce. MGU accepts Accountancy; Kerala also accepts Computer Applications, but Accountancy alone is not listed there.",
+            "eligibilityEvidence": [
+              {
+                "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+                "fetchedOn": "2026-10-29",
+                "cycle": null,
+                "programme": "BCA Honours",
+                "rule": "At least one listed subject; Accountancy is an accepted alternative to Maths."
+              },
+              {
+                "source": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf",
+                "fetchedOn": "2026-10-29",
+                "cycle": "2026-27",
+                "programme": "BCA Computer Applications",
+                "rule": "At least one of Computer Science, Computer Applications, Maths, Informatics Practices or IT."
+              },
+              {
+                "source": "https://www.kannuruniversity.ac.in/media/documents/FYUg_-BCA_Data_Science_Programme_eligibility.pdf",
+                "fetchedOn": "2026-10-29",
+                "cycle": "2026-27",
+                "programme": "BCA Data Science",
+                "rule": "At least one of Computer Science, Maths, Computer Applications or Informatics Practices."
+              }
+            ],
+            "evidenceBasis": "Reused reviewed issue-64 dataset; not independently fetched in this fix round."
+          }
+        },
+        {
+          "courseId": "stats",
+          "note": "Awaiting owner approval; remains outside both active lists. See suggestedPlacementIfOwnerFollowsSources.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Placement is conditional, not an eligibility decision. Content-fit source remains unconfirmed here; reviewed eligibility evidence is recorded separately. Rules vary by programme; 2027-28 is unconfirmed.",
+          "suggestedPlacementIfOwnerFollowsSources": {
+            "placement": "EXCLUDED",
+            "reason": "This saved combination has neither Maths nor Statistics. MGU requires one of them; Kerala requires Maths plus Physics, Computer Science or Statistics.",
+            "eligibilityEvidence": [
+              {
+                "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+                "fetchedOn": "2026-10-29",
+                "cycle": null,
+                "programme": "BSc Statistics",
+                "rule": "Maths or Statistics at Plus Two."
+              },
+              {
+                "source": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf",
+                "fetchedOn": "2026-10-29",
+                "cycle": "2026-27",
+                "programme": "BSc Statistics",
+                "rule": "Maths and at least one of Physics, Computer Science or Statistics."
+              }
+            ],
+            "evidenceBasis": "Reused reviewed issue-64 dataset; not independently fetched in this fix round."
+          }
+        },
+        {
+          "courseId": "fintech",
+          "note": "Awaiting owner approval; remains outside both active lists. See suggestedPlacementIfOwnerFollowsSources.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Placement is conditional, not an eligibility decision. Content-fit source remains unconfirmed here; reviewed eligibility evidence is recorded separately. Rules vary by programme; 2027-28 is unconfirmed.",
+          "suggestedPlacementIfOwnerFollowsSources": {
+            "placement": "YES",
+            "reason": "Commerce directly supports financial study. Sacred Heart has a no-Maths route; its other-subject route has a minimum-mark condition. This related programme does not verify the catalog International Finance/ACCA bundle.",
+            "eligibilityEvidence": [
+              {
+                "source": "https://www.shcollege.ac.in/wp-content/uploads/SHC_UG_Prospectus_2026.pdf",
+                "fetchedOn": "2026-10-29",
+                "cycle": "2026-27",
+                "programme": "BCom Honours FinTech and Digital Finance",
+                "rule": "Plus Two with commerce subjects, or another subject combination meeting the 45% aggregate alternative."
+              }
+            ],
+            "evidenceBasis": "Reused reviewed issue-64 dataset; not independently fetched in this fix round."
+          }
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "pc_cs",
+      "label": "Physics, Chemistry and Computer Science; no Maths/Biology",
+      "subjects": [
+        "physics",
+        "chemistry",
+        "computer_science"
+      ],
+      "yes": [
+        {
+          "courseId": "vfx",
+          "reason": "Provisional: computing connects to digital graphics and animation tools.",
+          "source": "https://www.gku.ac.in/public/uploads/page_section_attributes/bsc-animation.pdf",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official syllabus includes Computer Fundamentals/programming concepts and digital animation tools. It does not require CS or establish Yes placement; PC+CS Yes is provisional. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        }
+      ],
+      "partly": [
+        {
+          "courseId": "vfx",
+          "reason": "Provisional: computing connects to digital graphics and animation tools.",
+          "source": "https://www.gku.ac.in/public/uploads/page_section_attributes/bsc-animation.pdf",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official syllabus includes Computer Fundamentals/programming concepts and digital animation tools. It does not require CS or establish Yes placement; PC+CS Yes is provisional. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "uiux",
+          "reason": "Digital workflows connect to interface prototyping, with new design skills.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "vc",
+          "reason": "Digital media tools connect to editing, with new storytelling skills.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        }
+      ],
+      "pendingEligibility": [
+        {
+          "courseId": "bca",
+          "note": "Awaiting owner approval; remains outside both active lists. See suggestedPlacementIfOwnerFollowsSources.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Placement is conditional, not an eligibility decision. Content-fit source remains unconfirmed here; reviewed eligibility evidence is recorded separately. Rules vary by programme; 2027-28 is unconfirmed.",
+          "suggestedPlacementIfOwnerFollowsSources": {
+            "placement": "YES",
+            "reason": "Computer Science directly supports computing study; both MGU and Kerala accept it without Maths.",
+            "eligibilityEvidence": [
+              {
+                "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+                "fetchedOn": "2026-10-29",
+                "cycle": null,
+                "programme": "BCA Honours",
+                "rule": "At least one listed subject; Accountancy is an accepted alternative to Maths."
+              },
+              {
+                "source": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf",
+                "fetchedOn": "2026-10-29",
+                "cycle": "2026-27",
+                "programme": "BCA Computer Applications",
+                "rule": "At least one of Computer Science, Computer Applications, Maths, Informatics Practices or IT."
+              },
+              {
+                "source": "https://www.kannuruniversity.ac.in/media/documents/FYUg_-BCA_Data_Science_Programme_eligibility.pdf",
+                "fetchedOn": "2026-10-29",
+                "cycle": "2026-27",
+                "programme": "BCA Data Science",
+                "rule": "At least one of Computer Science, Maths, Computer Applications or Informatics Practices."
+              }
+            ],
+            "evidenceBasis": "Reused reviewed issue-64 dataset; not independently fetched in this fix round."
+          }
+        },
+        {
+          "courseId": "cyber",
+          "note": "Awaiting owner approval; remains outside both active lists. See suggestedPlacementIfOwnerFollowsSources.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Placement is conditional, not an eligibility decision. Content-fit source remains unconfirmed here; reviewed eligibility evidence is recorded separately. Rules vary by programme; 2027-28 is unconfirmed.",
+          "suggestedPlacementIfOwnerFollowsSources": {
+            "placement": "EXCLUDED",
+            "reason": "The MGU Cyber Forensics rule appears to require Maths separately; this combination has no Maths. Other Cyber Security programmes remain unconfirmed.",
+            "eligibilityEvidence": [
+              {
+                "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+                "fetchedOn": "2026-10-29",
+                "cycle": null,
+                "programme": "BSc Cyber Forensics",
+                "rule": "Any three of Physics, Chemistry, Maths, Biology and Computer Science; Maths also required separately."
+              }
+            ],
+            "evidenceBasis": "Reused reviewed issue-64 dataset; not independently fetched in this fix round."
+          }
+        },
+        {
+          "courseId": "stats",
+          "note": "Awaiting owner approval; remains outside both active lists. See suggestedPlacementIfOwnerFollowsSources.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Placement is conditional, not an eligibility decision. Content-fit source remains unconfirmed here; reviewed eligibility evidence is recorded separately. Rules vary by programme; 2027-28 is unconfirmed.",
+          "suggestedPlacementIfOwnerFollowsSources": {
+            "placement": "EXCLUDED",
+            "reason": "This saved combination has neither Maths nor Statistics. MGU requires one of them; Kerala requires Maths plus Physics, Computer Science or Statistics.",
+            "eligibilityEvidence": [
+              {
+                "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+                "fetchedOn": "2026-10-29",
+                "cycle": null,
+                "programme": "BSc Statistics",
+                "rule": "Maths or Statistics at Plus Two."
+              },
+              {
+                "source": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf",
+                "fetchedOn": "2026-10-29",
+                "cycle": "2026-27",
+                "programme": "BSc Statistics",
+                "rule": "Maths and at least one of Physics, Computer Science or Statistics."
+              }
+            ],
+            "evidenceBasis": "Reused reviewed issue-64 dataset; not independently fetched in this fix round."
+          }
+        },
+        {
+          "courseId": "fintech",
+          "note": "Awaiting owner approval; remains outside both active lists. See suggestedPlacementIfOwnerFollowsSources.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Placement is conditional, not an eligibility decision. Content-fit source remains unconfirmed here; reviewed eligibility evidence is recorded separately. Rules vary by programme; 2027-28 is unconfirmed.",
+          "suggestedPlacementIfOwnerFollowsSources": {
+            "placement": "PARTLY",
+            "reason": "Computing connects to digital finance, with finance as a new subject. Sacred Heart has a no-Maths route; its other-subject route has a minimum-mark condition. This related programme does not verify the catalog International Finance/ACCA bundle.",
+            "eligibilityEvidence": [
+              {
+                "source": "https://www.shcollege.ac.in/wp-content/uploads/SHC_UG_Prospectus_2026.pdf",
+                "fetchedOn": "2026-10-29",
+                "cycle": "2026-27",
+                "programme": "BCom Honours FinTech and Digital Finance",
+                "rule": "Plus Two with commerce subjects, or another subject combination meeting the 45% aggregate alternative."
+              }
+            ],
+            "evidenceBasis": "Reused reviewed issue-64 dataset; not independently fetched in this fix round."
+          }
+        },
+        {
+          "courseId": "bpharm",
+          "note": "Awaiting owner approval; remains outside both active lists. See suggestedPlacementIfOwnerFollowsSources.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Placement is conditional, not an eligibility decision. Content-fit source remains unconfirmed here; reviewed eligibility evidence is recorded separately. Rules vary by programme; 2027-28 is unconfirmed.",
+          "suggestedPlacementIfOwnerFollowsSources": {
+            "placement": "EXCLUDED",
+            "reason": "Physics and Chemistry alone do not meet the rule: Biology or Maths is also needed.",
+            "eligibilityEvidence": [
+              {
+                "source": "https://www.cee.kerala.gov.in/keam2026/pdf/Prospectus.pdf",
+                "fetchedOn": "2026-10-29",
+                "cycle": "2026-27",
+                "programme": "BPharm",
+                "rule": "English, Physics and Chemistry, with Maths or Biology, passed individually."
+              },
+              {
+                "source": "https://www.pci.nic.in/pdf/B.Pharm%20Regulations.pdf",
+                "fetchedOn": "2026-10-29",
+                "cycle": null,
+                "programme": "BPharm",
+                "rule": "English, Physics and Chemistry, with Maths or Biology, passed individually."
+              }
+            ],
+            "evidenceBasis": "Reused reviewed issue-64 dataset; not independently fetched in this fix round."
+          }
+        }
+      ],
+      "notes": [
+        "Owner decision D1: VFX is a provisional Yes based on computing/digital graphics, not a CS admission prerequisite. BCA and Cyber remain pending; do not use this draft at runtime."
+      ]
+    },
+    {
+      "id": "bio",
+      "label": "Biology without Maths (PCB)",
+      "subjects": [
+        "physics",
+        "chemistry",
+        "biology"
+      ],
+      "yes": [
+        {
+          "courseId": "med",
+          "reason": "Biology and chemistry underpin clinical study.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "nursing",
+          "reason": "Biology underpins human anatomy and care.",
+          "source": "https://www.amrita.edu/program/b-sc-nursing/",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official content includes Applied Anatomy/Physiology, Biochemistry/Nutrition and Microbiology; proposed stream fit, not admission confirmation. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        },
+        {
+          "courseId": "bpt",
+          "reason": "Biology and physics connect to movement and rehabilitation.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "nutr",
+          "reason": "Biology and chemistry connect to nutrition.",
+          "source": "https://www.amrita.edu/program/b-sc-nutrition-and-dietetics-honours/",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official content includes anatomy, physiology, biochemistry, microbiology and therapeutic clinical nutrition; proposed stream fit only. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        },
+        {
+          "courseId": "bpharm",
+          "reason": "Chemistry and biology connect to medicines.",
+          "source": "https://www.amrita.edu/program/b-pharm/",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official content includes anatomy, pharmaceutical chemistry, biochemistry and remedial Biology/Maths. Curriculum content does not resolve Q-027 eligibility. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        },
+        {
+          "courseId": "biotech",
+          "reason": "Biology and chemistry underpin laboratory life science.",
+          "source": "https://www.amrita.edu/program/bsc-honours-biotechnology/",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official content includes developmental biology, tissue culture, molecular genetics and chemical biology; proposed stream fit only. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        }
+      ],
+      "partly": [
+        {
+          "courseId": "med",
+          "reason": "Biology and chemistry underpin clinical study.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "nursing",
+          "reason": "Biology underpins human anatomy and care.",
+          "source": "https://www.amrita.edu/program/b-sc-nursing/",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official content includes Applied Anatomy/Physiology, Biochemistry/Nutrition and Microbiology; proposed stream fit, not admission confirmation. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        },
+        {
+          "courseId": "bpt",
+          "reason": "Biology and physics connect to movement and rehabilitation.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "nutr",
+          "reason": "Biology and chemistry connect to nutrition.",
+          "source": "https://www.amrita.edu/program/b-sc-nutrition-and-dietetics-honours/",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official content includes anatomy, physiology, biochemistry, microbiology and therapeutic clinical nutrition; proposed stream fit only. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        },
+        {
+          "courseId": "bpharm",
+          "reason": "Chemistry and biology connect to medicines.",
+          "source": "https://www.amrita.edu/program/b-pharm/",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official content includes anatomy, pharmaceutical chemistry, biochemistry and remedial Biology/Maths. Curriculum content does not resolve Q-027 eligibility. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        },
+        {
+          "courseId": "biotech",
+          "reason": "Biology and chemistry underpin laboratory life science.",
+          "source": "https://www.amrita.edu/program/bsc-honours-biotechnology/",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official content includes developmental biology, tissue culture, molecular genetics and chemical biology; proposed stream fit only. Actually read via Jina on 2026-10-26; intake cycle unconfirmed."
+        },
+        {
+          "courseId": "psych",
+          "reason": "Biological foundations connect to the study of behaviour.",
+          "source": "https://www.ignou.ac.in/schools/programme/BAFPC",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page supports human behaviour and psychology content; biology-to-psychology placement remains a judgement. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        }
+      ],
+      "pendingEligibility": [
+        {
+          "courseId": "cyber",
+          "note": "Awaiting owner approval; remains outside both active lists. See suggestedPlacementIfOwnerFollowsSources.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Placement is conditional, not an eligibility decision. Content-fit source remains unconfirmed here; reviewed eligibility evidence is recorded separately. Rules vary by programme; 2027-28 is unconfirmed.",
+          "suggestedPlacementIfOwnerFollowsSources": {
+            "placement": "EXCLUDED",
+            "reason": "The MGU Cyber Forensics rule appears to require Maths separately; this combination has no Maths. Other Cyber Security programmes remain unconfirmed.",
+            "eligibilityEvidence": [
+              {
+                "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+                "fetchedOn": "2026-10-29",
+                "cycle": null,
+                "programme": "BSc Cyber Forensics",
+                "rule": "Any three of Physics, Chemistry, Maths, Biology and Computer Science; Maths also required separately."
+              }
+            ],
+            "evidenceBasis": "Reused reviewed issue-64 dataset; not independently fetched in this fix round."
+          }
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "commerce_plain",
+      "label": "Commerce without Maths or Computer Applications",
+      "subjects": [
+        "accountancy",
+        "business_studies",
+        "economics"
+      ],
+      "yes": [
+        {
+          "courseId": "bcom",
+          "reason": "Accountancy continues into finance and accounting.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCOMF",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page lists accounting, business organisation, business Maths/statistics and economics; fit placement is an author proposal. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "bba",
+          "reason": "Business Studies continues into management.",
+          "source": "https://www.ignou.ac.in/schools/programme/BBA",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page lists accounting, management and business study; fit placement is an author proposal. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        }
+      ],
+      "partly": [
+        {
+          "courseId": "bcom",
+          "reason": "Accountancy continues into finance and accounting.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCOMF",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page lists accounting, business organisation, business Maths/statistics and economics; fit placement is an author proposal. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "bba",
+          "reason": "Business Studies continues into management.",
+          "source": "https://www.ignou.ac.in/schools/programme/BBA",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page lists accounting, management and business study; fit placement is an author proposal. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "civilservices",
+          "reason": "Economics connects to public policy, but politics adds a new subject.",
+          "source": "https://www.ignou.ac.in/schools/programme/BAM",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official BA page lists Economics, History, Political Science and Sociology; it does not establish the exact catalog degree or any civil-service outcome. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "bhm",
+          "reason": "Business operations connect to hospitality management.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "aviation",
+          "reason": "Business operations connect to aviation management.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "sports",
+          "reason": "Business management connects to sports organisations.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "law",
+          "reason": "Commercial rules connect to legal study, with new legal methods.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        }
+      ],
+      "pendingEligibility": [
+        {
+          "courseId": "bca",
+          "note": "Awaiting owner approval; remains outside both active lists. See suggestedPlacementIfOwnerFollowsSources.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Placement is conditional, not an eligibility decision. Content-fit source remains unconfirmed here; reviewed eligibility evidence is recorded separately. Rules vary by programme; 2027-28 is unconfirmed.",
+          "suggestedPlacementIfOwnerFollowsSources": {
+            "placement": "PARTLY",
+            "reason": "Computing is a close relative of Commerce. Suggest Partly for the MGU route, which accepts Accountancy; Accountancy alone does not meet the checked Kerala rule.",
+            "eligibilityEvidence": [
+              {
+                "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+                "fetchedOn": "2026-10-29",
+                "cycle": null,
+                "programme": "BCA Honours",
+                "rule": "At least one listed subject; Accountancy is an accepted alternative to Maths."
+              },
+              {
+                "source": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf",
+                "fetchedOn": "2026-10-29",
+                "cycle": "2026-27",
+                "programme": "BCA Computer Applications",
+                "rule": "At least one of Computer Science, Computer Applications, Maths, Informatics Practices or IT."
+              },
+              {
+                "source": "https://www.kannuruniversity.ac.in/media/documents/FYUg_-BCA_Data_Science_Programme_eligibility.pdf",
+                "fetchedOn": "2026-10-29",
+                "cycle": "2026-27",
+                "programme": "BCA Data Science",
+                "rule": "At least one of Computer Science, Maths, Computer Applications or Informatics Practices."
+              }
+            ],
+            "evidenceBasis": "Reused reviewed issue-64 dataset; not independently fetched in this fix round."
+          }
+        },
+        {
+          "courseId": "stats",
+          "note": "Awaiting owner approval; remains outside both active lists. See suggestedPlacementIfOwnerFollowsSources.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Placement is conditional, not an eligibility decision. Content-fit source remains unconfirmed here; reviewed eligibility evidence is recorded separately. Rules vary by programme; 2027-28 is unconfirmed.",
+          "suggestedPlacementIfOwnerFollowsSources": {
+            "placement": "EXCLUDED",
+            "reason": "This saved combination has neither Maths nor Statistics. MGU requires one of them; Kerala requires Maths plus Physics, Computer Science or Statistics.",
+            "eligibilityEvidence": [
+              {
+                "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+                "fetchedOn": "2026-10-29",
+                "cycle": null,
+                "programme": "BSc Statistics",
+                "rule": "Maths or Statistics at Plus Two."
+              },
+              {
+                "source": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf",
+                "fetchedOn": "2026-10-29",
+                "cycle": "2026-27",
+                "programme": "BSc Statistics",
+                "rule": "Maths and at least one of Physics, Computer Science or Statistics."
+              }
+            ],
+            "evidenceBasis": "Reused reviewed issue-64 dataset; not independently fetched in this fix round."
+          }
+        },
+        {
+          "courseId": "fintech",
+          "note": "Awaiting owner approval; remains outside both active lists. See suggestedPlacementIfOwnerFollowsSources.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Placement is conditional, not an eligibility decision. Content-fit source remains unconfirmed here; reviewed eligibility evidence is recorded separately. Rules vary by programme; 2027-28 is unconfirmed.",
+          "suggestedPlacementIfOwnerFollowsSources": {
+            "placement": "YES",
+            "reason": "Commerce directly supports financial study. Sacred Heart has a no-Maths route; its other-subject route has a minimum-mark condition. This related programme does not verify the catalog International Finance/ACCA bundle.",
+            "eligibilityEvidence": [
+              {
+                "source": "https://www.shcollege.ac.in/wp-content/uploads/SHC_UG_Prospectus_2026.pdf",
+                "fetchedOn": "2026-10-29",
+                "cycle": "2026-27",
+                "programme": "BCom Honours FinTech and Digital Finance",
+                "rule": "Plus Two with commerce subjects, or another subject combination meeting the 45% aggregate alternative."
+              }
+            ],
+            "evidenceBasis": "Reused reviewed issue-64 dataset; not independently fetched in this fix round."
+          }
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "humanities",
+      "label": "Humanities without Maths",
+      "subjects": [
+        "history",
+        "political_science",
+        "economics",
+        "sociology",
+        "psychology"
+      ],
+      "yes": [
+        {
+          "courseId": "bsw",
+          "reason": "Sociology connects to communities and social work.",
+          "source": "https://www.ignou.ac.in/schools/programme/BFSW",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page supports social/community/counselling content; fit placement is an author proposal. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "psych",
+          "reason": "Psychology continues into the study of behaviour.",
+          "source": "https://www.ignou.ac.in/schools/programme/BAFPC",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page supports human behaviour and psychology content; biology-to-psychology placement remains a judgement. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "law",
+          "reason": "Political Science connects to constitutions and legal institutions.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "civilservices",
+          "reason": "Economics and Political Science connect to public policy.",
+          "source": "https://www.ignou.ac.in/schools/programme/BAM",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official BA page lists Economics, History, Political Science and Sociology; it does not establish the exact catalog degree or any civil-service outcome. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        }
+      ],
+      "partly": [
+        {
+          "courseId": "bsw",
+          "reason": "Sociology connects to communities and social work.",
+          "source": "https://www.ignou.ac.in/schools/programme/BFSW",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page supports social/community/counselling content; fit placement is an author proposal. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "psych",
+          "reason": "Psychology continues into the study of behaviour.",
+          "source": "https://www.ignou.ac.in/schools/programme/BAFPC",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page supports human behaviour and psychology content; biology-to-psychology placement remains a judgement. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "law",
+          "reason": "Political Science connects to constitutions and legal institutions.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "civilservices",
+          "reason": "Economics and Political Science connect to public policy.",
+          "source": "https://www.ignou.ac.in/schools/programme/BAM",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official BA page lists Economics, History, Political Science and Sociology; it does not establish the exact catalog degree or any civil-service outcome. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "vc",
+          "reason": "Social observation and communication connect to media storytelling.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "uiux",
+          "reason": "Psychology connects to user research, with new design skills.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "bba",
+          "reason": "People and society subjects connect to organisational behaviour.",
+          "source": "https://www.ignou.ac.in/schools/programme/BBA",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page lists accounting, management and business study; fit placement is an author proposal. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        }
+      ],
+      "pendingEligibility": [],
+      "notes": [
+        "These subjects describe a family of elective sets, not subjects every student took. Owner decision D5: approve elective-dependent Yes entries or split this family before runtime."
+      ]
+    },
+    {
+      "id": "humanities_maths",
+      "label": "Humanities with Maths",
+      "subjects": [
+        "history",
+        "political_science",
+        "economics",
+        "sociology",
+        "psychology",
+        "maths"
+      ],
+      "yes": [
+        {
+          "courseId": "bsw",
+          "reason": "Sociology connects to communities and social work.",
+          "source": "https://www.ignou.ac.in/schools/programme/BFSW",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page supports social/community/counselling content; fit placement is an author proposal. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "psych",
+          "reason": "Psychology continues into the study of behaviour.",
+          "source": "https://www.ignou.ac.in/schools/programme/BAFPC",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page supports human behaviour and psychology content; biology-to-psychology placement remains a judgement. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "law",
+          "reason": "Political Science connects to constitutions and legal institutions.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "civilservices",
+          "reason": "Economics and Political Science connect to public policy.",
+          "source": "https://www.ignou.ac.in/schools/programme/BAM",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official BA page lists Economics, History, Political Science and Sociology; it does not establish the exact catalog degree or any civil-service outcome. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        }
+      ],
+      "partly": [
+        {
+          "courseId": "bsw",
+          "reason": "Sociology connects to communities and social work.",
+          "source": "https://www.ignou.ac.in/schools/programme/BFSW",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page supports social/community/counselling content; fit placement is an author proposal. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "psych",
+          "reason": "Psychology continues into the study of behaviour.",
+          "source": "https://www.ignou.ac.in/schools/programme/BAFPC",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page supports human behaviour and psychology content; biology-to-psychology placement remains a judgement. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "law",
+          "reason": "Political Science connects to constitutions and legal institutions.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "civilservices",
+          "reason": "Economics and Political Science connect to public policy.",
+          "source": "https://www.ignou.ac.in/schools/programme/BAM",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official BA page lists Economics, History, Political Science and Sociology; it does not establish the exact catalog degree or any civil-service outcome. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "vc",
+          "reason": "Social observation and communication connect to media storytelling.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "uiux",
+          "reason": "Psychology connects to user research, with new design skills.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Proposed fit inferred from catalog.js studyCore and scoring.js COURSE_SUBJECTS; official content evidence not confirmed for this Course. Not an eligibility claim."
+        },
+        {
+          "courseId": "bba",
+          "reason": "People and society subjects connect to organisational behaviour.",
+          "source": "https://www.ignou.ac.in/schools/programme/BBA",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page lists accounting, management and business study; fit placement is an author proposal. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        },
+        {
+          "courseId": "bcom",
+          "reason": "Maths and Economics connect to quantitative commerce, with new accounting study.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCOMF",
+          "fetchedOn": "2026-10-26",
+          "notes": "Official page lists accounting, business organisation, business Maths/statistics and economics; fit placement is an author proposal. Read 2026-10-26; curriculum content only, current admission cycle not confirmed."
+        }
+      ],
+      "pendingEligibility": [
+        {
+          "courseId": "aiml",
+          "note": "Awaiting owner approval; remains outside both active lists. See suggestedPlacementIfOwnerFollowsSources.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Placement is conditional, not an eligibility decision. Content-fit source remains unconfirmed here; reviewed eligibility evidence is recorded separately. Rules vary by programme; 2027-28 is unconfirmed.",
+          "suggestedPlacementIfOwnerFollowsSources": {
+            "placement": "EXCLUDED",
+            "reason": "Maths alone is insufficient: the MGU BSc route needs a science stream, while the BTech route needs Physics and Maths.",
+            "eligibilityEvidence": [
+              {
+                "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+                "fetchedOn": "2026-10-29",
+                "cycle": null,
+                "programme": "BSc AI and Data Science",
+                "rule": "Science stream with Maths, Computer Science or Informatics Practices."
+              },
+              {
+                "source": "https://www.cee.kerala.gov.in/keam2026/pdf/Prospectus.pdf",
+                "fetchedOn": "2026-10-29",
+                "cycle": "2026-27",
+                "programme": "BTech route",
+                "rule": "Physics and Maths; Chemistry, or the specified ordered replacements when not studied."
+              }
+            ],
+            "evidenceBasis": "Reused reviewed issue-64 dataset; not independently fetched in this fix round."
+          }
+        },
+        {
+          "courseId": "barch",
+          "note": "Awaiting owner approval; remains outside both active lists. See suggestedPlacementIfOwnerFollowsSources.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Placement is conditional, not an eligibility decision. Content-fit source remains unconfirmed here; reviewed eligibility evidence is recorded separately. Rules vary by programme; 2027-28 is unconfirmed.",
+          "suggestedPlacementIfOwnerFollowsSources": {
+            "placement": "EXCLUDED",
+            "reason": "This Humanities combination has Maths but no Physics; the sourced Plus Two route needs both.",
+            "eligibilityEvidence": [
+              {
+                "source": "https://www.cee.kerala.gov.in/keam2026/pdf/Prospectus.pdf",
+                "fetchedOn": "2026-10-29",
+                "cycle": "2026-27",
+                "programme": "BArch, 10+2 route",
+                "rule": "10+2: Physics and Maths plus one listed third subject."
+              },
+              {
+                "source": "https://www.nata.in/assets/pdf/Final-NATA-BROCHURE-2026.pdf",
+                "fetchedOn": "2026-10-29",
+                "cycle": "2026-27",
+                "programme": "BArch eligibility, 10+2 route",
+                "rule": "10+2: Physics and Maths plus one listed third subject."
+              }
+            ],
+            "evidenceBasis": "Reused reviewed issue-64 dataset; not independently fetched in this fix round."
+          }
+        },
+        {
+          "courseId": "coreeng",
+          "note": "Awaiting owner approval; remains outside both active lists. See suggestedPlacementIfOwnerFollowsSources.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Placement is conditional, not an eligibility decision. Content-fit source remains unconfirmed here; reviewed eligibility evidence is recorded separately. Rules vary by programme; 2027-28 is unconfirmed.",
+          "suggestedPlacementIfOwnerFollowsSources": {
+            "placement": "EXCLUDED",
+            "reason": "This Humanities combination has Maths but no Physics; the sourced Plus Two route needs both.",
+            "eligibilityEvidence": [
+              {
+                "source": "https://www.cee.kerala.gov.in/keam2026/pdf/Prospectus.pdf",
+                "fetchedOn": "2026-10-29",
+                "cycle": "2026-27",
+                "programme": "BTech",
+                "rule": "Physics and Maths; Chemistry, or the specified ordered replacements when not studied."
+              }
+            ],
+            "evidenceBasis": "Reused reviewed issue-64 dataset; not independently fetched in this fix round."
+          }
+        },
+        {
+          "courseId": "puresci",
+          "note": "Awaiting owner approval; remains outside both active lists. See suggestedPlacementIfOwnerFollowsSources.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Placement is conditional, not an eligibility decision. Content-fit source remains unconfirmed here; reviewed eligibility evidence is recorded separately. Rules vary by programme; 2027-28 is unconfirmed.",
+          "suggestedPlacementIfOwnerFollowsSources": {
+            "placement": "YES_MATHS_ONLY",
+            "reason": "Suggest Yes only for MGU BSc Mathematics, which accepts Maths without a science-group restriction. Physics needs Physics; Kerala Mathematics needs a science group; Space Tech is unverified. Do not unlock the whole bundled Course.",
+            "eligibilityEvidence": [
+              {
+                "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+                "fetchedOn": "2026-10-29",
+                "cycle": null,
+                "programme": "BSc Mathematics",
+                "rule": "Maths as optional subject, including Maths in Commerce group."
+              },
+              {
+                "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+                "fetchedOn": "2026-10-29",
+                "cycle": null,
+                "programme": "BSc Physics",
+                "rule": "Physics as an optional subject at Plus Two."
+              },
+              {
+                "source": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf",
+                "fetchedOn": "2026-10-29",
+                "cycle": "2026-27",
+                "programme": "BSc Mathematics",
+                "rule": "Science group with Maths."
+              },
+              {
+                "source": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf",
+                "fetchedOn": "2026-10-29",
+                "cycle": "2026-27",
+                "programme": "BSc Physics",
+                "rule": "Science group with Physics."
+              }
+            ],
+            "evidenceBasis": "Reused reviewed issue-64 dataset; not independently fetched in this fix round."
+          }
+        },
+        {
+          "courseId": "marine",
+          "note": "Awaiting owner approval; remains outside both active lists. See suggestedPlacementIfOwnerFollowsSources.",
+          "source": null,
+          "fetchedOn": null,
+          "notes": "Placement is conditional, not an eligibility decision. Content-fit source remains unconfirmed here; reviewed eligibility evidence is recorded separately. Rules vary by programme; 2027-28 is unconfirmed.",
+          "suggestedPlacementIfOwnerFollowsSources": {
+            "placement": "EXCLUDED",
+            "reason": "This Humanities combination has Maths but no Physics; the sourced route needs both. Marine evidence covers IMU Nautical Science, not the whole bundled Course.",
+            "eligibilityEvidence": [
+              {
+                "source": "https://www.imu.edu.in/imunew/course-programs?course=8",
+                "fetchedOn": "2026-10-29",
+                "cycle": null,
+                "programme": "BSc Nautical Science",
+                "rule": "Physics, Chemistry and Maths compulsory, with English at 10+2."
+              }
+            ],
+            "evidenceBasis": "Reused reviewed issue-64 dataset; not independently fetched in this fix round."
+          }
+        }
+      ],
+      "notes": [
+        "These subjects describe a family of elective sets, not subjects every student took. Owner decision D5: approve elective-dependent Yes entries or split this family before runtime."
+      ]
+    }
+  ],
+  "notes": [
+    "Yes is stream-only; Partly contains every Yes Course plus close relatives; No remains any eligible Course. This draft does not change runtime.",
+    "No ranking order or college preference is implied by array order.",
+    "No salary figures, questions or knowledge tests are included.",
+    "B.Tech CSE, speech therapy and occupational therapy from #58 are owner notes only; no new Course IDs added.",
+    "Null source/fetchedOn means official content or cycle eligibility was not confirmed; see each entry notes and evidence log."
+  ]
+}

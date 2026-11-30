@@ -1,0 +1,702 @@
+[
+  {
+    "id": "aiml",
+    "subjectGroup": "math",
+    "ratingsString": "3300010101",
+    "ratings": {
+      "code": 3,
+      "data": 3,
+      "body": 0,
+      "care": 0,
+      "listen": 0,
+      "visual": 1,
+      "lead": 0,
+      "money": 1,
+      "debate": 0,
+      "build": 1
+    },
+    "tieAnswers": {
+      "T1": "T1_aiml",
+      "T2": "T2_data"
+    },
+    "tieAnswerIndices": {
+      "T1": 1,
+      "T2": 2
+    }
+  },
+  {
+    "id": "bca",
+    "subjectGroup": "commerce",
+    "ratingsString": "3200111100",
+    "ratings": {
+      "code": 3,
+      "data": 2,
+      "acct": 0,
+      "care": 0,
+      "listen": 1,
+      "visual": 1,
+      "lead": 1,
+      "money": 1,
+      "debate": 0,
+      "host": 0
+    },
+    "tieAnswers": {
+      "T1": "T1_bca",
+      "T2": "T2_desk"
+    },
+    "tieAnswerIndices": {
+      "T1": 0,
+      "T2": 0
+    }
+  },
+  {
+    "id": "cyber",
+    "subjectGroup": "bio_math",
+    "ratingsString": "3210000012",
+    "ratings": {
+      "code": 3,
+      "data": 2,
+      "body": 1,
+      "care": 0,
+      "listen": 0,
+      "visual": 0,
+      "lead": 0,
+      "money": 0,
+      "debate": 1,
+      "build": 2
+    },
+    "tieAnswers": {
+      "T1": "T1_cyber",
+      "T2": "T2_desk"
+    },
+    "tieAnswerIndices": {
+      "T1": 2,
+      "T2": 0
+    }
+  },
+  {
+    "id": "coreeng",
+    "subjectGroup": "math",
+    "ratingsString": "1200011003",
+    "ratings": {
+      "code": 1,
+      "data": 2,
+      "body": 0,
+      "care": 0,
+      "listen": 0,
+      "visual": 1,
+      "lead": 1,
+      "money": 0,
+      "debate": 0,
+      "build": 3
+    },
+    "tieAnswers": {
+      "T1": "T1_coreeng",
+      "T2": "T2_workshop"
+    },
+    "tieAnswerIndices": {
+      "T1": 3,
+      "T2": 1
+    }
+  },
+  {
+    "id": "stats",
+    "subjectGroup": "commerce",
+    "ratingsString": "1310000210",
+    "ratings": {
+      "code": 1,
+      "data": 3,
+      "acct": 1,
+      "care": 0,
+      "listen": 0,
+      "visual": 0,
+      "lead": 0,
+      "money": 2,
+      "debate": 1,
+      "host": 0
+    },
+    "tieAnswers": {
+      "T1": "T1_stats",
+      "T2": "T2_data"
+    },
+    "tieAnswerIndices": {
+      "T1": 4,
+      "T2": 2
+    }
+  },
+  {
+    "id": "puresci",
+    "subjectGroup": "bio_math",
+    "ratingsString": "1310000012",
+    "ratings": {
+      "code": 1,
+      "data": 3,
+      "body": 1,
+      "care": 0,
+      "listen": 0,
+      "visual": 0,
+      "lead": 0,
+      "money": 0,
+      "debate": 1,
+      "build": 2
+    },
+    "tieAnswers": {
+      "T1": "T1_puresci",
+      "T2": "T2_data"
+    },
+    "tieAnswerIndices": {
+      "T1": 5,
+      "T2": 2
+    }
+  },
+  {
+    "id": "marine",
+    "subjectGroup": "math",
+    "ratingsString": "0100003103",
+    "ratings": {
+      "code": 0,
+      "data": 1,
+      "body": 0,
+      "care": 0,
+      "listen": 0,
+      "visual": 0,
+      "lead": 3,
+      "money": 1,
+      "debate": 0,
+      "build": 3
+    },
+    "tieAnswers": {
+      "T1": "T1_marine",
+      "T2": "T2_move"
+    },
+    "tieAnswerIndices": {
+      "T1": 6,
+      "T2": 3
+    }
+  },
+  {
+    "id": "med",
+    "subjectGroup": "bio_math",
+    "ratingsString": "0133201010",
+    "ratings": {
+      "code": 0,
+      "data": 1,
+      "body": 3,
+      "care": 3,
+      "listen": 2,
+      "visual": 0,
+      "lead": 1,
+      "money": 0,
+      "debate": 1,
+      "build": 0
+    },
+    "tieAnswers": {
+      "H1": "H1_med",
+      "H2": "H2_hospital"
+    },
+    "tieAnswerIndices": {
+      "H1": 0,
+      "H2": 0
+    }
+  },
+  {
+    "id": "nursing",
+    "subjectGroup": "bio",
+    "ratingsString": "0023301000",
+    "ratings": {
+      "code": 0,
+      "data": 0,
+      "body": 2,
+      "care": 3,
+      "listen": 3,
+      "visual": 0,
+      "lead": 1,
+      "money": 0,
+      "debate": 0,
+      "lab": 0
+    },
+    "tieAnswers": {
+      "H1": "H1_nursing",
+      "H2": "H2_hospital"
+    },
+    "tieAnswerIndices": {
+      "H1": 1,
+      "H2": 0
+    }
+  },
+  {
+    "id": "bpt",
+    "subjectGroup": "bio",
+    "ratingsString": "0032201000",
+    "ratings": {
+      "code": 0,
+      "data": 0,
+      "body": 3,
+      "care": 2,
+      "listen": 2,
+      "visual": 0,
+      "lead": 1,
+      "money": 0,
+      "debate": 0,
+      "lab": 0
+    },
+    "tieAnswers": {
+      "H1": "H1_bpt",
+      "H2": "H2_hospital"
+    },
+    "tieAnswerIndices": {
+      "H1": 2,
+      "H2": 0
+    }
+  },
+  {
+    "id": "nutr",
+    "subjectGroup": "bio",
+    "ratingsString": "0132210001",
+    "ratings": {
+      "code": 0,
+      "data": 1,
+      "body": 3,
+      "care": 2,
+      "listen": 2,
+      "visual": 1,
+      "lead": 0,
+      "money": 0,
+      "debate": 0,
+      "lab": 1
+    },
+    "tieAnswers": {
+      "H1": "H1_nutr",
+      "H2": "H2_clinic"
+    },
+    "tieAnswerIndices": {
+      "H1": 3,
+      "H2": 1
+    }
+  },
+  {
+    "id": "bpharm",
+    "subjectGroup": "bio_math",
+    "ratingsString": "0231000101",
+    "ratings": {
+      "code": 0,
+      "data": 2,
+      "body": 3,
+      "care": 1,
+      "listen": 0,
+      "visual": 0,
+      "lead": 0,
+      "money": 1,
+      "debate": 0,
+      "build": 1
+    },
+    "tieAnswers": {
+      "H1": "H1_bpharm",
+      "H2": "H2_avoid"
+    },
+    "tieAnswerIndices": {
+      "H1": 4,
+      "H2": 2
+    }
+  },
+  {
+    "id": "biotech",
+    "subjectGroup": "bio",
+    "ratingsString": "1230000002",
+    "ratings": {
+      "code": 1,
+      "data": 2,
+      "body": 3,
+      "care": 0,
+      "listen": 0,
+      "visual": 0,
+      "lead": 0,
+      "money": 0,
+      "debate": 0,
+      "lab": 2
+    },
+    "tieAnswers": {
+      "H1": "H1_biotech",
+      "H2": "H2_avoid"
+    },
+    "tieAnswerIndices": {
+      "H1": 5,
+      "H2": 2
+    }
+  },
+  {
+    "id": "vfx",
+    "subjectGroup": "humanities",
+    "ratingsString": "1000030000",
+    "ratings": {
+      "code": 1,
+      "data": 0,
+      "sport": 0,
+      "care": 0,
+      "listen": 0,
+      "visual": 3,
+      "lead": 0,
+      "money": 0,
+      "debate": 0,
+      "host": 0
+    },
+    "tieAnswers": {
+      "C1": "C1_vfx",
+      "C2": "C2_craft"
+    },
+    "tieAnswerIndices": {
+      "C1": 0,
+      "C2": 3
+    }
+  },
+  {
+    "id": "vc",
+    "subjectGroup": "humanities",
+    "ratingsString": "0000132020",
+    "ratings": {
+      "code": 0,
+      "data": 0,
+      "sport": 0,
+      "care": 0,
+      "listen": 1,
+      "visual": 3,
+      "lead": 2,
+      "money": 0,
+      "debate": 2,
+      "host": 0
+    },
+    "tieAnswers": {
+      "C1": "C1_vc",
+      "C2": "C2_story"
+    },
+    "tieAnswerIndices": {
+      "C1": 1,
+      "C2": 0
+    }
+  },
+  {
+    "id": "uiux",
+    "subjectGroup": "math",
+    "ratingsString": "2100130100",
+    "ratings": {
+      "code": 2,
+      "data": 1,
+      "body": 0,
+      "care": 0,
+      "listen": 1,
+      "visual": 3,
+      "lead": 0,
+      "money": 1,
+      "debate": 0,
+      "build": 0
+    },
+    "tieAnswers": {
+      "C1": "C1_uiux",
+      "C2": "C2_useful"
+    },
+    "tieAnswerIndices": {
+      "C1": 2,
+      "C2": 1
+    }
+  },
+  {
+    "id": "barch",
+    "subjectGroup": "math",
+    "ratingsString": "0200031002",
+    "ratings": {
+      "code": 0,
+      "data": 2,
+      "body": 0,
+      "care": 0,
+      "listen": 0,
+      "visual": 3,
+      "lead": 1,
+      "money": 0,
+      "debate": 0,
+      "build": 2
+    },
+    "tieAnswers": {
+      "C1": "C1_barch",
+      "C2": "C2_beautiful"
+    },
+    "tieAnswerIndices": {
+      "C1": 3,
+      "C2": 2
+    }
+  },
+  {
+    "id": "fashion",
+    "subjectGroup": "commerce",
+    "ratingsString": "0000131200",
+    "ratings": {
+      "code": 0,
+      "data": 0,
+      "acct": 0,
+      "care": 0,
+      "listen": 1,
+      "visual": 3,
+      "lead": 1,
+      "money": 2,
+      "debate": 0,
+      "host": 0
+    },
+    "tieAnswers": {
+      "C1": "C1_fashion",
+      "C2": "C2_beautiful"
+    },
+    "tieAnswerIndices": {
+      "C1": 4,
+      "C2": 2
+    }
+  },
+  {
+    "id": "bba",
+    "subjectGroup": "commerce",
+    "ratingsString": "0100103310",
+    "ratings": {
+      "code": 0,
+      "data": 1,
+      "acct": 0,
+      "care": 0,
+      "listen": 1,
+      "visual": 0,
+      "lead": 3,
+      "money": 3,
+      "debate": 1,
+      "host": 0
+    },
+    "tieAnswers": {
+      "B1": "B1_bba",
+      "B2": "B2_meetings"
+    },
+    "tieAnswerIndices": {
+      "B1": 0,
+      "B2": 0
+    }
+  },
+  {
+    "id": "bcom",
+    "subjectGroup": "commerce",
+    "ratingsString": "0330000300",
+    "ratings": {
+      "code": 0,
+      "data": 3,
+      "acct": 3,
+      "care": 0,
+      "listen": 0,
+      "visual": 0,
+      "lead": 0,
+      "money": 3,
+      "debate": 0,
+      "host": 0
+    },
+    "tieAnswers": {
+      "B1": "B1_bcom",
+      "B2": "B2_spreadsheets"
+    },
+    "tieAnswerIndices": {
+      "B1": 1,
+      "B2": 1
+    }
+  },
+  {
+    "id": "fintech",
+    "subjectGroup": "commerce",
+    "ratingsString": "2330001300",
+    "ratings": {
+      "code": 2,
+      "data": 3,
+      "acct": 3,
+      "care": 0,
+      "listen": 0,
+      "visual": 0,
+      "lead": 1,
+      "money": 3,
+      "debate": 0,
+      "host": 0
+    },
+    "tieAnswers": {
+      "B1": "B1_fintech",
+      "B2": "B2_spreadsheets"
+    },
+    "tieAnswerIndices": {
+      "B1": 2,
+      "B2": 1
+    }
+  },
+  {
+    "id": "bhm",
+    "subjectGroup": "commerce",
+    "ratingsString": "0001212103",
+    "ratings": {
+      "code": 0,
+      "data": 0,
+      "acct": 0,
+      "care": 1,
+      "listen": 2,
+      "visual": 1,
+      "lead": 2,
+      "money": 1,
+      "debate": 0,
+      "host": 3
+    },
+    "tieAnswers": {
+      "B1": "B1_bhm",
+      "B2": "B2_hospitality"
+    },
+    "tieAnswerIndices": {
+      "B1": 3,
+      "B2": 2
+    }
+  },
+  {
+    "id": "aviation",
+    "subjectGroup": "humanities",
+    "ratingsString": "0100102202",
+    "ratings": {
+      "code": 0,
+      "data": 1,
+      "sport": 0,
+      "care": 0,
+      "listen": 1,
+      "visual": 0,
+      "lead": 2,
+      "money": 2,
+      "debate": 0,
+      "host": 2
+    },
+    "tieAnswers": {
+      "B1": "B1_aviation",
+      "B2": "B2_stadium"
+    },
+    "tieAnswerIndices": {
+      "B1": 4,
+      "B2": 3
+    }
+  },
+  {
+    "id": "sports",
+    "subjectGroup": "commerce",
+    "ratingsString": "0100103202",
+    "ratings": {
+      "code": 0,
+      "data": 1,
+      "acct": 0,
+      "care": 0,
+      "listen": 1,
+      "visual": 0,
+      "lead": 3,
+      "money": 2,
+      "debate": 0,
+      "host": 2
+    },
+    "tieAnswers": {
+      "B1": "B1_sports",
+      "B2": "B2_stadium"
+    },
+    "tieAnswerIndices": {
+      "B1": 5,
+      "B2": 3
+    }
+  },
+  {
+    "id": "psych",
+    "subjectGroup": "humanities",
+    "ratingsString": "0101300020",
+    "ratings": {
+      "code": 0,
+      "data": 1,
+      "sport": 0,
+      "care": 1,
+      "listen": 3,
+      "visual": 0,
+      "lead": 0,
+      "money": 0,
+      "debate": 2,
+      "host": 0
+    },
+    "tieAnswers": {
+      "S1": "S1_psych",
+      "S2": "S2_conversations"
+    },
+    "tieAnswerIndices": {
+      "S1": 0,
+      "S2": 0
+    }
+  },
+  {
+    "id": "bsw",
+    "subjectGroup": "humanities",
+    "ratingsString": "0002302010",
+    "ratings": {
+      "code": 0,
+      "data": 0,
+      "sport": 0,
+      "care": 2,
+      "listen": 3,
+      "visual": 0,
+      "lead": 2,
+      "money": 0,
+      "debate": 1,
+      "host": 0
+    },
+    "tieAnswers": {
+      "S1": "S1_bsw",
+      "S2": "S2_community"
+    },
+    "tieAnswerIndices": {
+      "S1": 1,
+      "S2": 1
+    }
+  },
+  {
+    "id": "law",
+    "subjectGroup": "commerce",
+    "ratingsString": "0100102130",
+    "ratings": {
+      "code": 0,
+      "data": 1,
+      "acct": 0,
+      "care": 0,
+      "listen": 1,
+      "visual": 0,
+      "lead": 2,
+      "money": 1,
+      "debate": 3,
+      "host": 0
+    },
+    "tieAnswers": {
+      "S1": "S1_law",
+      "S2": "S2_arguing"
+    },
+    "tieAnswerIndices": {
+      "S1": 2,
+      "S2": 2
+    }
+  },
+  {
+    "id": "civilservices",
+    "subjectGroup": "humanities",
+    "ratingsString": "0100102030",
+    "ratings": {
+      "code": 0,
+      "data": 1,
+      "sport": 0,
+      "care": 0,
+      "listen": 1,
+      "visual": 0,
+      "lead": 2,
+      "money": 0,
+      "debate": 3,
+      "host": 0
+    },
+    "tieAnswers": {
+      "S1": "S1_civilservices",
+      "S2": "S2_data"
+    },
+    "tieAnswerIndices": {
+      "S1": 3,
+      "S2": 3
+    }
+  }
+]

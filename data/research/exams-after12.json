@@ -1,0 +1,1551 @@
+[
+  {
+    "id": "jee-main",
+    "name": "JEE (Main) Paper 1",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "National Testing Agency",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "B.E. / B.Tech."
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://jeemain.nta.nic.in/",
+    "sources": [
+      {
+        "url": "https://jeemain.nta.nic.in/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Jina Reader, official landing page. Paper 1 is separate from the architecture/planning papers. 2027 notification was not verified. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "jee-advanced",
+    "name": "JEE (Advanced)",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "Joint Admission Board / organising IIT",
+    "scope": "national",
+    "eligibility": "Class XII first appeared in 2025/2026 with PCM; among top 250,000 JEE Main Paper 1 candidates; age, attempts and prior IIT-admission restrictions apply.",
+    "eligibleGroups": [
+      "bio_math",
+      "math"
+    ],
+    "leadsTo": [
+      "IIT undergraduate programmes"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://jeeadv.ac.in/eligibility.html",
+    "sources": [
+      {
+        "url": "https://jeeadv.ac.in/eligibility.html",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      },
+      {
+        "url": "https://jeeadv.ac.in/admission_criteria.html",
+        "fetchedOn": "2026-10-10",
+        "supports": "IIT admission conditions and undergraduate pathway"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Summary is for Indian nationals; all five criteria and exceptions must be checked. Qualifying to sit the exam differs from IIT admission eligibility. Unverified: usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "neet-ug",
+    "name": "NEET (UG)",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "National Testing Agency",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "Undergraduate medical programmes"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": "2026 notices identify examinations on 3 May and 21 June; candidate-specific applicability must be checked.",
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://neet.nta.nic.in/",
+    "sources": [
+      {
+        "url": "https://neet.nta.nic.in/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Jina Reader, official landing page. Do not present the additional/re-examination date as the usual annual date. Dental and veterinary routes are separately sourced at the course/route level. Unverified: eligibility, eligibleGroups, usualTiming.registration, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "cuet-ug",
+    "name": "CUET (UG)",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "National Testing Agency",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "Participating universities’ undergraduate programmes"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.nta.ac.in/",
+    "sources": [
+      {
+        "url": "https://www.nta.ac.in/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Jina Reader, NTA notice board. CUET score does not replace university subject requirements. Direct CUET-host robots request timed out; no direct page fetch followed. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "clat",
+    "name": "CLAT (UG)",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "Consortium of National Law Universities",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "Undergraduate law programmes at participating NLUs"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": "Applications open August 2026; closing date displayed: 31 October 2026.",
+      "exam": "6 December 2026",
+      "cycle": "2027"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://consortiumofnlus.ac.in/clat-2027/",
+    "sources": [
+      {
+        "url": "https://consortiumofnlus.ac.in/clat-2027/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Jina Reader, CLAT 2027 page. Cycle 2027 has its test in calendar year 2026. UG eligibility subpage was not inspected. Unverified: eligibility, eligibleGroups, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "ailet",
+    "name": "AILET (UG)",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "National Law University Delhi",
+    "scope": "institute",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "B.A. LL.B. (Hons.) at NLU Delhi"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2027"
+    },
+    "applicationFeeINR": {
+      "general": 3000,
+      "note": "Exam/application charge only; category, gender, programme and session charges can differ."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://nationallawuniversitydelhi.in/faq.html",
+    "sources": [
+      {
+        "url": "https://nationallawuniversitydelhi.in/faq.html",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      },
+      {
+        "url": "https://nationallawuniversitydelhi.in/ballb/fees.html",
+        "fetchedOn": "2026-10-10",
+        "supports": "General application/exam fee of INR 3000"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. General/OBC/EWS fee; category exemptions differ. 2027 FAQ inspected; detailed notice is separately referenced. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "nata",
+    "name": "NATA",
+    "level": "after12",
+    "kind": "aptitude",
+    "conductingBody": "Council of Architecture",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "B.Arch. aptitude qualification"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": "From 9 March 2026; weekend-specific closing dates apply.",
+      "exam": "Phase 1: Fridays/Saturdays, 4 April–13 June 2026; Phase 2: 7–8 August 2026.",
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": 1750,
+      "note": "Exam/application charge only; category, gender, programme and session charges can differ."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://nata.in/fees.html",
+    "sources": [
+      {
+        "url": "https://nata.in/fees.html",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      },
+      {
+        "url": "https://nata.in/schedule.html",
+        "fetchedOn": "2026-10-10",
+        "supports": "2026 registration and phase-specific test schedule"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. INR 1750 is per India test attempt, General/OBC-NCL; other categories/overseas fees differ. NATA is an aptitude test; colleges conduct admission. Phase-1 participants cannot take Phase 2. Unverified: eligibility, eligibleGroups, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "jee-paper-2",
+    "name": "JEE (Main) Paper 2A / 2B",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "National Testing Agency",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "B.Arch. (Paper 2A)",
+      "B.Planning (Paper 2B)"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://jeemain.nta.nic.in/",
+    "sources": [
+      {
+        "url": "https://jeemain.nta.nic.in/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Jina Reader, official landing page. This is part of JEE Main, not an independent exam; requirements differ between 2A and 2B. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "nid-dat",
+    "name": "NID Design Aptitude Test",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "National Institute of Design",
+    "scope": "national",
+    "eligibility": "Passed/appearing 10+2 in any subject group; General/EWS born on/after 1 July 2006; category-specific age relaxations and document conditions apply.",
+    "eligibleGroups": [
+      "bio_math",
+      "bio",
+      "math",
+      "commerce",
+      "humanities"
+    ],
+    "leadsTo": [
+      "B.Des. at NID Assam",
+      "5.5-year M.Des. Integrated Pathway at other listed NIDs"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": "Closes 30 November 2026, 23:59.",
+      "exam": "DAT Prelims: 20 December 2026; Mains details are programme-specific.",
+      "cycle": "2027"
+    },
+    "applicationFeeINR": {
+      "general": 3000,
+      "note": "Exam/application charge only; category, gender, programme and session charges can differ."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://admissions.nid.edu/NIDA2027/download/BDES_IntegratedPathway_AdmissionsHandbook2027_28.pdf",
+    "sources": [
+      {
+        "url": "https://admissions.nid.edu/NIDA2027/download/BDES_IntegratedPathway_AdmissionsHandbook2027_28.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "high",
+    "notes": "Retrieval: Downloaded official 41-page handbook; read locally. 2027 handbook changes degree structures: do not call every participating NID programme B.Des. General/EWS/OBC-NCL application fee INR 3000; female fee INR 2000 except SC/ST/PwD. Handbook amendments are part of this document. Unverified: freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "uceed",
+    "name": "UCEED",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "IIT Bombay",
+    "scope": "national",
+    "eligibility": "First Class XII appearance in 2026/2027; any subject group; General/EWS/OBC born on/after 1 October 2002; maximum two consecutive-year attempts.",
+    "eligibleGroups": [
+      "bio_math",
+      "bio",
+      "math",
+      "commerce",
+      "humanities"
+    ],
+    "leadsTo": [
+      "B.Des. at participating institutes"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2027"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.uceed.iitb.ac.in/2027/eligibility-exam.html",
+    "sources": [
+      {
+        "url": "https://www.uceed.iitb.ac.in/2027/eligibility-exam.html",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      },
+      {
+        "url": "https://www.uceed.iitb.ac.in/2027/eligibility-admission.html",
+        "fetchedOn": "2026-10-10",
+        "supports": "Institute-specific B.Des. admission subject restrictions"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Exam eligibility is broader than admission eligibility. Some participating institutes require PCM; IIITDM Jabalpur accepts PCM/PCB. Exceptions and category relaxations apply. Unverified: usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "nift",
+    "name": "NIFT Entrance Examination (NIFTEE)",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "National Testing Agency for NIFT",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "NIFT undergraduate programmes"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://exams.nta.nic.in/niftee/",
+    "sources": [
+      {
+        "url": "https://exams.nta.nic.in/niftee/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. B.Des. and B.F.Tech. requirements differ; do not infer one subject-group filter for both. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "nchm-jee",
+    "name": "NCHM JEE",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "National Testing Agency for NCHMCT",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "Hotel-management undergraduate admission"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://exams.nta.nic.in/nchm-jee/",
+    "sources": [
+      {
+        "url": "https://exams.nta.nic.in/nchm-jee/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Jina Reader, NTA exam page. NCHMCT entrusts the examination to NTA; programme-specific conditions need the bulletin. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "ipmat-indore",
+    "name": "IPM Aptitude Test — IIM Indore",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "IIM Indore",
+    "scope": "institute",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "Five-year Integrated Programme in Management"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": "4 May 2026, afternoon",
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/ipm-admissions-details/",
+    "sources": [
+      {
+        "url": "https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/ipm-admissions-details/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Indore and Rohtak are separate tests/applications; do not merge their fees or eligibility. Unverified: eligibility, eligibleGroups, usualTiming.registration, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "ipmat-rohtak",
+    "name": "IPM Aptitude Test — IIM Rohtak",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "IIM Rohtak",
+    "scope": "institute",
+    "eligibility": "At least 60% in both Class X and XII (55% SC/ST/DAP); maximum age 20 on 30 June 2026 (25 SC/ST); appearing Class XII candidates conditionally eligible.",
+    "eligibleGroups": [
+      "bio_math",
+      "bio",
+      "math",
+      "commerce",
+      "humanities"
+    ],
+    "leadsTo": [
+      "Five-year Integrated Programme in Management"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": "10 May 2026, 09:00 onwards (tentative in source)",
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": 4937,
+      "note": "Exam/application charge only; category, gender, programme and session charges can differ."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "http://www.iimrohtak.ac.in/ipm-admission.php",
+    "sources": [
+      {
+        "url": "http://www.iimrohtak.ac.in/ipm-admission.php",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Eligibility and tentative timing are as displayed on Rohtak’s official admissions page; no registration closing date was confirmed. Unverified: usualTiming.registration, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "nest",
+    "name": "NEST",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "NISER and UM-DAE CEBS",
+    "scope": "national",
+    "eligibility": "Class XII in 2024/2025 or appearing 2026; at least three of Biology/Chemistry/Maths/Physics; 60% aggregate (55% SC/ST/Divyangjan); NEST rank required.",
+    "eligibleGroups": [
+      "bio_math",
+      "bio",
+      "math"
+    ],
+    "leadsTo": [
+      "Integrated M.Sc. at NISER / UM-DAE CEBS"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://nestexam.in/",
+    "sources": [
+      {
+        "url": "https://nestexam.in/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. No upper age limit in the current official home-page criteria. Science-group labels remain subject to the specified subjects. Unverified: usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "iiser-iat",
+    "name": "IISER Aptitude Test",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "IISER admissions system",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "IISER BS-MS / BS / B.Tech. programmes"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.iiseradmission.in/",
+    "sources": [
+      {
+        "url": "https://www.iiseradmission.in/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Jina Reader, official admissions page. Programme list verified; subject requirements and marks were not visible in the inspected official page. Aggregator eligibility was excluded. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "isi-admission",
+    "name": "ISI undergraduate admission tests",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "Indian Statistical Institute",
+    "scope": "institute",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "B.Stat. (Hons.)",
+      "B.Math. (Hons.)"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://admission.isical.ac.in/",
+    "sources": [
+      {
+        "url": "https://admission.isical.ac.in/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. The official 2026 notice identifies Mathematics and English requirements; the notice must be read locally before its detailed eligibility is used. B.S. Data Science has a separate route and is not merged. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "cmi-entrance",
+    "name": "CMI undergraduate entrance examination",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "Chennai Mathematical Institute",
+    "scope": "institute",
+    "eligibility": "Class XII or equivalent for B.S. (Hons.) programmes; qualifying Olympiad performance may exempt candidates from the entrance examination.",
+    "eligibleGroups": [
+      "bio_math",
+      "bio",
+      "math",
+      "commerce",
+      "humanities"
+    ],
+    "leadsTo": [
+      "CMI B.S. (Hons.) programmes"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": "Expected around 1 March 2027; final details promised by February 2027.",
+      "exam": "15 May 2027, 14:00",
+      "cycle": "2027"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.cmi.ac.in/admissions/",
+    "sources": [
+      {
+        "url": "https://www.cmi.ac.in/admissions/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Registration timing is an official advance indication, not a final opening/closing notice. Unverified: applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "imu-cet",
+    "name": "IMU CET",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "Indian Maritime University",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "IMU B.Tech., B.Sc. and DNS programmes"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": "Extended to 28 April 2026, 12:00.",
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.imu.edu.in/imunew/admissions-2026-27",
+    "sources": [
+      {
+        "url": "https://www.imu.edu.in/imunew/admissions-2026-27",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Medical fitness, age and programme-specific subjects require the current official prospectus; an aggregator-hosted instructions PDF was excluded. Unverified: eligibility, eligibleGroups, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "nda-na",
+    "name": "NDA and Naval Academy Examination",
+    "level": "after12",
+    "kind": "recruitment",
+    "conductingBody": "Union Public Service Commission",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "National Defence Academy / Naval Academy selection"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": "Published calendar: 12 April (I); 13 September (II), 2026.",
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.upsc.gov.in/sites/default/files/Calendar-2026-Engl-150525_0.pdf",
+    "sources": [
+      {
+        "url": "https://www.upsc.gov.in/sites/default/files/Calendar-2026-Engl-150525_0.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Official calendar PDF downloaded and read locally. Calendar is tentative, not a live notification; subsequent amendments, registration dates and wing-specific eligibility were not confirmed. Unverified: eligibility, eligibleGroups, usualTiming.registration, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "icar-cuet-ug",
+    "name": "CUET (ICAR-UG) admission route",
+    "level": "after12",
+    "kind": "allotment",
+    "conductingBody": "NTA examination; ICAR counselling",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "Agriculture and allied-science undergraduate programmes under ICAR quota"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.icar.org.in/en/public-notice-and-information-bulletin-cuet-icar-ug-2026",
+    "sources": [
+      {
+        "url": "https://www.icar.org.in/en/public-notice-and-information-bulletin-cuet-icar-ug-2026",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Route uses CUET (UG), not a separate current ICAR undergraduate test. Veterinary sciences are explicitly excluded from the ICAR bulletin excerpt. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "ncet-itep",
+    "name": "National Common Entrance Test (NCET)",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "National Testing Agency on behalf of NCTE",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "Four-year Integrated Teacher Education Programme (ITEP)"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://exams.nta.nic.in/ncet/",
+    "sources": [
+      {
+        "url": "https://exams.nta.nic.in/ncet/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Jina Reader, official NTA exam page. Qualifying NCET is mandatory for selected participating ITEP institutions; institution-specific eligibility remains additional. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "ca-foundation",
+    "name": "CA Foundation examination",
+    "level": "after12",
+    "kind": "professional-entry",
+    "conductingBody": "Institute of Chartered Accountants of India",
+    "scope": "national",
+    "eligibility": "Foundation registration after Class X; first exam attempt after appearing in Class XII/equivalent and completing the required four-month study period.",
+    "eligibleGroups": [
+      "bio_math",
+      "bio",
+      "math",
+      "commerce",
+      "humanities"
+    ],
+    "leadsTo": [
+      "CA Intermediate progression, subject to course rules"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": [
+      {
+        "title": "ICAI Board of Studies: new scheme study material",
+        "url": "https://www.icai.org/post/new-scheme-of-education-and-training"
+      }
+    ],
+    "officialUrl": "https://www.icai.org/post/exam-sep-nov-2026",
+    "sources": [
+      {
+        "url": "https://www.icai.org/post/exam-sep-nov-2026",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      },
+      {
+        "url": "https://icai-call-sahayata.icai.org/assets/pdf/FAQs_on_CA_Course.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "Foundation entry/study-period rules and official online study-material reference; FAQ updated 29 July 2026, PDF pages 1-3"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: official exam page indexed excerpt and 16-page ICAI FAQ downloaded/read locally. Registration after Class X differs from eligibility to sit Foundation after appearing in Class XII; four-month study period required. INR 9000 course registration is not imported as the examination fee. Unverified: usualTiming.registration, usualTiming.exam, applicationFeeINR.general; no exact current-session closing dates or exam charge established. Prep link is identified by the official FAQ; its downloadable inventory was not individually inspected."
+  },
+  {
+    "id": "cseet",
+    "name": "Company Secretary Executive Entrance Test",
+    "level": "after12",
+    "kind": "professional-entry",
+    "conductingBody": "Institute of Company Secretaries of India",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "CS Executive Programme"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://icsi.edu/student_rpn/restrucseet/",
+    "sources": [
+      {
+        "url": "https://icsi.edu/student_rpn/restrucseet/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Restructured CSEET applies from June 2026. The indexed eligibility FAQ’s direct URL returned 404; its detailed rules are not used here. Later 2027 notices were not fully confirmed. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "cma-foundation",
+    "name": "CMA Foundation examination",
+    "level": "after12",
+    "kind": "professional-entry",
+    "conductingBody": "Institute of Cost Accountants of India",
+    "scope": "national",
+    "eligibility": "Class X registration and 10+2/equivalent admission conditions; recognised alternative qualifications and provisional admission rules apply.",
+    "eligibleGroups": [
+      "bio_math",
+      "bio",
+      "math",
+      "commerce",
+      "humanities"
+    ],
+    "leadsTo": [
+      "CMA Intermediate progression, subject to course rules"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": null
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": [
+      {
+        "title": "Foundation practice test papers and answers — June 2026",
+        "url": "https://icmai.in/ClntStudents/CMA_Foundationjune2026"
+      }
+    ],
+    "officialUrl": "https://icmai.in/ClntStudents/Student_Admission",
+    "sources": [
+      {
+        "url": "https://icmai.in/ClntStudents/Student_Admission",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      },
+      {
+        "url": "https://icmai.in/ClntStudents/CourseEligibility",
+        "fetchedOn": "2026-10-10",
+        "supports": "Foundation admission eligibility"
+      },
+      {
+        "url": "https://icmai.in/ClntStudents/CMA_Foundationjune2026",
+        "fetchedOn": "2026-10-10",
+        "supports": "Official 2026 Foundation practice-question and answer-paper index"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Undated official eligibility page; a 2026/2027 exam-session fee/schedule was not confirmed. Prospectus/course-registration charges are not treated as examination fees. Unverified: usualTiming.registration, usualTiming.exam, usualTiming.cycle, applicationFeeINR.general. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward. Official June 2026 practice-paper index inspected through Exa; individual question PDFs not downloaded."
+  },
+  {
+    "id": "set",
+    "name": "Symbiosis Entrance Test (SET)",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "Symbiosis International (Deemed University)",
+    "scope": "institute",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "Selected Symbiosis undergraduate programmes"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.set-test.org/",
+    "sources": [
+      {
+        "url": "https://www.set-test.org/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Programme requirements vary. SITEEE is separately mentioned by the official site and is not silently counted as SET. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "npat",
+    "name": "NMIMS NPAT",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "SVKM’s NMIMS",
+    "scope": "institute",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "Selected NMIMS commerce, business, economics and liberal-arts programmes"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.nmims.edu/npat/",
+    "sources": [
+      {
+        "url": "https://www.nmims.edu/npat/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. NMIMS lists one main attempt and two retakes; programme-specific eligibility not fully established. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "bitsat",
+    "name": "BITS Admission Test (BITSAT)",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "Birla Institute of Technology and Science, Pilani",
+    "scope": "institute",
+    "eligibility": "Class XII: 75% aggregate PCM/PCB and 60% in each; PCM for most programmes; PCB accepted for B.Pharm. and Environmental/Sustainability Engineering.",
+    "eligibleGroups": [
+      "bio_math",
+      "bio",
+      "math"
+    ],
+    "leadsTo": [
+      "BITS integrated first-degree programmes"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": "Session 1: 15–16 April; Session 2: 24–26 May 2026 (official landing-page schedule).",
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.bitsadmission.com/FD/BITSAT_eligibility.html?22122025=",
+    "sources": [
+      {
+        "url": "https://www.bitsadmission.com/FD/BITSAT_eligibility.html?22122025=",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      },
+      {
+        "url": "https://www.bitsadmission.com/BITSAT_LP/index.html",
+        "fetchedOn": "2026-10-10",
+        "supports": "2026 session dates and programme-dependent PCM/PCB restrictions"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Subject-group mapping is conditional by programme; passing-year and other conditions need checking. Unverified: usualTiming.registration, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "viteee",
+    "name": "VIT Engineering Entrance Examination",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "Vellore Institute of Technology",
+    "scope": "institute",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "VIT B.Tech. programmes"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": "28 April–3 May 2026 (tentative in source)",
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://viteee.vit.ac.in/viteeelogin.jsp",
+    "sources": [
+      {
+        "url": "https://viteee.vit.ac.in/viteeelogin.jsp",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Domestic VITEEE source used. The international/NRI eligibility page is not substituted for domestic requirements. Unverified: eligibility, eligibleGroups, usualTiming.registration, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "srmjeee",
+    "name": "SRM Joint Engineering Entrance Examination",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "SRM Institute of Science and Technology",
+    "scope": "institute",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "SRM B.Tech. / integrated engineering programmes"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.srmist.edu.in/srmjeee/",
+    "sources": [
+      {
+        "url": "https://www.srmist.edu.in/srmjeee/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Subjects and minimum marks differ by programme; engineering and architecture eligibility are not combined. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "nfsu-csas",
+    "name": "NFSU undergraduate admission route (CSAS)",
+    "level": "after12",
+    "kind": "allotment",
+    "conductingBody": "National Forensic Sciences University",
+    "scope": "institute",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "Selected NFSU CUET-UG-based undergraduate programmes"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://nfsu.ac.in/CSAS",
+    "sources": [
+      {
+        "url": "https://nfsu.ac.in/CSAS",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. 2026 CSAS notices explicitly mention selected CUET-UG-based programmes. No blanket current NFAT route is asserted. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "jipmat",
+    "name": "Joint Integrated Programme in Management Admission Test",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "National Testing Agency",
+    "scope": "national",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": null,
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.nta.ac.in/",
+    "sources": [
+      {
+        "url": "https://www.nta.ac.in/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Jina Reader, NTA notice board. Additional lesser-known exam discovered in the official NTA notices; current participating-programme and eligibility details remain unconfirmed. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, leadsTo, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "keam",
+    "name": "KEAM engineering/pharmacy entrance and professional-course allotment",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "Commissioner for Entrance Examinations, Kerala",
+    "scope": "kerala",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "Engineering / pharmacy admission and professional-course allotments"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://cee.kerala.gov.in/",
+    "sources": [
+      {
+        "url": "https://cee.kerala.gov.in/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "low",
+    "notes": "Retrieval: Jina Reader, official CEE page. Medical, veterinary and agricultural admission routes are not represented as taking an independent KEAM medical entrance. The 2026 candidate page raised a CAPTCHA warning; no interaction/bypass was attempted. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "lbs-nursing-paramedical",
+    "name": "LBS nursing and allied-health allotment",
+    "level": "after12",
+    "kind": "allotment",
+    "conductingBody": "LBS Centre for Science and Technology",
+    "scope": "kerala",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "Nursing and allied-health professional degree admission"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": "11 June–2 July 2026 (initial official notice); later option/allotment windows apply.",
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": 800,
+      "note": "Exam/application charge only; category, gender, programme and session charges can differ."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://lbscentre.in/nursingparam2026/",
+    "sources": [
+      {
+        "url": "https://lbscentre.in/nursingparam2026/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Jina and Exa, official 2026 allotment page. General application fee INR 800; SC/ST INR 400. This record describes allotment, not a claimed entrance examination. Latest page includes the 10 October sixth allied-health allotment. Unverified: eligibility, eligibleGroups, usualTiming.exam, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "klee-five-year",
+    "name": "Kerala five-year LL.B. entrance examination (KLEE)",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "Commissioner for Entrance Examinations, Kerala",
+    "scope": "kerala",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "Integrated five-year LL.B."
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://cee.kerala.gov.in/llb52026/notification",
+    "sources": [
+      {
+        "url": "https://cee.kerala.gov.in/llb52026/notification",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. After-Class-12 route only; three-year graduate LL.B. is not merged with it. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "cusat-cat",
+    "name": "CUSAT Common Admission Test",
+    "level": "after12",
+    "kind": "entrance",
+    "conductingBody": "Cochin University of Science and Technology",
+    "scope": "institute",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": null,
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://admissions.cusat.ac.in/",
+    "sources": [
+      {
+        "url": "https://admissions.cusat.ac.in/",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "low",
+    "notes": "Retrieval: Jina Reader, official admissions pages. Source verifies the university admissions system and 2026 activity; detailed CAT bulletin, eligibility and timing not established. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, leadsTo, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "kerala-university-cap",
+    "name": "University of Kerala FYUGP allotment",
+    "level": "after12",
+    "kind": "allotment",
+    "conductingBody": "University of Kerala",
+    "scope": "kerala",
+    "eligibility": "Plus Two or recognised equivalent; programme-specific subject and eligibility conditions apply.",
+    "eligibleGroups": [
+      "bio_math",
+      "bio",
+      "math",
+      "commerce",
+      "humanities"
+    ],
+    "leadsTo": [
+      "Affiliated-college FYUGP programmes"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf",
+    "sources": [
+      {
+        "url": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "high",
+    "notes": "Retrieval: Official 85-page 2026 prospectus downloaded and read locally. Affiliated-college allotment is separate from teaching-department entrance admission; department-entrance dates are not copied into this route. Unverified: usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "mgu-cap",
+    "name": "Mahatma Gandhi University UG CAP",
+    "level": "after12",
+    "kind": "allotment",
+    "conductingBody": "Mahatma Gandhi University",
+    "scope": "kerala",
+    "eligibility": "Plus Two or recognised equivalent; programme-specific subject eligibility applies before option registration.",
+    "eligibleGroups": [
+      "bio_math",
+      "bio",
+      "math",
+      "commerce",
+      "humanities"
+    ],
+    "leadsTo": [
+      "MGU undergraduate / listed integrated postgraduate programmes"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://cap.mgu.ac.in/ugcap/docs/UG_Prospectus.pdf",
+    "sources": [
+      {
+        "url": "https://cap.mgu.ac.in/ugcap/docs/UG_Prospectus.pdf",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "high",
+    "notes": "Retrieval: Official 144-page 2026 prospectus downloaded and read locally. Merit-based centralised allotment route; 2026 notification has an initial schedule, but later portal notices revise deadlines. Unverified: usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "calicut-university-cap",
+    "name": "University of Calicut undergraduate CAP",
+    "level": "after12",
+    "kind": "allotment",
+    "conductingBody": "University of Calicut",
+    "scope": "kerala",
+    "eligibility": null,
+    "eligibleGroups": null,
+    "leadsTo": [
+      "FYUGP / undergraduate B.Voc. admission"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": "2026"
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://admission.uoc.ac.in/admission?pages=ug",
+    "sources": [
+      {
+        "url": "https://admission.uoc.ac.in/admission?pages=ug",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "medium",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Current official admission page and indexed 2026-27 prospectus identify the route. Detailed prospectus eligibility is not used without a local read. Unverified: eligibility, eligibleGroups, usualTiming.registration, usualTiming.exam, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "kau-ug-route",
+    "name": "KAU agriculture / forestry undergraduate admission route",
+    "level": "after12",
+    "kind": "allotment",
+    "conductingBody": "Kerala Agricultural University; CEE Kerala allotment",
+    "scope": "kerala",
+    "eligibility": "Degree-specific subject and mark conditions apply; KAU identifies NEET and KEAM for B.Sc. (Hons.) Agriculture intake.",
+    "eligibleGroups": [
+      "bio_math",
+      "bio"
+    ],
+    "leadsTo": [
+      "B.Sc. (Hons.) Agriculture"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": null
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://coapad.kau.in/programs",
+    "sources": [
+      {
+        "url": "https://coapad.kau.in/programs",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "low",
+    "notes": "Retrieval: Exa indexed official-page excerpt. Official Padannakkad programme page verifies the NEET/KEAM agriculture route but is undated. 2026/2027 cycle-specific forestry rules were not established. Unverified: usualTiming.registration, usualTiming.exam, usualTiming.cycle, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  },
+  {
+    "id": "kerala-veterinary-route",
+    "name": "Kerala BVSc & AH admission route",
+    "level": "after12",
+    "kind": "allotment",
+    "conductingBody": "Kerala Veterinary and Animal Sciences University; CEE Kerala",
+    "scope": "kerala",
+    "eligibility": "Higher Secondary English, Physics, Chemistry and Biology with 50% aggregate in those subjects; remaining criteria follow KEAM prospectus.",
+    "eligibleGroups": [
+      "bio_math",
+      "bio"
+    ],
+    "leadsTo": [
+      "BVSc & AH"
+    ],
+    "relevantDegrees": [],
+    "usualTiming": {
+      "registration": null,
+      "exam": null,
+      "cycle": null
+    },
+    "applicationFeeINR": {
+      "general": null,
+      "note": "Current exam/application charge not confirmed; course tuition is not substituted."
+    },
+    "freeOfficialPrep": null,
+    "officialUrl": "https://www.kvasu.ac.in/bvscah",
+    "sources": [
+      {
+        "url": "https://www.kvasu.ac.in/bvscah",
+        "fetchedOn": "2026-10-10",
+        "supports": "name, conducting body and the non-null factual fields; kind/level/scope are research classifications"
+      }
+    ],
+    "verifiedOn": "2026-10-10",
+    "confidence": "low",
+    "notes": "Retrieval: Exa indexed official-page excerpt. KVASU programme page is undated. Current-cycle NEET/quota procedures and fee require the latest KEAM/veterinary notification. Unverified: usualTiming.registration, usualTiming.exam, usualTiming.cycle, applicationFeeINR.general, freeOfficialPrep. No current value was established in the inspected source(s); no prior-cycle value is silently carried forward."
+  }
+]

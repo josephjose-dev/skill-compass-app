@@ -1,0 +1,376 @@
+[
+  {
+    "courseId": "ca",
+    "abbr": "Chartered Accountancy",
+    "proposals": [
+      {
+        "type": "existing_option",
+        "tree": "commerce_maths/deep_dive",
+        "nodeId": "commerce_maths_d_branch0_values",
+        "optionId": "commerce_maths_d_branch0_valuesc",
+        "optionText": "Money records that others can trust",
+        "currentEvidence": {
+          "bcom": 1
+        },
+        "proposedEvidence": {
+          "bcom": 1,
+          "ca": 1
+        },
+        "rationale": "Trustworthy, auditable financial records are the central professional focus of Chartered Accountancy."
+      },
+      {
+        "type": "existing_option",
+        "tree": "commerce_maths/deep_dive",
+        "nodeId": "commerce_maths_d_branch0_strength",
+        "optionId": "commerce_maths_d_branch0_strengtha",
+        "optionText": "Matching fictional receipts to an expense record",
+        "currentEvidence": {
+          "bcom": 1
+        },
+        "proposedEvidence": {
+          "bcom": 1,
+          "ca": 1
+        },
+        "rationale": "Voucher matching and transaction reconciliations are foundational auditing skills in ICAI training."
+      },
+      {
+        "type": "existing_option",
+        "tree": "commerce_plain/deep_dive",
+        "nodeId": "commerce_plain_d_branch0_work_style",
+        "optionId": "commerce_plain_d_branch0_work_stylea",
+        "optionText": "Explore how purchases are recorded and checked",
+        "currentEvidence": {
+          "bcom": 2
+        },
+        "proposedEvidence": {
+          "bcom": 1,
+          "ca": 1
+        },
+        "rationale": "Directly maps auditing and ledger verification to trainee accountancy tasks."
+      },
+      {
+        "type": "new_option_wording",
+        "combination": "commerce_plain",
+        "route": "deep_dive",
+        "dimension": "work_style",
+        "nodeId": "commerce_plain_d_branch0_work_style",
+        "optionId": "commerce_plain_d_branch0_work_styled",
+        "proposedText": "Check financial statements to ensure spending rules were followed",
+        "evidence": {
+          "ca": 2
+        },
+        "next": "commerce_plain_d_branch0_values",
+        "rationale": "Adds a 4th option to a 3-option node in plain commerce focusing on auditing and compliance."
+      }
+    ]
+  },
+  {
+    "courseId": "baecon",
+    "abbr": "BA Economics",
+    "proposals": [
+      {
+        "type": "existing_option",
+        "tree": "humanities/deep_dive",
+        "nodeId": "humanities_d_branch0_work_style",
+        "optionId": "humanities_d_branch0_work_styled",
+        "optionText": "Explore how a public decision affects different people",
+        "currentEvidence": {
+          "civilservices": 2
+        },
+        "proposedEvidence": {
+          "civilservices": 1,
+          "baecon": 1
+        },
+        "rationale": "Analyzing distributional impacts and social welfare trade-offs of public decisions is core to economic policy analysis."
+      },
+      {
+        "type": "existing_option",
+        "tree": "humanities/deep_dive",
+        "nodeId": "humanities_d_branch0_values",
+        "optionId": "humanities_d_branch0_valuesb",
+        "optionText": "Public choices reflecting different people's needs",
+        "currentEvidence": {
+          "civilservices": 1
+        },
+        "proposedEvidence": {
+          "civilservices": 1,
+          "baecon": 1
+        },
+        "rationale": "Social choice theory and equitable resource distribution reflect core principles of developmental economics."
+      },
+      {
+        "type": "existing_option",
+        "tree": "humanities/deep_dive",
+        "nodeId": "humanities_d_branch2_work_style",
+        "optionId": "humanities_d_branch2_work_styleb",
+        "optionText": "Explore how a public decision affects different people",
+        "currentEvidence": {
+          "civilservices": 2
+        },
+        "proposedEvidence": {
+          "civilservices": 1,
+          "baecon": 1
+        },
+        "rationale": "Weighing economic costs, benefits, and competing interests in public expenditure scenarios."
+      },
+      {
+        "type": "new_option_wording",
+        "combination": "humanities",
+        "route": "deep_dive",
+        "dimension": "work_style",
+        "nodeId": "humanities_d_branch2_work_style",
+        "optionId": "humanities_d_branch2_work_styled",
+        "proposedText": "Track how prices, local budgets and taxes shape daily life",
+        "evidence": {
+          "baecon": 2
+        },
+        "next": "humanities_d_branch2_values",
+        "rationale": "Adds a 4th option to a 3-option node focusing on microeconomic price mechanics and public budgets."
+      }
+    ]
+  },
+  {
+    "courseId": "agri",
+    "abbr": "BSc Agriculture",
+    "proposals": [
+      {
+        "type": "existing_option",
+        "tree": "bio_math/deep_dive",
+        "nodeId": "bio_math_d_branch1_strength",
+        "optionId": "bio_math_d_branch1_strengthc",
+        "optionText": "Recording changes in a simple plant observation",
+        "currentEvidence": {
+          "biotech": 1
+        },
+        "proposedEvidence": {
+          "biotech": 1,
+          "agri": 1
+        },
+        "rationale": "Systematic documentation of plant physiology, germination stages, and phenology is fundamental to agricultural science."
+      },
+      {
+        "type": "existing_option",
+        "tree": "bio_math/deep_dive",
+        "nodeId": "bio_math_d_branch1_lived_experience",
+        "optionId": "bio_math_d_branch1_lived_experiencec",
+        "optionText": "Keep an observation diary about a plant or seed",
+        "currentEvidence": {
+          "biotech": 2
+        },
+        "proposedEvidence": {
+          "biotech": 1,
+          "agri": 1
+        },
+        "rationale": "Agronomic trials and seed testing involve continuous observational diaries of crop growth."
+      },
+      {
+        "type": "existing_option",
+        "tree": "bio/deep_dive",
+        "nodeId": "bio_d_branch1_lived_experience",
+        "optionId": "bio_d_branch1_lived_experiencec",
+        "optionText": "Keep an observation diary about a plant or seed",
+        "currentEvidence": {
+          "biotech": 2
+        },
+        "proposedEvidence": {
+          "biotech": 1,
+          "agri": 1
+        },
+        "rationale": "Directly links natural biological observation habits with agricultural degree pathways."
+      },
+      {
+        "type": "new_option_wording",
+        "combination": "bio",
+        "route": "deep_dive",
+        "dimension": "work_style",
+        "nodeId": "bio_d_branch1_work_style",
+        "optionId": "bio_d_branch1_work_styled",
+        "proposedText": "Explore how crops grow and how soil health can be protected",
+        "evidence": {
+          "agri": 2
+        },
+        "next": "bio_d_branch1_values",
+        "rationale": "Adds a 4th option to a 3-option node in biology focusing on crop science and sustainable agronomy."
+      }
+    ]
+  },
+  {
+    "courseId": "mlt",
+    "abbr": "Medical Lab Science",
+    "proposals": [
+      {
+        "type": "existing_option",
+        "tree": "bio_math/deep_dive",
+        "nodeId": "bio_math_d_branch1_work_style",
+        "optionId": "bio_math_d_branch1_work_stylea",
+        "optionText": "Explore how living cells can be studied",
+        "currentEvidence": {
+          "biotech": 2
+        },
+        "proposedEvidence": {
+          "biotech": 1,
+          "mlt": 1
+        },
+        "rationale": "Studying cells under a microscope for pathology, cytotechnology, and histology is core diagnostic MLT/BMLS work."
+      },
+      {
+        "type": "existing_option",
+        "tree": "bio/deep_dive",
+        "nodeId": "bio_d_branch1_work_style",
+        "optionId": "bio_d_branch1_work_stylea",
+        "optionText": "Explore how living cells can be studied",
+        "currentEvidence": {
+          "biotech": 2
+        },
+        "proposedEvidence": {
+          "biotech": 1,
+          "mlt": 1
+        },
+        "rationale": "Microscopic examination of biological specimens connects directly to medical laboratory science."
+      },
+      {
+        "type": "existing_option",
+        "tree": "bio_math/deep_dive",
+        "nodeId": "bio_math_d_branch1_doubt",
+        "optionId": "bio_math_d_branch1_doubta",
+        "optionText": "Exploring living cells, even if observations need repeating",
+        "currentEvidence": {
+          "biotech": 1
+        },
+        "proposedEvidence": {
+          "biotech": 1,
+          "mlt": 1
+        },
+        "rationale": "Repeated cell assays and staining procedures directly match clinical laboratory diagnostic practice."
+      },
+      {
+        "type": "new_option_wording",
+        "combination": "bio_math",
+        "route": "deep_dive",
+        "dimension": "values",
+        "nodeId": "bio_math_d_branch1_values",
+        "optionId": "bio_math_d_branch1_valuesd",
+        "proposedText": "Reliable diagnostic test results that doctors and patients can trust",
+        "evidence": {
+          "mlt": 1
+        },
+        "next": "bio_math_d_branch1_strength",
+        "rationale": "Adds a 4th option to a 3-option node matching dimension 'values', focusing on diagnostic test integrity."
+      }
+    ]
+  },
+  {
+    "courseId": "radiology",
+    "abbr": "Medical Imaging (B.MRIT)",
+    "proposals": [
+      {
+        "type": "existing_option",
+        "tree": "bio_math/deep_dive",
+        "nodeId": "bio_math_d_branch0_values",
+        "optionId": "bio_math_d_branch0_valuesc",
+        "optionText": "People understanding what is happening in their bodies",
+        "currentEvidence": {
+          "med": 1
+        },
+        "proposedEvidence": {
+          "med": 1,
+          "radiology": 1
+        },
+        "rationale": "Diagnostic imaging scans exist specifically to reveal anatomical and pathological structures inside the human body."
+      },
+      {
+        "type": "existing_option",
+        "tree": "bio/deep_dive",
+        "nodeId": "bio_d_branch0_values",
+        "optionId": "bio_d_branch0_valuesb",
+        "optionText": "People understanding what is happening in their bodies",
+        "currentEvidence": {
+          "med": 1
+        },
+        "proposedEvidence": {
+          "med": 1,
+          "radiology": 1
+        },
+        "rationale": "Shared diagnostic purpose between medicine and clinical medical radiology."
+      },
+      {
+        "type": "new_option_wording",
+        "combination": "bio",
+        "route": "deep_dive",
+        "dimension": "work_style",
+        "nodeId": "bio_d_branch0_work_style",
+        "optionId": "bio_d_branch0_work_styled",
+        "proposedText": "Explore how medical scans and imaging tools reveal what happens inside the body",
+        "evidence": {
+          "radiology": 2
+        },
+        "next": "bio_d_branch0_values",
+        "rationale": "Adds a 4th option to a 3-option node in biology focusing on radiological technology."
+      }
+    ]
+  },
+  {
+    "courseId": "itep",
+    "abbr": "ITEP Teaching",
+    "proposals": [
+      {
+        "type": "existing_option",
+        "tree": "humanities/deep_dive",
+        "nodeId": "humanities_d_branch0_strength",
+        "optionId": "humanities_d_branch0_strengtha",
+        "optionText": "Listening to different needs before planning community support",
+        "currentEvidence": {
+          "bsw": 1
+        },
+        "proposedEvidence": {
+          "bsw": 1,
+          "itep": 1
+        },
+        "rationale": "Differentiating instruction based on diverse student learning needs mirrors community needs assessment."
+      },
+      {
+        "type": "existing_option",
+        "tree": "humanities_maths/deep_dive",
+        "nodeId": "humanities_maths_d_branch0_strength",
+        "optionId": "humanities_maths_d_branch0_strengtha",
+        "optionText": "Listening to different needs before planning community support",
+        "currentEvidence": {
+          "bsw": 1
+        },
+        "proposedEvidence": {
+          "bsw": 1,
+          "itep": 1
+        },
+        "rationale": "Understanding varied learner backgrounds is central to teacher education."
+      },
+      {
+        "type": "new_option_wording",
+        "combination": "humanities",
+        "route": "deep_dive",
+        "dimension": "interest",
+        "nodeId": "humanities_d_root",
+        "optionId": "humanities_d_rootd",
+        "proposedText": "Explaining ideas and helping classmates understand new topics",
+        "evidence": {
+          "itep": 1
+        },
+        "next": "humanities_d_branch0_work_style",
+        "rationale": "Adds a 4th option on the 3-option humanities root node capturing passion for teaching and explaining."
+      },
+      {
+        "type": "new_option_wording",
+        "combination": "humanities_maths",
+        "route": "deep_dive",
+        "dimension": "interest",
+        "nodeId": "humanities_maths_d_root",
+        "optionId": "humanities_maths_d_rootd",
+        "proposedText": "Explaining ideas and helping classmates understand new topics",
+        "evidence": {
+          "itep": 1
+        },
+        "next": "humanities_maths_d_branch0_work_style",
+        "rationale": "Adds a 4th option on the 3-option humanities with maths root node focusing on educational guidance."
+      }
+    ]
+  }
+]

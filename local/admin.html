@@ -1,0 +1,2689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skill Compass — Command & Analytics Suite</title>
+  <link rel="icon" type="image/png" href="/assets/brand/bvm-logo.png">
+  <style>
+    @font-face {
+      font-family: "Jost";
+      src: url("/assets/fonts/jost-var.woff2") format("woff2");
+      font-weight: 300 700;
+      font-display: swap;
+    }
+
+    /* ================= SELINE ANALYTICS DESIGN TOKENS ================= */
+    :root {
+      /* Colors */
+      --color-stone-canvas: #fafaf9;
+      --color-pure-white: #ffffff;
+      --color-stone-border: #e8e6e5;
+      --color-stone-muted: #d6d3d1;
+      --color-ash-gray: #a8a29e;
+      --color-warm-gray: #78716c;
+      --color-ink-black: #0c0a09;
+      --color-soot: #1c1917;
+      --color-sky-wash: #c1e1f7;
+      --color-cyan-signal: #3ba6f1;
+      --color-cyan-edge: #3398e1;
+
+      /* Typography Stacks */
+      --font-roobert: "Roobert", "Jost", ui-sans-serif, system-ui, -apple-system, sans-serif;
+      --font-inter: "Inter", "Jost", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+      /* Semantic Mappings */
+      --bg: var(--color-stone-canvas);
+      --card-bg: var(--color-pure-white);
+      --card-border: var(--color-stone-border);
+      --navy: var(--color-soot);
+      --navy-dark: #000000;
+      --blue: var(--color-cyan-signal);
+      --blue-hover: var(--color-cyan-edge);
+      --blue-light: var(--color-sky-wash);
+      --maroon: #92210F;
+      --maroon-light: #FEF2F2;
+      --text: var(--color-ink-black);
+      --text-muted: var(--color-warm-gray);
+      --text-subtle: var(--color-ash-gray);
+      --success: #166534;
+      --success-bg: #DCFCE7;
+      --warning: #854D0E;
+      --warning-bg: #FEF9C3;
+      --danger: #991B1B;
+      --danger-bg: #FEE2E2;
+      --radius: 10px;
+      --radius-sm: 6px;
+      --radius-pill: 9999px;
+      --shadow-sm: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+      --shadow-md: rgba(0, 0, 0, 0.05) 0px 4px 16px 0px;
+      --shadow-xl: rgba(17, 12, 46, 0.12) 0px 12px 45px 0px;
+
+      /* Layout Dimensions */
+      --outseta-topbar-bg: var(--color-pure-white);
+      --outseta-rail-width: 72px;
+      --outseta-right-width: 340px;
+      --bvm-blue: var(--color-cyan-signal);
+      --bvm-blue-hover: var(--color-cyan-edge);
+      --bvm-blue-tint: var(--color-sky-wash);
+      --bvm-blue-border: var(--color-stone-border);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: var(--font-inter); }
+    body {
+      background-color: var(--color-stone-canvas);
+      color: var(--color-ink-black);
+      min-height: 100vh;
+      font-size: 14.5px;
+      line-height: 1.64;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* 1. Seline Top Navbar */
+    .outseta-topbar {
+      height: 52px;
+      background: var(--outseta-topbar-bg);
+      color: var(--color-ink-black);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+      position: sticky;
+      top: 0;
+      z-index: 200;
+      border-bottom: 1px solid var(--color-stone-border);
+      box-shadow: var(--shadow-sm);
+    }
+    .outseta-topbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      width: 220px;
+      cursor: pointer;
+    }
+    .outseta-brand-icon {
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      background: #fff;
+      padding: 2px;
+      border: 1px solid var(--color-stone-border);
+    }
+    .outseta-brand-title {
+      font-family: var(--font-roobert);
+      font-size: 15px;
+      font-weight: 500;
+      letter-spacing: -0.015em;
+      color: var(--color-ink-black);
+    }
+
+    .outseta-topbar-search {
+      flex: 1;
+      max-width: 480px;
+      position: relative;
+    }
+    .outseta-search-input {
+      width: 100%;
+      height: 34px;
+      background: #FFFFFF;
+      border: 1px solid var(--color-stone-border);
+      border-radius: 6px;
+      padding: 0 32px 0 34px;
+      color: var(--color-ink-black);
+      font-size: 13.5px;
+      outline: none;
+      transition: all 0.15s ease;
+    }
+    .outseta-search-input:focus {
+      border-color: var(--color-cyan-signal);
+      box-shadow: 0 0 0 2px var(--color-sky-wash);
+    }
+    .outseta-search-icon {
+      position: absolute;
+      left: 10px;
+      top: 9px;
+      color: var(--color-ash-gray);
+      pointer-events: none;
+    }
+    .search-clear-btn {
+      position: absolute;
+      right: 8px;
+      top: 7px;
+      background: none;
+      border: none;
+      color: var(--color-ash-gray);
+      cursor: pointer;
+      font-size: 13px;
+      display: none;
+    }
+
+    .outseta-topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      position: relative;
+    }
+    .outseta-help-link {
+      font-size: 13px;
+      color: var(--color-warm-gray);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+    }
+    .outseta-help-link:hover { color: var(--color-ink-black); }
+    
+    .nav-icon-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--color-warm-gray);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 6px;
+      border-radius: 6px;
+      transition: background 0.12s ease;
+    }
+    .nav-icon-btn:hover { background: #f5f5f4; color: var(--color-ink-black); }
+    .nav-badge-dot {
+      position: absolute;
+      top: 4px;
+      right: 4px;
+      width: 7px;
+      height: 7px;
+      background: var(--color-cyan-signal);
+      border-radius: 50%;
+      box-shadow: 0 0 0 2px #fff;
+    }
+
+    .outseta-avatar-badge {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--color-soot);
+      color: #fff;
+      font-size: 11.5px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 0.12s ease;
+    }
+    .outseta-avatar-badge:hover { transform: scale(1.05); }
+
+    /* 2. Seline Workspace Layout */
+    .outseta-layout {
+      display: flex;
+      min-height: calc(100vh - 52px);
+    }
+
+    /* Slim Left Icon Rail */
+    .outseta-rail {
+      width: var(--outseta-rail-width);
+      background: var(--color-pure-white);
+      border-right: 1px solid var(--color-stone-border);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 12px 0;
+      position: sticky;
+      top: 52px;
+      height: calc(100vh - 52px);
+      flex-shrink: 0;
+      z-index: 100;
+    }
+    .rail-nav-group {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .rail-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 10px 0;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--color-warm-gray);
+      transition: all 0.15s ease;
+      position: relative;
+      text-decoration: none;
+      width: 100%;
+    }
+    .rail-item:hover {
+      color: var(--color-ink-black);
+      background: var(--color-stone-canvas);
+    }
+    .rail-item.active {
+      color: var(--color-ink-black);
+    }
+    .rail-item.active .rail-icon {
+      background: var(--color-soot);
+      color: #FFFFFF;
+      border-radius: 9999px;
+      width: 32px;
+      height: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .rail-icon {
+      font-size: 16px;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 9999px;
+      transition: all 0.15s ease;
+    }
+    .rail-label {
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+    }
+
+    /* Outseta Workspace */
+    .outseta-workspace {
+      flex: 1;
+      display: flex;
+      background: var(--color-stone-canvas);
+      min-width: 0;
+    }
+    .outseta-main-col {
+      flex: 1;
+      padding: 24px 32px 48px;
+      min-width: 0;
+    }
+
+    /* Seline Highlight Span */
+    .seline-highlight {
+      color: var(--color-cyan-edge);
+      background: var(--color-sky-wash);
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-weight: 400;
+      display: inline-block;
+    }
+
+    /* Notice Banner */
+    .outseta-notice-banner {
+      background: #FFFFFF;
+      border: 1px solid var(--color-stone-border);
+      border-radius: 10px;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 13.5px;
+      color: var(--color-ink-black);
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+    .outseta-notice-icon {
+      color: var(--color-cyan-edge);
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+    .outseta-notice-link {
+      color: var(--color-cyan-edge);
+      font-weight: 500;
+      text-decoration: none;
+      margin-left: 6px;
+    }
+    .outseta-notice-link:hover { text-decoration: underline; }
+
+    /* Seline Editorial Greeting */
+    .outseta-greeting {
+      font-family: var(--font-roobert);
+      font-size: 28px;
+      font-weight: 400;
+      letter-spacing: -0.021em;
+      color: var(--color-ink-black);
+      margin-bottom: 20px;
+      line-height: 1.25;
+    }
+
+    /* Guidance Card */
+    .outseta-guidance-card {
+      background: #FFFFFF;
+      border: 1px solid var(--color-stone-border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+    .guidance-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 16px;
+    }
+    .guidance-left {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+    .guidance-badge-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 6px;
+      background: var(--color-sky-wash);
+      color: var(--color-cyan-edge);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .guidance-title {
+      font-family: var(--font-roobert);
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--color-ink-black);
+      margin: 0;
+    }
+    .guidance-sub {
+      font-size: 13px;
+      color: var(--color-warm-gray);
+      margin: 2px 0 0;
+    }
+    .guidance-close {
+      background: none;
+      border: none;
+      color: var(--color-ash-gray);
+      font-size: 14px;
+      cursor: pointer;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    .guidance-close:hover { background: #f5f5f4; color: var(--color-ink-black); }
+    .guidance-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+    }
+    .guidance-subcard {
+      background: #FAF9F8;
+      border: 1px solid var(--color-stone-border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      text-decoration: none;
+      transition: all 0.15s ease;
+      cursor: pointer;
+    }
+    .guidance-subcard:hover {
+      background: #FFFFFF;
+      border-color: var(--color-stone-muted);
+      box-shadow: var(--shadow-sm);
+    }
+    .guidance-subcard-title {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--color-ink-black);
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 4px;
+    }
+    .guidance-subcard-desc {
+      font-size: 12.5px;
+      color: var(--color-warm-gray);
+      line-height: 1.45;
+      margin: 0;
+    }
+
+    /* Activity Timeline */
+    .outseta-activity-section {
+      background: #FFFFFF;
+      border: 1px solid var(--color-stone-border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+    .activity-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      position: relative;
+    }
+    .activity-title {
+      font-family: var(--font-roobert);
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--color-ink-black);
+    }
+    .activity-filter-btn {
+      font-size: 12.5px;
+      color: var(--color-warm-gray);
+      background: #FFFFFF;
+      border: 1px solid var(--color-stone-border);
+      border-radius: 9999px;
+      padding: 4px 12px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      transition: all 0.12s ease;
+    }
+    .activity-filter-btn:hover {
+      border-color: var(--color-stone-muted);
+      color: var(--color-ink-black);
+    }
+    .activity-date-group {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--color-ash-gray);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin: 12px 0 8px;
+    }
+    .activity-timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .activity-item {
+      font-size: 13.5px;
+      color: var(--color-ink-black);
+      padding: 9px 12px;
+      border-radius: 6px;
+      transition: background 0.12s ease;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-left: 2px solid transparent;
+    }
+    .activity-item:hover {
+      background: #FAF9F8;
+      border-left-color: var(--color-cyan-signal);
+    }
+    .activity-item strong { font-weight: 500; }
+    .activity-item em { color: var(--color-warm-gray); font-style: normal; }
+
+    /* Controls Bar */
+    .controls-bar {
+      background: #FFFFFF;
+      border: 1px solid var(--color-stone-border);
+      border-radius: 10px;
+      padding: 12px 18px;
+      margin-bottom: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+    .controls-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .ctrl-label {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--color-warm-gray);
+    }
+    .ctrl-select, .ctrl-input {
+      height: 32px;
+      border: 1px solid var(--color-stone-border);
+      border-radius: 6px;
+      padding: 0 10px;
+      font-size: 13px;
+      background: #FFFFFF;
+      color: var(--color-ink-black);
+      outline: none;
+    }
+    .ctrl-select:focus, .ctrl-input:focus {
+      border-color: var(--color-cyan-signal);
+    }
+    .toggle-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--color-ink-black);
+      cursor: pointer;
+    }
+    .toggle-switch input { accent-color: var(--color-cyan-signal); }
+
+    /* Diagnostics Time-Window Ticker Box */
+    .diag-box {
+      background: #FFFFFF;
+      border: 1px solid var(--color-stone-border);
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .diag-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .diag-window-pills {
+      display: inline-flex;
+      background: #FAF9F8;
+      border: 1px solid var(--color-stone-border);
+      border-radius: 9999px;
+      padding: 2px;
+      gap: 2px;
+    }
+    .diag-pill {
+      background: none;
+      border: none;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      cursor: pointer;
+      color: var(--color-warm-gray);
+      transition: all 0.12s ease;
+    }
+    .diag-pill.active {
+      background: var(--color-soot);
+      color: #FFFFFF;
+    }
+    .diag-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 10px;
+      border-radius: 9999px;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+    .diag-badge.healthy { background: var(--success-bg); color: var(--success); }
+    .diag-badge.warning { background: var(--danger-bg); color: var(--danger); }
+    
+    .diag-metrics {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+    }
+    .diag-metric-item {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+    }
+    .diag-metric-num {
+      font-family: var(--font-roobert);
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--color-ink-black);
+    }
+
+    /* KPI Cards Grid */
+    .grid-kpi {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .kpi-card {
+      background: #FFFFFF;
+      border: 1px solid var(--color-stone-border);
+      border-radius: 10px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .kpi-label {
+      font-size: 11.5px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--color-warm-gray);
+      margin-bottom: 6px;
+    }
+    .kpi-val {
+      font-family: var(--font-roobert);
+      font-size: 26px;
+      font-weight: 400;
+      letter-spacing: -0.021em;
+      color: var(--color-ink-black);
+      line-height: 1.15;
+      margin-bottom: 4px;
+    }
+    .kpi-sub {
+      font-size: 12px;
+      color: var(--color-ash-gray);
+    }
+
+    /* Grid 2 Column & Content Cards */
+    .grid-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: #FFFFFF;
+      border: 1px solid var(--color-stone-border);
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 24px;
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 16px;
+    }
+    .card-title {
+      font-family: var(--font-roobert);
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--color-ink-black);
+    }
+    .card-subtitle {
+      font-size: 12.5px;
+      color: var(--color-warm-gray);
+      margin-top: 2px;
+    }
+
+    /* Data Tables */
+    .data-table-wrap {
+      width: 100%;
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      text-align: left;
+    }
+    th {
+      font-size: 11.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--color-ash-gray);
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--color-stone-border);
+    }
+    td {
+      padding: 11px 12px;
+      border-bottom: 1px solid #FAF9F8;
+      color: var(--color-ink-black);
+    }
+    tr.row-clickable:hover {
+      background: #FAF9F8;
+      cursor: pointer;
+    }
+    
+    /* Meter Fill */
+    .meter {
+      height: 6px;
+      background: #FAF9F8;
+      border-radius: 9999px;
+      overflow: hidden;
+      margin-top: 4px;
+      border: 1px solid var(--color-stone-border);
+    }
+    .meter-fill {
+      height: 100%;
+      background: var(--color-cyan-signal);
+      border-radius: 9999px;
+    }
+    .meter-fill.success { background: var(--success); }
+    .meter-fill.danger { background: var(--danger); }
+    .meter-fill.blue { background: var(--color-cyan-edge); }
+
+    /* Badges */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 8px;
+      border-radius: 9999px;
+      font-size: 11px;
+      font-weight: 500;
+    }
+    .badge-bvm { background: var(--color-sky-wash); color: var(--color-cyan-edge); }
+    .badge-nat { background: #FAF9F8; color: var(--color-warm-gray); border: 1px solid var(--color-stone-border); }
+    .badge-yes { background: var(--success-bg); color: var(--success); }
+    .badge-partly { background: var(--warning-bg); color: var(--warning); }
+    .badge-no { background: var(--danger-bg); color: var(--danger); }
+    .badge-suppressed { background: #FAF9F8; color: var(--color-ash-gray); }
+    .badge-navy { background: var(--color-soot); color: #fff; }
+
+    /* Filter Bar */
+    .filter-bar {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .filter-bar .ctrl-input { flex: 1; min-width: 200px; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 16px;
+      border-radius: var(--radius-pill);
+      font-size: 13.5px;
+      font-weight: 500;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.15s ease;
+      text-decoration: none;
+    }
+    .btn-primary, .btn-navy {
+      background: var(--color-cyan-signal);
+      border-color: var(--color-cyan-edge);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover, .btn-navy:hover {
+      background: var(--color-cyan-edge);
+      color: #FFFFFF;
+      transform: translateY(-1px);
+    }
+    .btn-ghost {
+      background: transparent;
+      color: var(--color-ink-black);
+      border-color: var(--color-stone-border);
+    }
+    .btn-ghost:hover {
+      background: #FAF9F8;
+      border-color: var(--color-stone-muted);
+      transform: translateY(-1px);
+    }
+    .btn-sm {
+      padding: 4px 12px;
+      font-size: 12.5px;
+    }
+
+    /* 3. Seline Right Column (Action Cards & Live Diagnostics) */
+    .outseta-right-col {
+      width: var(--outseta-right-width);
+      background: var(--color-pure-white);
+      border-left: 1px solid var(--color-stone-border);
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+    }
+    .right-col-tabs {
+      display: flex;
+      border-bottom: 1px solid var(--color-stone-border);
+    }
+    .right-tab-btn {
+      flex: 1;
+      height: 48px;
+      background: none;
+      border: none;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--color-warm-gray);
+      cursor: pointer;
+      position: relative;
+    }
+    .right-tab-btn.active {
+      color: var(--color-ink-black);
+      font-weight: 600;
+    }
+    .right-tab-btn.active::after {
+      content: "";
+      position: absolute;
+      bottom: -1px;
+      left: 16px;
+      right: 16px;
+      height: 2px;
+      background: var(--color-cyan-signal);
+    }
+    .right-col-filter {
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #FAF9F8;
+      font-size: 13px;
+      color: var(--color-warm-gray);
+    }
+    .right-col-filter-select {
+      border: 1px solid var(--color-stone-border);
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 12px;
+      background: #FFFFFF;
+      color: var(--color-ink-black);
+    }
+    .right-cards-body {
+      padding: 20px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .outseta-action-card {
+      text-align: center;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      border: 1px solid var(--color-stone-border);
+      border-radius: 10px;
+      background: #FFFFFF;
+      box-shadow: var(--shadow-sm);
+    }
+    .outseta-card-title {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--color-ink-black);
+      margin: 0;
+      line-height: 1.4;
+    }
+    .outseta-btn-bvm {
+      background: var(--color-cyan-signal);
+      color: #FFFFFF;
+      border: 1px solid var(--color-cyan-edge);
+      border-radius: 9999px;
+      padding: 7px 20px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+    .outseta-btn-bvm:hover {
+      background: var(--color-cyan-edge);
+      transform: translateY(-1px);
+    }
+
+    /* 4. Student Dossier Slide-out Drawer */
+    .drawer-overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(12, 10, 9, 0.4);
+      z-index: 1000;
+      display: none;
+      backdrop-filter: blur(4px);
+    }
+    .drawer-overlay.open { display: block; }
+    .drawer {
+      position: fixed;
+      top: 0; right: 0; bottom: 0;
+      width: 580px;
+      max-width: 95vw;
+      background: #FFFFFF;
+      box-shadow: var(--shadow-xl);
+      z-index: 1001;
+      display: flex;
+      flex-direction: column;
+      transform: translateX(100%);
+      transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .drawer-overlay.open .drawer { transform: translateX(0); }
+    .drawer-header {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--color-stone-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #FFFFFF;
+    }
+    .drawer-title {
+      font-family: var(--font-roobert);
+      font-size: 17px;
+      font-weight: 500;
+      color: var(--color-ink-black);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .drawer-close {
+      background: none;
+      border: none;
+      font-size: 16px;
+      color: var(--color-ash-gray);
+      cursor: pointer;
+      padding: 4px 8px;
+      border-radius: 6px;
+    }
+    .drawer-close:hover { background: #FAF9F8; color: var(--color-ink-black); }
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .dossier-section {
+      background: #FFFFFF;
+      border: 1px solid var(--color-stone-border);
+      border-radius: 8px;
+      padding: 14px 16px;
+    }
+    .dossier-sec-title {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--color-warm-gray);
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .student-bubble {
+      background: #FAF9F8;
+      border-left: 3px solid var(--color-cyan-signal);
+      padding: 10px 14px;
+      border-radius: 0 6px 6px 0;
+      font-size: 13.5px;
+      color: var(--color-ink-black);
+      font-style: italic;
+    }
+    .counselor-bubble {
+      background: var(--color-sky-wash);
+      border-left: 3px solid var(--color-cyan-edge);
+      padding: 10px 14px;
+      border-radius: 0 6px 6px 0;
+      font-size: 13px;
+      color: var(--color-ink-black);
+      line-height: 1.5;
+    }
+
+    /* Popovers (Notifications & Admin Menu) */
+    .popover-menu {
+      position: absolute;
+      top: 48px;
+      right: 0;
+      width: 320px;
+      background: #FFFFFF;
+      border: 1px solid var(--color-stone-border);
+      border-radius: 10px;
+      box-shadow: var(--shadow-xl);
+      z-index: 300;
+      display: none;
+      padding: 12px;
+      animation: tabFadeIn 0.14s ease-out;
+    }
+    .popover-menu.open { display: block; }
+    .popover-header {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--color-ash-gray);
+      padding-bottom: 8px;
+      border-bottom: 1px solid #FAF9F8;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .popover-action-btn {
+      width: 100%;
+      text-align: left;
+      background: none;
+      border: none;
+      padding: 9px 10px;
+      font-size: 13px;
+      color: var(--color-ink-black);
+      border-radius: 6px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.12s ease;
+    }
+    .popover-action-btn:hover { background: #FAF9F8; color: var(--color-cyan-edge); }
+
+    /* Modals (CSV Import & Quick Help) */
+    .modal-overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(12, 10, 9, 0.4);
+      z-index: 1000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      backdrop-filter: blur(4px);
+    }
+    .modal-overlay.open { display: flex; }
+    .modal-card {
+      width: 520px;
+      max-width: 90vw;
+      background: #FFFFFF;
+      border: 1px solid var(--color-stone-border);
+      border-radius: 12px;
+      box-shadow: var(--shadow-xl);
+      padding: 24px;
+      position: relative;
+    }
+    .dropzone {
+      border: 2px dashed var(--color-stone-border);
+      border-radius: 8px;
+      padding: 32px 20px;
+      text-align: center;
+      background: #FAF9F8;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      margin: 16px 0;
+    }
+    .dropzone:hover, .dropzone.dragover {
+      border-color: var(--color-cyan-signal);
+      background: var(--color-sky-wash);
+    }
+
+    /* Toast Container */
+    #toastContainer {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 2000;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      pointer-events: none;
+    }
+    .toast {
+      background: var(--color-soot);
+      color: #FFFFFF;
+      padding: 10px 18px;
+      border-radius: 9999px;
+      font-size: 13px;
+      font-weight: 500;
+      box-shadow: var(--shadow-xl);
+      animation: tabFadeIn 0.15s ease-out;
+      pointer-events: auto;
+    }
+
+    /* Tab switching */
+    .tab-content { display: none; }
+    .tab-content.active { display: block; animation: tabFadeIn 0.15s ease-out; }
+    @keyframes tabFadeIn { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* Report Paper styling */
+    .report-paper {
+      background: #fff;
+      border: 1px solid var(--color-stone-border);
+      border-radius: 10px;
+      padding: 36px 40px;
+      box-shadow: var(--shadow-sm);
+      line-height: 1.6;
+    }
+
+    @media print {
+      body { background: #fff; }
+      .outseta-topbar, .outseta-rail, .outseta-right-col, .controls-bar, .diag-box, .no-print { display: none !important; }
+      .outseta-workspace { display: block; }
+      .outseta-main-col { padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <!-- 1. Top Navbar -->
+  <header class="outseta-topbar no-print">
+    <div class="outseta-topbar-brand" onclick="switchTab('telemetry'); refreshCurrentTab();" title="Reset view">
+      <img src="/assets/brand/bvm-logo.png" alt="BVM Logo" class="outseta-brand-icon">
+      <span class="outseta-brand-title">Skill Compass</span>
+    </div>
+
+    <div class="outseta-topbar-search">
+      <svg class="outseta-search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" id="globalOutsetaSearch" placeholder="Search student ID, degree pick, typed doubts..." class="outseta-search-input" onkeyup="handleGlobalSearch(event)">
+      <button class="search-clear-btn" id="globalSearchClear" onclick="clearGlobalSearch()">✕</button>
+    </div>
+
+    <div class="outseta-topbar-right">
+      <button class="outseta-help-link" onclick="openHelpModal()" title="Help & System Rules">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+        Help
+      </button>
+
+      <button class="nav-icon-btn" id="btnNotifications" onclick="toggleNotificationPopover()" title="System Alerts">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        <span class="nav-badge-dot"></span>
+      </button>
+
+      <div class="outseta-avatar-badge" id="btnAdminMenu" onclick="toggleAdminMenuPopover()" title="Systems Admin Menu">SA</div>
+
+      <!-- Popover: Notification Center -->
+      <div class="popover-menu" id="notificationPopover">
+        <div class="popover-header">
+          <span>System Alerts &amp; Rule W5</span>
+          <span style="font-size:11px; color:var(--color-cyan-edge); cursor:pointer;" onclick="toggleNotificationPopover()">Close</span>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:8px; font-size:12.5px;">
+          <div style="padding:6px; background:#FAF9F8; border-radius:6px; border-left:3px solid var(--success);">
+            <strong>Suppression Gate:</strong> Active (n &lt; 10 suppressed)
+          </div>
+          <div style="padding:6px; background:#FAF9F8; border-radius:6px; border-left:3px solid var(--color-cyan-signal);">
+            <strong>AI Cost Breaker:</strong> ₹15.37 / ₹650 cap (Healthy)
+          </div>
+          <div style="padding:6px; background:#FAF9F8; border-radius:6px; border-left:3px solid var(--warning);">
+            <strong>Ambiguity Rate:</strong> Monitored under 5% threshold
+          </div>
+        </div>
+      </div>
+
+      <!-- Popover: Systems Admin Menu -->
+      <div class="popover-menu" id="adminMenuPopover">
+        <div class="popover-header">
+          <span>Environment: DEV / PROTOTYPE</span>
+          <span style="font-size:11px; color:var(--color-cyan-edge); cursor:pointer;" onclick="toggleAdminMenuPopover()">Close</span>
+        </div>
+        <button class="popover-action-btn" onclick="seedDemoRecords()">
+          <span>⚡</span> Seed 300 Demo Records
+        </button>
+        <button class="popover-action-btn" onclick="wipeSyntheticData()">
+          <span>🧹</span> Wipe Synthetic Records
+        </button>
+        <button class="popover-action-btn" onclick="window.location.href='/admin/export.json'">
+          <span>💾</span> Download SQLite Backup (JSON)
+        </button>
+        <button class="popover-action-btn" onclick="window.location.href='/admin/export.csv'">
+          <span>📄</span> Export Submissions (CSV)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. Main App Layout -->
+  <div class="outseta-layout">
+    <!-- Slim Left Icon Rail -->
+    <aside class="outseta-rail no-print" aria-label="Module Navigation">
+      <nav class="rail-nav-group nav-tabs">
+        <button class="rail-item tab-btn active" data-tab="telemetry" onclick="switchTab('telemetry')" title="Telemetry">
+          <span class="rail-icon">📊</span>
+          <span class="rail-label">Telemetry</span>
+        </button>
+        <button class="rail-item tab-btn" data-tab="explorer" onclick="switchTab('explorer')" title="Student Journeys">
+          <span class="rail-icon">🔍</span>
+          <span class="rail-label">Journeys</span>
+        </button>
+        <button class="rail-item tab-btn" data-tab="accuracy" onclick="switchTab('accuracy')" title="Accuracy Lab">
+          <span class="rail-icon">🎯</span>
+          <span class="rail-label">Accuracy</span>
+        </button>
+        <button class="rail-item tab-btn" data-tab="principal" onclick="switchTab('principal')" title="Principal's Briefing">
+          <span class="rail-icon">📑</span>
+          <span class="rail-label">Briefing</span>
+        </button>
+        <button class="rail-item tab-btn" data-tab="ai" onclick="switchTab('ai')" title="AI Telemetry & Health">
+          <span class="rail-icon">🤖</span>
+          <span class="rail-label">AI Health</span>
+        </button>
+      </nav>
+
+      <div class="rail-nav-group">
+        <button class="rail-item" onclick="refreshCurrentTab()" title="Sync Telemetry">
+          <span class="rail-icon">↻</span>
+          <span class="rail-label">Sync</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Workspace Area -->
+    <div class="outseta-workspace">
+      <!-- Main Content Column -->
+      <main class="outseta-main-col">
+        <!-- Notice Banner -->
+        <div class="outseta-notice-banner no-print">
+          <span class="outseta-notice-icon">ⓘ</span>
+          <div>
+            During current session, student decisions have been logged across 28 degree routes.
+            <a href="javascript:void(0)" onclick="switchTab('principal'); generatePrincipalBriefing();" class="outseta-notice-link">Synthesize leadership briefing &gt;</a>
+          </div>
+        </div>
+
+        <h1 class="outseta-greeting">Hey there, Systems Admin — <span class="seline-highlight">Live Intelligence</span></h1>
+
+        <!-- Guidance Card -->
+        <div class="outseta-guidance-card no-print" id="guidanceCard">
+          <div class="guidance-head">
+            <div class="guidance-left">
+              <div class="guidance-badge-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+              </div>
+              <div>
+                <h2 class="guidance-title">A little guidance</h2>
+                <p class="guidance-sub">Real-time student decision intelligence, course match fidelity &amp; AI counseling pipeline</p>
+              </div>
+            </div>
+            <button class="guidance-close" onclick="document.getElementById('guidanceCard').style.display='none'" aria-label="Dismiss">✕</button>
+          </div>
+          <div class="guidance-grid">
+            <div onclick="switchTab('telemetry')" class="guidance-subcard">
+              <div class="guidance-subcard-title">
+                <span>Direct BVM Alignment</span>
+                <span style="color:var(--color-cyan-edge)">↗</span>
+              </div>
+              <p class="guidance-subcard-desc">Review live student match rates against active BVM degree programs and demand gaps.</p>
+            </div>
+            <div onclick="switchTab('principal'); generatePrincipalBriefing();" class="guidance-subcard">
+              <div class="guidance-subcard-title">
+                <span>Principal's Briefing (Rule W14)</span>
+                <span style="color:var(--color-cyan-edge)">↗</span>
+              </div>
+              <p class="guidance-subcard-desc">Produces official executive briefing with traffic lights, suggestions &amp; "You said, we will" action plan.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Activity Timeline Section (Live Dynamic Stream) -->
+        <div class="outseta-activity-section no-print" id="activityStreamWrap">
+          <div class="activity-head">
+            <h2 class="activity-title">Activity</h2>
+            <div style="display:flex; gap:8px;">
+              <select id="activityTypeFilter" class="right-col-filter-select" onchange="filterActivityStream(this.value)">
+                <option value="all">All Activity</option>
+                <option value="bvm">Direct BVM Matches Only</option>
+                <option value="doubts">Typed Doubts Only</option>
+              </select>
+            </div>
+          </div>
+          <div class="activity-date-group">Recent Student Submissions</div>
+          <div class="activity-timeline" id="activityTimelineList">
+            <div style="padding:12px; color:var(--color-warm-gray); font-size:13px;">Loading real-time activity stream...</div>
+          </div>
+        </div>
+
+        <!-- Global Filter & Version Bar -->
+        <div class="controls-bar no-print">
+          <div class="controls-group">
+            <span class="ctrl-label">Quiz Version:</span>
+            <select id="globalVersionSelect" class="ctrl-select" onchange="refreshCurrentTab()">
+              <option value="2" selected>Quiz v2 (Current 28-Course Architecture)</option>
+              <option value="1">Quiz v1 (Legacy)</option>
+              <option value="all">All Combined</option>
+            </select>
+
+            <label class="toggle-switch" title="Toggle 300 synthetic pilot responses">
+              <input type="checkbox" id="globalSyntheticToggle" onchange="refreshCurrentTab()">
+              <span>Include Synthetic Demo Cohort</span>
+            </label>
+          </div>
+
+          <div class="controls-group">
+            <span class="ctrl-label" id="lastSyncLabel">Synced just now</span>
+          </div>
+        </div>
+
+        <!-- TAB 1: COMMAND TELEMETRY -->
+        <div class="tab-content active" id="tab-telemetry">
+          <!-- Time-Window Diagnostics Ticker -->
+          <div class="diag-box">
+            <div class="diag-left">
+              <div>
+                <div style="font-size: 11.5px; text-transform: uppercase; color: var(--color-ash-gray); font-weight: 600; margin-bottom: 4px;">Diagnostics Window</div>
+                <div class="diag-window-pills">
+                  <button class="diag-pill" data-win="1h" onclick="changeDiagWindow('1h')">1 Hour</button>
+                  <button class="diag-pill active" data-win="24h" onclick="changeDiagWindow('24h')">24 Hours</button>
+                  <button class="diag-pill" data-win="7d" onclick="changeDiagWindow('7d')">7 Days</button>
+                  <button class="diag-pill" data-win="all" onclick="changeDiagWindow('all')">All Time</button>
+                </div>
+              </div>
+              <span class="diag-badge healthy" id="diagStatusBadge">● HEALTHY</span>
+            </div>
+
+            <div class="diag-metrics">
+              <div class="diag-metric-item">
+                <span class="diag-metric-num" id="diagTotalTested">0</span>
+                <span style="font-size:11.5px; color:var(--color-warm-gray);">Tested in Window</span>
+              </div>
+              <div class="diag-metric-item">
+                <span class="diag-metric-num" id="diagUxScore">100%</span>
+                <span style="font-size:11.5px; color:var(--color-warm-gray);">UX Completion Health</span>
+              </div>
+              <div class="diag-metric-item">
+                <span class="diag-metric-num" id="diagSatisfactionRate">100%</span>
+                <span style="font-size:11.5px; color:var(--color-warm-gray);">Satisfaction Index</span>
+              </div>
+              <div class="diag-metric-item">
+                <span class="diag-metric-num" id="diagErrorsCount" style="color:var(--danger);">0</span>
+                <span style="font-size:11.5px; color:var(--color-warm-gray);">AI / Breaker Errors</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- KPI Stat Cards -->
+          <div class="grid-kpi">
+            <div class="kpi-card">
+              <div class="kpi-label">Submissions Logged</div>
+              <div class="kpi-val" id="kpiTotal">0</div>
+              <div class="kpi-sub" id="kpiTotalSub">Real anonymous students</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Direct BVM Match Rate</div>
+              <div class="kpi-val" id="kpiBvmRate">0%</div>
+              <div class="kpi-sub" id="kpiBvmCounts">0 direct / 0 national</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Ambiguity Frequency</div>
+              <div class="kpi-val" id="kpiAmbiguityRate">0%</div>
+              <div class="kpi-sub" id="kpiAmbiguityCounts">Spread ≤ 5%</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Overall Satisfaction</div>
+              <div class="kpi-val" id="kpiSatisfaction">0%</div>
+              <div class="kpi-sub" id="kpiSatisfactionSub">Yes / Total Responses</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Median Duration</div>
+              <div class="kpi-val" id="kpiMedianDuration">0s</div>
+              <div class="kpi-sub" id="kpiMobileShare">0% Mobile</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Simulated AI Cost</div>
+              <div class="kpi-val" id="kpiAiSpend">₹0.00</div>
+              <div class="kpi-sub" id="kpiAiCalls">Cap ₹650 · 0 calls</div>
+            </div>
+          </div>
+
+          <!-- Subject Mix & Demand Gap -->
+          <div class="grid-2col">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <div class="card-title">Plus Two Academic Streams</div>
+                  <div class="card-subtitle">n ≥ 10 suppression applied</div>
+                </div>
+              </div>
+              <div class="data-table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Stream</th>
+                      <th>Students</th>
+                      <th>Share</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tblSubjectMix">
+                    <tr><td colspan="3" style="text-align:center;">Loading...</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <div class="card-title">Demand-Gap Matrix</div>
+                  <div class="card-subtitle">Top picks BVM does not offer</div>
+                </div>
+              </div>
+              <div class="data-table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Degree Track</th>
+                      <th>Demand</th>
+                      <th>Share</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tblDemandGap">
+                    <tr><td colspan="3" style="text-align:center;">Loading...</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Geographic Reach & Feedback Breakdown -->
+          <div class="grid-2col">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <div class="card-title">District Distribution</div>
+                  <div class="card-subtitle">Rule W5: Privacy-safe aggregation</div>
+                </div>
+              </div>
+              <div class="data-table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>District</th>
+                      <th>Count</th>
+                      <th>Share</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tblDistricts">
+                    <tr><td colspan="3" style="text-align:center;">Loading...</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <div class="card-title">Satisfaction Feedback by Stream</div>
+                  <div class="card-subtitle">"Did your top result feel right?"</div>
+                </div>
+              </div>
+              <div class="data-table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Stream</th>
+                      <th>Total</th>
+                      <th>Yes</th>
+                      <th>Partly</th>
+                      <th>No</th>
+                      <th>Positive</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tblFeedbackStream">
+                    <tr><td colspan="6" style="text-align:center;">Loading...</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: STUDENT JOURNEY EXPLORER -->
+        <div class="tab-content" id="tab-explorer">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <div class="card-title">Student Journey Submissions Explorer</div>
+                <div class="card-subtitle">Inspect individual student choices, activity ratings (0–3), tie-breakers, and typed doubts</div>
+              </div>
+              <div class="controls-group">
+                <span id="explorerResultCount" style="font-size:12.5px; color:var(--color-warm-gray); font-weight:500;">Showing 0 submissions</span>
+              </div>
+            </div>
+
+            <!-- Filter Bar -->
+            <div class="filter-bar">
+              <input type="text" id="filterSearch" class="ctrl-input" placeholder="Search by ID, top course, typed doubt, or wished degree..." oninput="debounceFetchSubmissions()">
+              
+              <select id="filterStream" class="ctrl-select" onchange="fetchSubmissions()">
+                <option value="all">All Streams</option>
+                <option value="commerce">Commerce</option>
+                <option value="humanities">Humanities</option>
+                <option value="math">Math / Computer Science</option>
+                <option value="bio">Biology (no Maths)</option>
+                <option value="bio_math">Biology &amp; Maths</option>
+              </select>
+
+              <select id="filterSatisfaction" class="ctrl-select" onchange="fetchSubmissions()">
+                <option value="all">All Feedback</option>
+                <option value="yes">Spot on (Yes)</option>
+                <option value="partly">Mixed (Partly)</option>
+                <option value="no">Did not fit (No)</option>
+              </select>
+
+              <button class="btn btn-navy btn-sm" onclick="fetchSubmissions()">Filter</button>
+              <button class="btn btn-ghost btn-sm" onclick="resetExplorerFilters()">Reset</button>
+            </div>
+
+            <!-- Submissions Table -->
+            <div class="data-table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Time (IST)</th>
+                    <th>Stream</th>
+                    <th>Top Recommended Degree</th>
+                    <th>Satisfaction</th>
+                    <th>Typed Career Doubt / Question</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="tblSubmissionsBody">
+                  <tr><td colspan="6" style="text-align:center; padding: 2rem;">Loading submissions...</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:16px; font-size:13px;">
+              <div id="paginationInfo">Page 1</div>
+              <div style="display:flex; gap:8px;">
+                <button class="btn btn-ghost btn-sm" id="btnPrevPage" onclick="prevSubmissionsPage()" disabled>← Previous</button>
+                <button class="btn btn-ghost btn-sm" id="btnNextPage" onclick="nextSubmissionsPage()">Next →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: ACCURACY LAB -->
+        <div class="tab-content" id="tab-accuracy">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <div class="card-title">Real-Data Accuracy &amp; Continuous Improvement Lab</div>
+                <div class="card-subtitle">Comparing what the algorithm recommended vs what students actually wished for</div>
+              </div>
+            </div>
+
+            <div class="grid-2col">
+              <div>
+                <h3 style="font-size:14px; font-weight:600; color:var(--color-ink-black); margin-bottom:10px;">Top Desired / Wished Degrees (When Unsatisfied)</h3>
+                <div class="data-table-wrap">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Degree Name / Input</th>
+                        <th>Friction Instances</th>
+                        <th>Associated Streams</th>
+                      </tr>
+                    </thead>
+                    <tbody id="tblWishedCourses">
+                      <tr><td colspan="3" style="text-align:center;">Loading wished courses...</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div>
+                <h3 style="font-size:14px; font-weight:600; color:var(--color-ink-black); margin-bottom:10px;">Stated Career Interests vs Test Outcome</h3>
+                <div class="data-table-wrap">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Self-Reported Aligned Field</th>
+                        <th>Count</th>
+                        <th>Calibrated Action</th>
+                      </tr>
+                    </thead>
+                    <tbody id="tblUnalignedInterests">
+                      <tr><td colspan="3" style="text-align:center;">Loading interest mismatches...</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top:20px; background:#FAF9F8; border:1px solid var(--color-stone-border); border-radius:10px; padding:16px;">
+              <h3 style="font-size:14px; font-weight:600; color:var(--color-ink-black); margin-bottom:8px;">Algorithmic Calibration Directives</h3>
+              <ul style="padding-left:18px; font-size:13px; color:var(--color-warm-gray); line-height:1.6;">
+                <li><strong>Commerce &amp; Technology Crossover:</strong> Ensure Commerce students interested in FinTech or Data receive appropriate weighting without violating MG University Mathematics eligibility requirements.</li>
+                <li><strong>Bio-Math Ambiguity Gate:</strong> Check if spreads ≤ 5% correlate with high satisfaction when AI counselor notes are presented vs baseline results.</li>
+                <li><strong>Psychology &amp; Design Demand:</strong> Consistently monitor non-BVM demand to support college leadership in new academic program proposals.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 4: PRINCIPAL'S BRIEFING -->
+        <div class="tab-content" id="tab-principal">
+          <div class="card no-print">
+            <div class="card-header">
+              <div>
+                <div class="card-title">Principal's Confidential Briefing Generator (Rule W14)</div>
+                <div class="card-subtitle">Strict compliance with DPDP Act 2023 &amp; BVM data analysis standards (0 PII, n ≥ 10 suppression)</div>
+              </div>
+              <div style="display:flex; gap:8px;">
+                <button class="btn btn-navy" onclick="generatePrincipalBriefing()">⚡ Regenerate Briefing</button>
+                <button class="btn btn-ghost" onclick="copyPrincipalReportMarkdown()">📋 Copy Markdown</button>
+                <button class="btn btn-ghost" onclick="window.print()">🖨️ Print / Clean View</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="report-preview-box" id="principalReportContainer">
+            <div style="text-align:center; padding:3rem; color:var(--color-warm-gray);">
+              Click <strong>Regenerate Briefing</strong> to synthesize the latest college leadership report.
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 5: AI TELEMETRY -->
+        <div class="tab-content" id="tab-ai">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <div class="card-title">AI Counselor &amp; Model Telemetry</div>
+                <div class="card-subtitle">Real-time latency, tokens, cost caps, and model fallback health</div>
+              </div>
+            </div>
+
+            <div class="grid-kpi">
+              <div class="kpi-card">
+                <div class="kpi-label">Notes Delivered / Attempted</div>
+                <div class="kpi-val" id="aiKpiDelivered">0 / 0</div>
+                <div class="kpi-sub" id="aiKpiSuccessRate">Success: 0%</div>
+              </div>
+              <div class="kpi-card">
+                <div class="kpi-label">Latency (p50 / p95)</div>
+                <div class="kpi-val" id="aiKpiLatency">0.0s</div>
+                <div class="kpi-sub" id="aiKpiP95">p95: 0.0s</div>
+              </div>
+              <div class="kpi-card">
+                <div class="kpi-label">Fallback Frequency</div>
+                <div class="kpi-val" id="aiKpiFallback">0%</div>
+                <div class="kpi-sub" id="aiKpiModels">Models: gemini-2.5-flash</div>
+              </div>
+              <div class="kpi-card">
+                <div class="kpi-label">Avg Cost / Guidance</div>
+                <div class="kpi-val" id="aiKpiAvgCost">₹0.00</div>
+                <div class="kpi-sub" id="aiKpiTokens">In 0 · Out 0</div>
+              </div>
+            </div>
+
+            <h3 style="font-size:14px; font-weight:600; color:var(--color-ink-black); margin-bottom:10px;">Recent AI Invocations &amp; Consultations (ai_log)</h3>
+            <div class="data-table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Time (IST)</th>
+                    <th>Status</th>
+                    <th>Model</th>
+                    <th>Latency</th>
+                    <th>Codes</th>
+                    <th>Attempts</th>
+                    <th>Mode</th>
+                  </tr>
+                </thead>
+                <tbody id="tblAiLogs">
+                  <tr><td colspan="7" style="text-align:center;">Loading AI log telemetry...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <!-- 3. Right Column -->
+      <aside class="outseta-right-col no-print">
+        <div class="right-col-tabs">
+          <button class="right-tab-btn active" id="btnRightTabEngagement" onclick="toggleRightColumnTab('engagement')">Engagement</button>
+          <button class="right-tab-btn" id="btnRightTabDiagnostics" onclick="toggleRightColumnTab('diagnostics')">Diagnostics</button>
+        </div>
+
+        <div class="right-col-filter">
+          <span style="font-weight:600;">Time Window</span>
+          <select class="right-col-filter-select" id="rightColWindowSelect" onchange="changeDiagWindow(this.value)">
+            <option value="24h" selected>24 Hours</option>
+            <option value="1h">1 Hour</option>
+            <option value="7d">7 Days</option>
+            <option value="all">All Time</option>
+          </select>
+        </div>
+
+        <div class="right-cards-body" id="rightCardsEngagement">
+          <div class="outseta-action-card">
+            <h3 class="outseta-card-title">Manage Student Submissions Database</h3>
+            <div style="display:flex; gap:8px; width:100%; justify-content:center;">
+              <button onclick="openCsvImportModal()" class="outseta-btn-bvm">Import .csv</button>
+              <a href="/admin/export.csv" class="btn btn-ghost btn-sm" style="border-radius:9999px;">Export CSV</a>
+            </div>
+          </div>
+
+          <div class="outseta-action-card">
+            <h3 class="outseta-card-title">Leadership Briefing for College Principal</h3>
+            <button onclick="switchTab('principal'); generatePrincipalBriefing();" class="outseta-btn-bvm">Create one now</button>
+          </div>
+
+          <div class="outseta-action-card">
+            <h3 class="outseta-card-title">Career Doubts &amp; Student Inquiries Inbox</h3>
+            <button onclick="filterDoubtsOnly()" class="outseta-btn-bvm">Setup inbox</button>
+          </div>
+
+          <!-- Quick Summary Stat Cards -->
+          <div style="background:#FAF9F8; border:1px solid var(--color-stone-border); border-radius:10px; padding:16px;">
+            <div style="font-size:11px; font-weight:700; color:var(--color-ash-gray); text-transform:uppercase; margin-bottom:12px;">Diagnostics Summary</div>
+            <div style="display:flex; justify-content:space-between; margin-bottom:8px; font-size:13px;">
+              <span style="color:var(--color-warm-gray);">BVM Match Rate:</span>
+              <strong style="color:var(--color-cyan-edge);" id="rightColMatchRate">0%</strong>
+            </div>
+            <div style="display:flex; justify-content:space-between; margin-bottom:8px; font-size:13px;">
+              <span style="color:var(--color-warm-gray);">Ambiguity Rate:</span>
+              <strong style="color:var(--color-ink-black);" id="rightColAmbiguity">0%</strong>
+            </div>
+            <div style="display:flex; justify-content:space-between; font-size:13px;">
+              <span style="color:var(--color-warm-gray);">Health Index:</span>
+              <span class="badge badge-yes" id="rightColHealth">● HEALTHY</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Diagnostics Panel -->
+        <div class="right-cards-body" id="rightCardsDiagnostics" style="display:none;">
+          <div style="background:#FAF9F8; border:1px solid var(--color-stone-border); border-radius:10px; padding:16px;">
+            <div style="font-size:11px; font-weight:700; color:var(--color-ash-gray); text-transform:uppercase; margin-bottom:12px;">System Performance</div>
+            <div style="display:flex; justify-content:space-between; margin-bottom:8px; font-size:13px;">
+              <span style="color:var(--color-warm-gray);">SQLite Database:</span>
+              <strong style="color:var(--success);">Connected (WAL)</strong>
+            </div>
+            <div style="display:flex; justify-content:space-between; margin-bottom:8px; font-size:13px;">
+              <span style="color:var(--color-warm-gray);">Daily AI Budget:</span>
+              <strong>₹650 Cap</strong>
+            </div>
+            <div style="display:flex; justify-content:space-between; margin-bottom:8px; font-size:13px;">
+              <span style="color:var(--color-warm-gray);">Privacy Protection:</span>
+              <strong style="color:var(--success);">Rule W5 Enforced</strong>
+            </div>
+            <div style="display:flex; justify-content:space-between; font-size:13px;">
+              <span style="color:var(--color-warm-gray);">Local Emulator:</span>
+              <strong>Port 8787</strong>
+            </div>
+          </div>
+          <button onclick="refreshCurrentTab()" class="outseta-btn-bvm" style="width:100%;">↻ Run Health Check</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- 4. Student Dossier Slide-out Drawer -->
+  <div class="drawer-overlay" id="dossierOverlay" onclick="closeDossierOnBackdrop(event)">
+    <div class="drawer" id="dossierDrawer">
+      <div class="drawer-header">
+        <div class="drawer-title">
+          <span>🔬 Student Dossier</span>
+          <span class="badge badge-navy" id="dossierStreamBadge">COMMERCE</span>
+        </div>
+        <button class="drawer-close" onclick="closeDossier()" aria-label="Close dossier">✕</button>
+      </div>
+
+      <div class="drawer-body" id="dossierContent">
+        <!-- Filled dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. CSV Import Modal -->
+  <div class="modal-overlay" id="csvImportModal">
+    <div class="modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+        <h3 style="font-family:var(--font-roobert); font-size:17px; font-weight:500;">Batch Ingest CSV Data</h3>
+        <button class="drawer-close" onclick="closeCsvImportModal()">✕</button>
+      </div>
+      <p style="font-size:13px; color:var(--color-warm-gray);">Upload a CSV file containing survey or quiz responses. Rows will be validated against the 75-column schema and imported into SQLite as synthetic/pilot records.</p>
+      
+      <div class="dropzone" id="csvDropzone" onclick="document.getElementById('csvFileInput').click()">
+        <input type="file" id="csvFileInput" accept=".csv" style="display:none;" onchange="handleCsvFileSelected(event)">
+        <div style="font-size:24px; margin-bottom:8px;">📁</div>
+        <div style="font-size:13.5px; font-weight:500;" id="csvFileLabel">Click or drag a .csv file here</div>
+        <div style="font-size:12px; color:var(--color-ash-gray); margin-top:4px;">Supports exported responses and Google Form survey dumps</div>
+      </div>
+
+      <div style="display:flex; justify-content:flex-end; gap:8px;">
+        <button class="btn btn-ghost" onclick="closeCsvImportModal()">Cancel</button>
+        <button class="btn btn-primary" id="btnSubmitCsvImport" onclick="submitCsvImport()" disabled>Import Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. Help / Rule Reference Modal -->
+  <div class="modal-overlay" id="helpModal">
+    <div class="modal-card" style="width:640px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+        <h3 style="font-family:var(--font-roobert); font-size:17px; font-weight:500;">Skill Compass — Admin Quick Reference</h3>
+        <button class="drawer-close" onclick="closeHelpModal()">✕</button>
+      </div>
+      <div style="font-size:13px; color:var(--color-warm-gray); line-height:1.6; display:flex; flex-direction:column; gap:12px; max-height:70vh; overflow-y:auto; padding-right:8px;">
+        <div>
+          <strong style="color:var(--color-ink-black);">Rule W5 — Data Privacy by Default:</strong>
+          <p>Zero PII (names, phone numbers, email addresses) is stored in the responses database or sent to third-party APIs. Automatic PII Sanitizer strips contact info from student queries.</p>
+        </div>
+        <div>
+          <strong style="color:var(--color-ink-black);">Rule W14 — BVM Data Analysis Standard:</strong>
+          <p>Strict n ≥ 10 suppression applies to all district and demographic breakdowns. Principal Briefing includes traffic lights, qualitative voices, and an actionable "You said, we will" roadmap.</p>
+        </div>
+        <div>
+          <strong style="color:var(--color-ink-black);">Rule P1 — No Forced Bridging:</strong>
+          <p>BVM spotlight badges appear only when BVM directly offers the verified degree course. Match types are binary: <code>DIRECT_BVM_MATCH</code> or <code>NATIONAL_MATCH</code>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7. Floating Toast Notifications -->
+  <div id="toastContainer"></div>
+
+  <!-- Application Logic -->
+  <script>
+    let currentTab = "telemetry";
+    let currentSubmissionsPage = 0;
+    const SUBMISSIONS_PER_PAGE = 25;
+    let cachedSubmissionsTotal = 0;
+    let searchDebounceTimeout = null;
+    let cachedRawReportMarkdown = "";
+    let selectedCsvContent = "";
+
+    function showToast(message, type = "info") {
+      const container = document.getElementById("toastContainer");
+      const el = document.createElement("div");
+      el.className = "toast";
+      el.textContent = message;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = "0";
+        el.style.transition = "opacity 0.2s ease";
+        setTimeout(() => el.remove(), 200);
+      }, 3000);
+    }
+
+    function toggleNotificationPopover() {
+      const p = document.getElementById("notificationPopover");
+      const adm = document.getElementById("adminMenuPopover");
+      adm.classList.remove("open");
+      p.classList.toggle("open");
+    }
+
+    function toggleAdminMenuPopover() {
+      const adm = document.getElementById("adminMenuPopover");
+      const notif = document.getElementById("notificationPopover");
+      notif.classList.remove("open");
+      adm.classList.toggle("open");
+    }
+
+    function openHelpModal() { document.getElementById("helpModal").classList.add("open"); }
+    function closeHelpModal() { document.getElementById("helpModal").classList.remove("open"); }
+    function openCsvImportModal() { document.getElementById("csvImportModal").classList.add("open"); }
+    function closeCsvImportModal() { document.getElementById("csvImportModal").classList.remove("open"); }
+
+    function handleGlobalSearch(e) {
+      const val = e.target.value.trim();
+      const clearBtn = document.getElementById("globalSearchClear");
+      if (clearBtn) clearBtn.style.display = val ? "block" : "none";
+
+      if (e.key === "Enter" || e.keyCode === 13) {
+        switchTab("explorer");
+        const inp = document.getElementById("filterSearch");
+        if (inp) {
+          inp.value = val;
+          fetchSubmissions();
+        }
+      }
+    }
+
+    function clearGlobalSearch() {
+      const inp = document.getElementById("globalOutsetaSearch");
+      inp.value = "";
+      document.getElementById("globalSearchClear").style.display = "none";
+      const fInp = document.getElementById("filterSearch");
+      if (fInp) { fInp.value = ""; fetchSubmissions(); }
+    }
+
+    function switchTab(tabId) {
+      currentTab = tabId;
+      document.querySelectorAll(".nav-tabs .tab-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.tab === tabId);
+      });
+      document.querySelectorAll(".tab-content").forEach(content => {
+        content.classList.toggle("active", content.id === `tab-${tabId}`);
+      });
+
+      if (tabId === "telemetry") {
+        fetchKPIs();
+        fetchDiagnostics("24h");
+        fetchActivityStream();
+      } else if (tabId === "explorer") {
+        fetchSubmissions();
+      } else if (tabId === "accuracy") {
+        fetchAccuracyData();
+      } else if (tabId === "principal") {
+        if (!cachedRawReportMarkdown) generatePrincipalBriefing();
+      } else if (tabId === "ai") {
+        fetchKPIs();
+      }
+    }
+
+    function refreshCurrentTab() {
+      document.getElementById("lastSyncLabel").textContent = "Synced at " + new Date().toLocaleTimeString("en-IN");
+      showToast("✓ Synchronizing live telemetry & metrics...");
+      fetchActivityStream();
+      switchTab(currentTab);
+    }
+
+    function toggleRightColumnTab(tabName) {
+      const btnEng = document.getElementById("btnRightTabEngagement");
+      const btnDiag = document.getElementById("btnRightTabDiagnostics");
+      const cardEng = document.getElementById("rightCardsEngagement");
+      const cardDiag = document.getElementById("rightCardsDiagnostics");
+
+      if (tabName === "engagement") {
+        btnEng.classList.add("active");
+        btnDiag.classList.remove("active");
+        cardEng.style.display = "flex";
+        cardDiag.style.display = "none";
+      } else {
+        btnDiag.classList.add("active");
+        btnEng.classList.remove("active");
+        cardDiag.style.display = "flex";
+        cardEng.style.display = "none";
+      }
+    }
+
+    function filterDoubtsOnly() {
+      switchTab("explorer");
+      const sInp = document.getElementById("filterSearch");
+      sInp.value = "?";
+      fetchSubmissions();
+      showToast("🔍 Filtering submissions with student career doubts");
+    }
+
+    function resetExplorerFilters() {
+      document.getElementById("filterSearch").value = "";
+      document.getElementById("filterStream").value = "all";
+      document.getElementById("filterSatisfaction").value = "all";
+      currentSubmissionsPage = 0;
+      fetchSubmissions();
+    }
+
+    /* ---------------- DYNAMIC ACTIVITY STREAM ---------------- */
+    async function fetchActivityStream() {
+      try {
+        const res = await fetch("/api/activity");
+        if (!res.ok) return;
+        const data = await res.json();
+        renderActivityStream(data.activities || []);
+      } catch (e) {
+        console.error("fetchActivityStream error:", e);
+      }
+    }
+
+    function renderActivityStream(activities) {
+      const list = document.getElementById("activityTimelineList");
+      if (!activities || activities.length === 0) {
+        list.innerHTML = `<div style="padding:12px; color:var(--color-warm-gray); font-size:13px;">No recent student submissions logged yet.</div>`;
+        return;
+      }
+
+      list.innerHTML = activities.map(act => {
+        const streamLabel = (act.stream || act.subject_group || "General").toUpperCase();
+        const topCourse = (act.top1_id || "Course").toUpperCase();
+        const doubtBadge = act.student_question ? `<span class="badge badge-bvm" style="margin-left:6px;">❓ Question</span>` : "";
+        const isBvm = act.match_type === "DIRECT_BVM_MATCH";
+        const matchBadge = `<span class="badge ${isBvm ? 'badge-bvm' : 'badge-nat'}">${isBvm ? 'BVM' : 'NAT'}</span>`;
+
+        return `
+          <div class="activity-item" onclick="openDossier('${act.submission_id}')" title="Click to view full dossier">
+            <div>
+              <span>Student <strong>#${act.submission_id.slice(0, 8)}</strong> matched <strong>${topCourse} (${act.top1_pct || 0}%)</strong> · <em>${streamLabel}</em> · <em>${act.district || 'Kerala'}</em></span>
+              ${doubtBadge}
+            </div>
+            <div>${matchBadge}</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function filterActivityStream(type) {
+      fetch("/api/activity").then(r => r.json()).then(data => {
+        let acts = data.activities || [];
+        if (type === "bvm") acts = acts.filter(a => a.match_type === "DIRECT_BVM_MATCH");
+        if (type === "doubts") acts = acts.filter(a => a.student_question && a.student_question.trim());
+        renderActivityStream(acts);
+      });
+    }
+
+    /* ---------------- TELEMETRY & KPIS ---------------- */
+    async function fetchKPIs() {
+      try {
+        const synth = document.getElementById("globalSyntheticToggle")?.checked ? "1" : "0";
+        const ver = document.getElementById("globalVersionSelect")?.value || "2";
+        const res = await fetch(`/api/kpis?synthetic=${synth}&version=${ver}`);
+        if (!res.ok) throw new Error("Failed to load KPIs");
+        const d = await res.json();
+        renderKPIs(d);
+      } catch (err) {
+        console.error("fetchKPIs error:", err);
+      }
+    }
+
+    function renderKPIs(d) {
+      document.getElementById("kpiTotal").textContent = d.totalSubmissions;
+      document.getElementById("kpiTotalSub").textContent = d.includeSynthetic ? "Including synthetic cohort" : "Real anonymous students";
+
+      document.getElementById("kpiBvmRate").textContent = `${d.bvmMatchRate}%`;
+      document.getElementById("kpiBvmCounts").textContent = `${d.bvmMatches} direct / ${d.nationalMatches} national`;
+
+      document.getElementById("kpiAmbiguityRate").textContent = `${d.ambiguityRate}%`;
+      document.getElementById("kpiAmbiguityCounts").textContent = `${d.ambiguousCount} close-call cases (spread ≤ ${d.ambiguitySpreadThreshold || 5}%)`;
+
+      const elRightMatch = document.getElementById("rightColMatchRate");
+      if (elRightMatch) elRightMatch.textContent = `${d.bvmMatchRate}%`;
+      const elRightAmb = document.getElementById("rightColAmbiguity");
+      if (elRightAmb) elRightAmb.textContent = `${d.ambiguityRate}%`;
+
+      const satVal = d.satisfactionRate !== undefined ? d.satisfactionRate : (d.feelRight?.yesPct || 0);
+      document.getElementById("kpiSatisfaction").textContent = `${satVal}%`;
+      document.getElementById("kpiSatisfactionSub").textContent = `${d.totalFeedbackCount || 0} feedback items logged`;
+
+      document.getElementById("kpiMedianDuration").textContent = `${d.medianDuration || 0}s`;
+      document.getElementById("kpiMobileShare").textContent = `${d.mobileShare}% Mobile Viewports`;
+
+      document.getElementById("kpiAiSpend").textContent = `₹${(d.aiSpendInr || 0).toFixed(2)}`;
+      document.getElementById("kpiAiCalls").textContent = `Cap ₹${(d.maxSpendInr || 650).toFixed(2)} · ${d.aiCallsToday || 0} calls today`;
+
+      // Subject Group Mix
+      const sgEl = document.getElementById("tblSubjectMix");
+      if (sgEl) {
+        if (d.subjectGroupMix && d.subjectGroupMix.length > 0) {
+          sgEl.innerHTML = d.subjectGroupMix.map(item => `
+            <tr>
+              <td><strong>${item.label}</strong></td>
+              <td>${item.suppressed ? '<span class="badge badge-suppressed">&lt; 10</span>' : item.rawCount}</td>
+              <td>
+                ${item.suppressed ? '—' : item.pct + '%'}
+                <div class="meter" style="${item.suppressed ? 'display:none;' : ''}"><div class="meter-fill" style="width:${item.pct}%"></div></div>
+              </td>
+            </tr>
+          `).join("");
+        } else {
+          sgEl.innerHTML = `<tr><td colspan="3" style="text-align:center;">No data available</td></tr>`;
+        }
+      }
+
+      // Demand Gap
+      const dgEl = document.getElementById("tblDemandGap");
+      if (dgEl) {
+        if (d.demandGap && d.demandGap.length > 0) {
+          dgEl.innerHTML = d.demandGap.slice(0, 6).map(item => {
+            const pct = d.totalSubmissions > 0 ? Math.round((item.count / d.totalSubmissions) * 100) : 0;
+            return `
+              <tr>
+                <td><strong>${item.name}</strong> <span class="badge badge-nat" style="font-size:10px;">NOT AT BVM</span></td>
+                <td><strong>${item.count}</strong></td>
+                <td>
+                  ${pct}%
+                  <div class="meter"><div class="meter-fill danger" style="width:${pct}%"></div></div>
+                </td>
+              </tr>
+            `;
+          }).join("");
+        } else {
+          dgEl.innerHTML = `<tr><td colspan="3" style="text-align:center;">No demand gap logged</td></tr>`;
+        }
+      }
+
+      // Districts
+      const distEl = document.getElementById("tblDistricts");
+      if (distEl) {
+        if (d.districts && d.districts.length > 0) {
+          distEl.innerHTML = d.districts.slice(0, 6).map(dist => {
+            const pct = d.totalSubmissions > 0 ? Math.round((dist.rawCount / d.totalSubmissions) * 100) : 0;
+            return `
+              <tr>
+                <td>${dist.name}</td>
+                <td>${dist.suppressed ? '<span class="badge badge-suppressed">&lt; 10</span>' : dist.rawCount}</td>
+                <td>
+                  ${dist.suppressed ? '—' : pct + '%'}
+                  <div class="meter" style="${dist.suppressed ? 'display:none;' : ''}"><div class="meter-fill blue" style="width:${pct}%"></div></div>
+                </td>
+              </tr>
+            `;
+          }).join("");
+        } else {
+          distEl.innerHTML = `<tr><td colspan="3" style="text-align:center;">No district data</td></tr>`;
+        }
+      }
+
+      // Stream Feedback
+      const fbEl = document.getElementById("tblFeedbackStream");
+      if (fbEl) {
+        if (d.feelRight && d.feelRight.stats && d.feelRight.stats.length > 0) {
+          fbEl.innerHTML = d.feelRight.stats.map(st => {
+            if (st.suppressed) {
+              return `
+                <tr>
+                  <td><strong>${st.label}</strong></td>
+                  <td><span class="badge badge-suppressed">&lt; 10</span></td>
+                  <td>—</td><td>—</td><td>—</td><td>—</td>
+                </tr>
+              `;
+            }
+            return `
+              <tr>
+                <td><strong>${st.label}</strong></td>
+                <td><strong>${st.total}</strong></td>
+                <td style="color:var(--success); font-weight:600;">${st.yes} (${st.yesPct}%)</td>
+                <td style="color:var(--warning); font-weight:600;">${st.partly} (${st.partlyPct}%)</td>
+                <td style="color:var(--danger); font-weight:600;">${st.no} (${st.noPct}%)</td>
+                <td>
+                  <strong>${st.yesPct}%</strong>
+                  <div class="meter"><div class="meter-fill success" style="width:${st.yesPct}%"></div></div>
+                </td>
+              </tr>
+            `;
+          }).join("");
+        } else {
+          fbEl.innerHTML = `<tr><td colspan="6" style="text-align:center;">No pilot feedback recorded</td></tr>`;
+        }
+      }
+
+      // AI Telemetry
+      if (d.aiPerf) {
+        const ap = d.aiPerf;
+        document.getElementById("aiKpiDelivered").textContent = `${ap.delivered} / ${ap.attempted}`;
+        document.getElementById("aiKpiSuccessRate").textContent = `Success Rate: ${ap.successRate}%`;
+        document.getElementById("aiKpiLatency").textContent = `${ap.latencyP50}s`;
+        document.getElementById("aiKpiP95").textContent = `p95: ${ap.latencyP95}s`;
+        document.getElementById("aiKpiFallback").textContent = `${ap.fallbackRate}%`;
+        document.getElementById("aiKpiAvgCost").textContent = `₹${(ap.avgCostPerNoteInr || 0).toFixed(2)}`;
+        document.getElementById("aiKpiTokens").textContent = `In ${ap.avgTokensIn || 0} · Out ${ap.avgTokensOut || 0}`;
+
+        const aiLogsEl = document.getElementById("tblAiLogs");
+        if (aiLogsEl && ap.last10Attempts) {
+          aiLogsEl.innerHTML = ap.last10Attempts.map(att => `
+            <tr>
+              <td><code>${att.time}</code></td>
+              <td><span class="badge ${att.status === 'note' || att.status === 'counselor_consult' ? 'badge-yes' : 'badge-no'}">${att.status}</span></td>
+              <td><code>${att.model}</code></td>
+              <td>${att.latency_sec}s</td>
+              <td><code>${att.codes}</code></td>
+              <td>${att.attempts}</td>
+              <td><span class="badge badge-navy">${att.mode}</span></td>
+            </tr>
+          `).join("");
+        }
+      }
+    }
+
+    /* ---------------- TIME-WINDOW DIAGNOSTICS ---------------- */
+    async function fetchDiagnostics(win) {
+      try {
+        const res = await fetch(`/api/diagnostics?window=${win}`);
+        if (!res.ok) return;
+        const data = await res.json();
+        
+        document.getElementById("diagTotalTested").textContent = data.totalTested;
+        document.getElementById("diagUxScore").textContent = `${data.uxScore}%`;
+        document.getElementById("diagSatisfactionRate").textContent = `${data.feedbackSummary?.satisfactionIndex || 100}%`;
+        document.getElementById("diagErrorsCount").textContent = data.errorsCount;
+
+        const badge = document.getElementById("diagStatusBadge");
+        if (badge) {
+          badge.textContent = `● ${data.liveStatus}`;
+          badge.className = `diag-badge ${data.liveStatus === "HEALTHY" ? "healthy" : "warning"}`;
+        }
+      } catch (e) {
+        console.error("fetchDiagnostics error:", e);
+      }
+    }
+
+    function changeDiagWindow(win) {
+      document.querySelectorAll(".diag-pill").forEach(p => p.classList.toggle("active", p.dataset.win === win));
+      const rightSel = document.getElementById("rightColWindowSelect");
+      if (rightSel) rightSel.value = win;
+      fetchDiagnostics(win);
+    }
+
+    /* ---------------- STUDENT JOURNEY EXPLORER ---------------- */
+    function debounceFetchSubmissions() {
+      if (searchDebounceTimeout) clearTimeout(searchDebounceTimeout);
+      searchDebounceTimeout = setTimeout(() => {
+        currentSubmissionsPage = 0;
+        fetchSubmissions();
+      }, 250);
+    }
+
+    async function fetchSubmissions() {
+      try {
+        const synth = document.getElementById("globalSyntheticToggle")?.checked ? "1" : "0";
+        const stream = document.getElementById("filterStream")?.value || "all";
+        const satisfaction = document.getElementById("filterSatisfaction")?.value || "all";
+        const search = encodeURIComponent(document.getElementById("filterSearch")?.value || "");
+        const offset = currentSubmissionsPage * SUBMISSIONS_PER_PAGE;
+
+        const res = await fetch(`/api/submissions?synthetic=${synth}&stream=${stream}&satisfaction=${satisfaction}&search=${search}&limit=${SUBMISSIONS_PER_PAGE}&offset=${offset}`);
+        if (!res.ok) throw new Error("Submissions query failed");
+        const data = await res.json();
+
+        cachedSubmissionsTotal = data.total;
+        renderSubmissionsTable(data.submissions, data.total);
+      } catch (err) {
+        console.error("fetchSubmissions error:", err);
+      }
+    }
+
+    function renderSubmissionsTable(rows, total) {
+      const tbody = document.getElementById("tblSubmissionsBody");
+      document.getElementById("explorerResultCount").textContent = `Showing ${rows.length} of ${total} submissions`;
+      
+      const totalPages = Math.ceil(total / SUBMISSIONS_PER_PAGE) || 1;
+      document.getElementById("paginationInfo").textContent = `Page ${currentSubmissionsPage + 1} of ${totalPages} (${total} total)`;
+      document.getElementById("btnPrevPage").disabled = currentSubmissionsPage === 0;
+      document.getElementById("btnNextPage").disabled = (currentSubmissionsPage + 1) >= totalPages;
+
+      if (!rows || rows.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="6" style="text-align:center; padding: 2.5rem; color:var(--color-warm-gray);">No student journeys found matching current filters.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = rows.map(r => {
+        const timeStr = r.submitted_at ? new Date(r.submitted_at).toLocaleString("en-IN", { month:"short", day:"numeric", hour:"2-digit", minute:"2-digit" }) : "—";
+        const sat = (r.feedback_satisfaction || r.feel_right || "").toLowerCase();
+        let satBadge = `<span class="badge badge-navy">Not rated</span>`;
+        if (sat === "yes" || sat === "satisfied") satBadge = `<span class="badge badge-yes">● Spot on</span>`;
+        else if (sat === "partly") satBadge = `<span class="badge badge-partly">● Mixed</span>`;
+        else if (sat === "no" || sat === "unaligned") satBadge = `<span class="badge badge-no">● Mismatched</span>`;
+
+        const doubtPreview = r.student_question
+          ? `<div style="max-width:280px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:var(--color-ink-black); font-weight:500;">❓ "${escapeHtml(r.student_question)}"</div>`
+          : `<span style="color:var(--color-ash-gray); font-size:12px;">— None typed —</span>`;
+
+        return `
+          <tr class="row-clickable" onclick="openDossier('${r.submission_id}')">
+            <td><code style="font-size:12px;">${timeStr}</code></td>
+            <td><span class="badge badge-navy">${(r.stream || r.subject_group || "").toUpperCase()}</span></td>
+            <td>
+              <strong>${(r.top1_id || "").toUpperCase()}</strong> (${r.top1_pct}%)
+              <span class="badge ${r.match_type === 'DIRECT_BVM_MATCH' ? 'badge-bvm' : 'badge-nat'}" style="font-size:10px; margin-left:4px;">
+                ${r.match_type === 'DIRECT_BVM_MATCH' ? 'BVM' : 'NAT'}
+              </span>
+            </td>
+            <td>${satBadge}</td>
+            <td>${doubtPreview}</td>
+            <td>
+              <button class="btn btn-ghost btn-sm" onclick="event.stopPropagation(); openDossier('${r.submission_id}')">Inspect 🔬</button>
+            </td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function prevSubmissionsPage() {
+      if (currentSubmissionsPage > 0) {
+        currentSubmissionsPage--;
+        fetchSubmissions();
+      }
+    }
+
+    function nextSubmissionsPage() {
+      if ((currentSubmissionsPage + 1) * SUBMISSIONS_PER_PAGE < cachedSubmissionsTotal) {
+        currentSubmissionsPage++;
+        fetchSubmissions();
+      }
+    }
+
+    /* ---------------- STUDENT DOSSIER DRAWER ---------------- */
+    async function openDossier(subId) {
+      const overlay = document.getElementById("dossierOverlay");
+      const content = document.getElementById("dossierContent");
+      overlay.classList.add("open");
+      content.innerHTML = `<div style="text-align:center; padding:3rem;"><span class="badge badge-navy">Loading comprehensive student journey...</span></div>`;
+
+      try {
+        const res = await fetch(`/api/submission/${subId}`);
+        if (!res.ok) throw new Error("Could not load submission dossier");
+        const data = await res.json();
+        renderDossier(data);
+      } catch (e) {
+        content.innerHTML = `<div style="color:var(--danger); padding:2rem;">Failed to load dossier: ${e.message}</div>`;
+      }
+    }
+
+    function closeDossier() {
+      document.getElementById("dossierOverlay").classList.remove("open");
+    }
+
+    function closeDossierOnBackdrop(e) {
+      if (e.target.id === "dossierOverlay") closeDossier();
+    }
+
+    function renderDossier(d) {
+      const s = d.submission;
+      const content = document.getElementById("dossierContent");
+      document.getElementById("dossierStreamBadge").textContent = (s.stream || s.subject_group || "").toUpperCase();
+
+      let activitiesObj = {};
+      try {
+        activitiesObj = typeof s.activities === "string" ? JSON.parse(s.activities) : (s.activities || {});
+      } catch(e) {}
+
+      const activityScaleLabels = ["Not for me", "Maybe", "Like it", "Love it"];
+      const actRows = Object.entries(activitiesObj).map(([actKey, rating]) => {
+        const numRating = parseInt(rating, 10) || 0;
+        const pct = Math.round((numRating / 3) * 100);
+        return `
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px; font-size:13px;">
+            <span style="flex:1;"><code>${actKey}</code>: <strong>${activityScaleLabels[numRating] || numRating}</strong></span>
+            <div class="meter" style="width:100px; margin:0 12px;"><div class="meter-fill" style="width:${pct}%;"></div></div>
+            <span style="font-size:12px; color:var(--color-warm-gray);">${numRating}/3</span>
+          </div>
+        `;
+      }).join("") || `<p style="color:var(--color-warm-gray); font-size:13px;">No activity ratings recorded for this session.</p>`;
+
+      content.innerHTML = `
+        <div class="dossier-section">
+          <div class="dossier-sec-title">📌 Session &amp; Device Telemetry</div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; font-size:13px;">
+            <div><strong>ID:</strong> <code style="font-size:11.5px;">${s.submission_id}</code></div>
+            <div><strong>Time:</strong> ${new Date(s.submitted_at).toLocaleString("en-IN")}</div>
+            <div><strong>Device:</strong> ${s.device || 'desktop'} (${s.duration_sec || '—'}s)</div>
+            <div><strong>District:</strong> ${s.district || 'Anonymous'}</div>
+          </div>
+        </div>
+
+        <div class="dossier-section">
+          <div class="dossier-sec-title">🏆 Top Degree Recommendations</div>
+          <div style="display:grid; gap:8px;">
+            <div style="background:#FAF9F8; border:1px solid var(--color-stone-border); padding:10px 12px; border-radius:6px;">
+              <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
+                <strong>#1 Recommended: ${(s.top1_id || "").toUpperCase()}</strong>
+                <span style="font-weight:600; color:var(--color-cyan-edge);">${s.top1_pct}% Match</span>
+              </div>
+              <div class="meter"><div class="meter-fill" style="width:${s.top1_pct}%;"></div></div>
+            </div>
+            <div style="display:flex; justify-content:space-between; font-size:13px; padding:6px 10px; background:#FAF9F8; border-radius:6px;">
+              <span>#2: <strong>${s.top2_id ? s.top2_id.toUpperCase() : '—'}</strong> (${s.top2_pct || 0}%)</span>
+              <span>#3: <strong>${s.top3_id ? s.top3_id.toUpperCase() : '—'}</strong> (${s.top3_pct || 0}%)</span>
+              <span>Spread: <strong>${s.spread}%</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dossier-section">
+          <div class="dossier-sec-title">💬 Student Typed Doubts &amp; AI Guidance</div>
+          ${s.student_question ? `
+            <div style="margin-bottom:10px;">
+              <div style="font-size:11.5px; text-transform:uppercase; color:var(--color-warm-gray); font-weight:600; margin-bottom:4px;">Student Asked:</div>
+              <div class="student-bubble">"${escapeHtml(s.student_question)}"</div>
+            </div>
+          ` : `<p style="font-size:13px; color:var(--color-warm-gray); margin-bottom:8px;">No doubts or questions typed during this session.</p>`}
+
+          ${s.counselor_answer ? `
+            <div>
+              <div style="font-size:11.5px; text-transform:uppercase; color:var(--color-cyan-edge); font-weight:600; margin-bottom:4px;">AI Counselor Guidance Delivered:</div>
+              <div class="counselor-bubble">${escapeHtml(s.counselor_answer)}</div>
+            </div>
+          ` : ``}
+        </div>
+
+        <div class="dossier-section">
+          <div class="dossier-sec-title">📝 Activity Enjoyment Ratings (0–3 Scale)</div>
+          ${actRows}
+        </div>
+
+        <div class="dossier-section">
+          <div class="dossier-sec-title">📋 Counselor Notes &amp; Follow-up Triage</div>
+          <textarea id="txtCounselorNotes" class="ctrl-input" style="width:100%; height:80px; padding:8px; border-radius:6px; resize:vertical; font-size:13px;" placeholder="Document counselor observations, admissions remediation, or student follow-up notes...">${escapeHtml(s.counselor_notes || '')}</textarea>
+          <div style="display:flex; justify-content:flex-end; margin-top:8px;">
+            <button class="btn btn-navy btn-sm" onclick="saveCounselorNotes('${s.submission_id}')">Save Notes</button>
+          </div>
+        </div>
+
+        <div class="dossier-section">
+          <div class="dossier-sec-title">📊 Complete 28-Degree Algorithm Match Leaderboard</div>
+          <div class="data-table-wrap" style="max-height:220px; overflow-y:auto;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Course</th>
+                  <th>BVM Offered</th>
+                  <th>Match %</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${(d.rankings || []).map(rk => `
+                  <tr>
+                    <td><strong>${escapeHtml(rk.name)}</strong></td>
+                    <td><span class="badge ${rk.isBvm ? 'badge-bvm' : 'badge-nat'}">${rk.isBvm ? 'YES' : 'NO'}</span></td>
+                    <td><strong>${rk.pct}%</strong></td>
+                  </tr>
+                `).join("")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `;
+    }
+
+    async function saveCounselorNotes(subId) {
+      const txt = document.getElementById("txtCounselorNotes").value;
+      try {
+        const res = await fetch(`/api/submission/${subId}/note`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ note: txt })
+        });
+        const d = await res.json();
+        if (d.ok) {
+          showToast("✓ Counselor notes saved successfully to SQLite");
+        } else {
+          showToast("Failed to save notes: " + d.error);
+        }
+      } catch (e) {
+        showToast("Error saving notes: " + e.message);
+      }
+    }
+
+    /* ---------------- ACCURACY LAB ---------------- */
+    async function fetchAccuracyData() {
+      try {
+        const synth = document.getElementById("globalSyntheticToggle")?.checked ? "1" : "0";
+        const res = await fetch(`/api/submissions?synthetic=${synth}&limit=100`);
+        if (!res.ok) return;
+        const data = await res.json();
+        
+        const wishedMap = {};
+        const unalignedMap = {};
+
+        (data.submissions || []).forEach(s => {
+          if (s.feedback_wished_course && s.feedback_wished_course.trim()) {
+            const wc = s.feedback_wished_course.trim().toLowerCase();
+            if (!wishedMap[wc]) wishedMap[wc] = { count: 0, streams: new Set() };
+            wishedMap[wc].count++;
+            wishedMap[wc].streams.add(s.stream || s.subject_group);
+          }
+          if (s.feedback_unaligned_interest && s.feedback_unaligned_interest.trim()) {
+            const ui = s.feedback_unaligned_interest.trim();
+            unalignedMap[ui] = (unalignedMap[ui] || 0) + 1;
+          }
+        });
+
+        const wishedEl = document.getElementById("tblWishedCourses");
+        const wishedSorted = Object.entries(wishedMap).sort((a,b) => b[1].count - a[1].count);
+        if (wishedSorted.length > 0) {
+          wishedEl.innerHTML = wishedSorted.slice(0, 8).map(([name, obj]) => `
+            <tr>
+              <td><strong>${escapeHtml(name.toUpperCase())}</strong></td>
+              <td><strong>${obj.count}</strong> students</td>
+              <td><span class="badge badge-navy">${Array.from(obj.streams).join(", ")}</span></td>
+            </tr>
+          `).join("");
+        } else {
+          wishedEl.innerHTML = `<tr><td colspan="3" style="text-align:center;">No wished courses logged yet.</td></tr>`;
+        }
+
+        const unalignedEl = document.getElementById("tblUnalignedInterests");
+        const unalignedSorted = Object.entries(unalignedMap).sort((a,b) => b[1] - a[1]);
+        if (unalignedSorted.length > 0) {
+          unalignedEl.innerHTML = unalignedSorted.slice(0, 8).map(([name, count]) => `
+            <tr>
+              <td><strong>${escapeHtml(name)}</strong></td>
+              <td><strong>${count}</strong> students</td>
+              <td><span style="font-size:12px; color:var(--color-warm-gray);">Calibrate tie-breakers for this interest cluster</span></td>
+            </tr>
+          `).join("");
+        } else {
+          unalignedEl.innerHTML = `<tr><td colspan="3" style="text-align:center;">No interest mismatches logged yet.</td></tr>`;
+        }
+      } catch (e) {
+        console.error("fetchAccuracyData error:", e);
+      }
+    }
+
+    /* ---------------- PRINCIPAL'S BRIEFING ---------------- */
+    async function generatePrincipalBriefing() {
+      const box = document.getElementById("principalReportContainer");
+      box.innerHTML = `<div style="text-align:center; padding:3rem;"><span class="badge badge-navy">Generating confidential BVM leadership briefing...</span></div>`;
+
+      try {
+        const synth = document.getElementById("globalSyntheticToggle")?.checked ? "1" : "0";
+        const res = await fetch(`/api/principal-report?synthetic=${synth}`);
+        if (!res.ok) throw new Error("Could not synthesize briefing");
+        const data = await res.json();
+        const mdText = (data.report && data.report.markdown) ? data.report.markdown : data.report;
+        cachedRawReportMarkdown = mdText;
+        renderPrincipalBriefing(mdText);
+        showToast("✓ Leadership briefing generated successfully");
+      } catch (e) {
+        box.innerHTML = `<div style="color:var(--danger); padding:2rem;">Failed to generate briefing: ${e.message}</div>`;
+      }
+    }
+
+    function renderPrincipalBriefing(md) {
+      const box = document.getElementById("principalReportContainer");
+      let html = escapeHtml(md)
+        .replace(/^# (.*$)/gim, '<h1 style="font-family:var(--font-roobert); font-size:24px; font-weight:500; margin-bottom:12px;">$1</h1>')
+        .replace(/^## (.*$)/gim, '<h2 style="font-family:var(--font-roobert); font-size:18px; font-weight:500; margin:20px 0 8px;">$1</h2>')
+        .replace(/^### (.*$)/gim, '<h3 style="font-family:var(--font-roobert); font-size:15px; font-weight:600; margin:16px 0 6px;">$1</h3>')
+        .replace(/^\> (.*$)/gim, '<blockquote style="border-left:3px solid var(--color-soot); padding-left:12px; margin:10px 0; color:var(--color-ink-black); font-weight:500;">$1</blockquote>')
+        .replace(/\*\*(.*?)\*\*/gim, '<strong>$1</strong>')
+        .replace(/\*(.*?)\*/gim, '<em>$1</em>')
+        .replace(/`([^`]+)`/gim, '<code>$1</code>')
+        .replace(/\n\n/gim, '<br><br>');
+
+      box.innerHTML = `
+        <div class="report-paper">
+          <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--color-stone-border); padding-bottom:16px; margin-bottom:24px;">
+            <div style="display:flex; align-items:center; gap:12px;">
+              <img src="/assets/brand/bvm-logo.png" style="height:44px;" alt="BVM College">
+              <div>
+                <div style="font-family:var(--font-roobert); font-size:16px; font-weight:500;">BVM Holy Cross College</div>
+                <div style="font-size:12px; color:var(--color-warm-gray);">Cherpunkal, Kottayam, Kerala</div>
+              </div>
+            </div>
+            <div style="text-align:right;">
+              <span class="badge badge-navy">CONFIDENTIAL BRIEFING</span>
+              <div style="font-size:11.5px; color:var(--color-ash-gray); margin-top:4px;">Rule W14 Compliant · Zero PII Stored</div>
+            </div>
+          </div>
+          <div>${html}</div>
+        </div>
+      `;
+    }
+
+    function copyPrincipalReportMarkdown() {
+      if (!cachedRawReportMarkdown) {
+        showToast("Please generate the briefing first.");
+        return;
+      }
+      navigator.clipboard.writeText(cachedRawReportMarkdown).then(() => {
+        showToast("✓ Briefing copied to clipboard as Markdown");
+      });
+    }
+
+    /* ---------------- DATA MANAGEMENT OPERATIONS ---------------- */
+    async function seedDemoRecords() {
+      toggleAdminMenuPopover();
+      showToast("⚡ Generating 300 synthetic demo records...");
+      try {
+        const res = await fetch("/api/admin/seed", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ count: 300 })
+        });
+        const data = await res.json();
+        if (data.ok) {
+          showToast(`✓ Seeding complete: ${data.count} demo records added`);
+          document.getElementById("globalSyntheticToggle").checked = true;
+          refreshCurrentTab();
+        } else {
+          showToast("Seeding failed: " + data.error);
+        }
+      } catch (e) {
+        showToast("Seeding error: " + e.message);
+      }
+    }
+
+    async function wipeSyntheticData() {
+      toggleAdminMenuPopover();
+      if (!confirm("Are you sure you want to wipe all synthetic and imported demo records? Real student submissions will be preserved.")) return;
+      showToast("🧹 Wiping synthetic records...");
+      try {
+        const res = await fetch("/api/admin/wipe-synthetic", { method: "POST" });
+        const data = await res.json();
+        if (data.ok) {
+          showToast(`✓ Wiped ${data.deletedResponses} synthetic responses`);
+          refreshCurrentTab();
+        } else {
+          showToast("Wipe failed: " + data.error);
+        }
+      } catch (e) {
+        showToast("Wipe error: " + e.message);
+      }
+    }
+
+    function handleCsvFileSelected(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      document.getElementById("csvFileLabel").textContent = `Selected: ${file.name} (${Math.round(file.size / 1024)} KB)`;
+      const reader = new FileReader();
+      reader.onload = function(evt) {
+        selectedCsvContent = evt.target.result;
+        document.getElementById("btnSubmitCsvImport").disabled = false;
+      };
+      reader.readAsText(file);
+    }
+
+    async function submitCsvImport() {
+      if (!selectedCsvContent) return;
+      showToast("Uploading and ingesting CSV records...");
+      try {
+        const res = await fetch("/api/admin/import-csv", {
+          method: "POST",
+          headers: { "Content-Type": "text/csv" },
+          body: selectedCsvContent
+        });
+        const data = await res.json();
+        if (data.ok) {
+          showToast(`✓ Successfully imported ${data.imported} records`);
+          closeCsvImportModal();
+          refreshCurrentTab();
+        } else {
+          showToast("CSV import error: " + data.error);
+        }
+      } catch (e) {
+        showToast("Upload error: " + e.message);
+      }
+    }
+
+    function escapeHtml(str) {
+      if (!str) return "";
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    // Drag and drop for CSV Dropzone
+    const dz = document.getElementById("csvDropzone");
+    if (dz) {
+      dz.addEventListener("dragover", e => { e.preventDefault(); dz.classList.add("dragover"); });
+      dz.addEventListener("dragleave", () => dz.classList.remove("dragover"));
+      dz.addEventListener("drop", e => {
+        e.preventDefault();
+        dz.classList.remove("dragover");
+        if (e.dataTransfer.files.length) {
+          handleCsvFileSelected({ target: { files: e.dataTransfer.files } });
+        }
+      });
+    }
+
+    // Initialize on load
+    fetchKPIs();
+    fetchDiagnostics("24h");
+    fetchActivityStream();
+  </script>
+</body>
+</html>

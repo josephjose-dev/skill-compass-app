@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT_OWNER_REVIEW",
+  "preparedOn": "2026-11-01",
+  "cycle": "2026-27 planning; 2027-28 rules not confirmed",
+  "eligibilityBasis": "New courses research findings (HANDOFF-41 fix round 1); official prospectuses and notifications from ICAI, MGU, Kerala University, Calicut University, CEE Kerala, KAU, KUHS, LBS Centre, and NCTE/NTA.",
+  "fitBasis": "Author proposals based on disciplinary core content, course work profile, and subject relevance across the 9 subject combinations.",
+  "groups": [
+    {
+      "id": "bio_math",
+      "label": "Biology with Maths (PCMB)",
+      "subjects": [
+        "physics",
+        "chemistry",
+        "biology",
+        "maths"
+      ],
+      "yes": [
+        {
+          "courseId": "agri",
+          "reason": "Biology and chemistry underpin agronomy, soil science, and plant genetics.",
+          "source": "https://www.cee.kerala.gov.in/keam2026/pdf/Prospectus.pdf",
+          "fetchedOn": "2026-11-01",
+          "notes": "Direct alignment under CEE Kerala Clause 6.2.1(v) and KAU core curriculum."
+        },
+        {
+          "courseId": "mlt",
+          "reason": "Biology and chemistry directly underpin clinical laboratory assays, pathology, and biochemistry.",
+          "source": "https://lbscentre.in/nursingparam2026/downloads/tutorial.pdf",
+          "fetchedOn": "2026-11-01",
+          "notes": "Direct alignment under G.O.(Ms)165/2026/H&FWD Clause 6.2.1 B (B.MLS curriculum)."
+        },
+        {
+          "courseId": "radiology",
+          "reason": "Physics and biology connect directly to medical imaging instrumentation, radiation physics, and human anatomy.",
+          "source": "https://lbscentre.in/nursingparam2026/downloads/tutorial.pdf",
+          "fetchedOn": "2026-11-01",
+          "notes": "Direct alignment under G.O.(Ms)165/2026/H&FWD Clause 6.2.1 B (B.MRIT curriculum)."
+        }
+      ],
+      "partly": [
+        {
+          "courseId": "itep",
+          "reason": "Science disciplinary foundation (Physics/Chemistry/Biology/Maths) matches B.Sc. B.Ed., with teacher education pedagogy as a professional addition.",
+          "source": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/202603101597501371.pdf",
+          "fetchedOn": "2026-11-01",
+          "notes": "Research judgement. The NCET Eligibility PDF sets 10+2 with minimum 50% aggregate and does not map streams to B.Sc., B.A. or B.Com. tracks."
+        },
+        {
+          "courseId": "ca",
+          "reason": "Mathematics supports quantitative analysis, but accounting and mercantile law add completely new domains.",
+          "source": "https://www.icai.org/post/new-scheme-of-education-and-training",
+          "fetchedOn": "2026-11-01",
+          "notes": "Open eligibility under ICAI rules; crossover from science stream."
+        },
+        {
+          "courseId": "baecon",
+          "reason": "Mathematics connects to quantitative econometrics, but macroeconomic policy adds social science study.",
+          "source": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf",
+          "fetchedOn": "2026-11-01",
+          "notes": "Open eligibility under university rules; crossover from science."
+        }
+      ]
+    },
+    {
+      "id": "cs_math",
+      "label": "Computer Science with Maths",
+      "subjects": [
+        "physics",
+        "chemistry",
+        "maths",
+        "computer_science"
+      ],
+      "yes": [],
+      "partly": [
+        {
+          "courseId": "ca",
+          "reason": "Mathematics supports analytical reasoning and finance, with corporate law and accounting introduced as new domains.",
+          "source": "https://www.icai.org/post/new-scheme-of-education-and-training",
+          "fetchedOn": "2026-11-01",
+          "notes": "Open eligibility under ICAI rules; crossover route."
+        },
+        {
+          "courseId": "baecon",
+          "reason": "Mathematics supports mathematical economics and statistics, while economic theory adds social science study.",
+          "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+          "fetchedOn": "2026-11-01",
+          "notes": "Open eligibility under university rules; strong mathematical crossover."
+        },
+        {
+          "courseId": "itep",
+          "reason": "Mathematics and science subjects give a disciplinary grounding for a teaching degree, with teacher education pedagogy as a professional addition (research judgement; no official stream mapping).",
+          "source": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/202603101597501371.pdf",
+          "fetchedOn": "2026-11-01",
+          "notes": "Research judgement. The NCET Eligibility PDF sets 10+2 with minimum 50% aggregate and does not map streams to B.Sc., B.A. or B.Com. tracks."
+        }
+      ]
+    },
+    {
+      "id": "bio",
+      "label": "Biology without Maths (PCB)",
+      "subjects": [
+        "physics",
+        "chemistry",
+        "biology"
+      ],
+      "yes": [
+        {
+          "courseId": "agri",
+          "reason": "Biology and chemistry directly support crop science, botany, and agricultural pathology.",
+          "source": "https://www.cee.kerala.gov.in/keam2026/pdf/Prospectus.pdf",
+          "fetchedOn": "2026-11-01",
+          "notes": "Direct alignment under CEE Kerala Clause 6.2.1(v) for B.Sc (Hons) Agriculture."
+        },
+        {
+          "courseId": "mlt",
+          "reason": "Biology and chemistry underpin clinical diagnostic testing, microbiology, and haematology.",
+          "source": "https://lbscentre.in/nursingparam2026/downloads/tutorial.pdf",
+          "fetchedOn": "2026-11-01",
+          "notes": "Direct alignment under G.O.(Ms)165/2026/H&FWD Clause 6.2.1 B (B.MLS)."
+        },
+        {
+          "courseId": "radiology",
+          "reason": "Physics and biology support radiological imaging and human anatomical diagnosis.",
+          "source": "https://lbscentre.in/nursingparam2026/downloads/tutorial.pdf",
+          "fetchedOn": "2026-11-01",
+          "notes": "Direct alignment under G.O.(Ms)165/2026/H&FWD Clause 6.2.1 B (B.MRIT)."
+        }
+      ],
+      "partly": [
+        {
+          "courseId": "itep",
+          "reason": "Biological and chemical sciences support B.Sc. B.Ed. disciplinary major, with teacher education pedagogy introducing professional training.",
+          "source": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/202603101597501371.pdf",
+          "fetchedOn": "2026-11-01",
+          "notes": "Research judgement. The NCET Eligibility PDF sets 10+2 with minimum 50% aggregate and does not map streams to B.Sc., B.A. or B.Com. tracks."
+        },
+        {
+          "courseId": "baecon",
+          "reason": "Eligible under university open-stream rules, but introduces completely new economic and social frameworks.",
+          "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+          "fetchedOn": "2026-11-01",
+          "notes": "Open eligibility under university rules; complete domain transition."
+        }
+      ]
+    },
+    {
+      "id": "commerce_maths",
+      "label": "Commerce with Maths",
+      "subjects": [
+        "accountancy",
+        "business_studies",
+        "economics",
+        "maths"
+      ],
+      "yes": [
+        {
+          "courseId": "ca",
+          "reason": "Accountancy, business studies, economics, and mathematics provide the ideal foundation for ICAI Foundation and Intermediate.",
+          "source": "https://www.icai.org/post/new-scheme-of-education-and-training",
+          "fetchedOn": "2026-11-01",
+          "notes": "Direct alignment with chartered accountancy curriculum under ICAI New Scheme."
+        },
+        {
+          "courseId": "baecon",
+          "reason": "Economics and mathematics directly underpin economic theory, mathematical economics, and quantitative policy.",
+          "source": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf",
+          "fetchedOn": "2026-11-01",
+          "notes": "Direct alignment with economics honours curriculum."
+        }
+      ],
+      "partly": [
+        {
+          "courseId": "itep",
+          "reason": "Commerce and mathematics support B.Com. B.Ed. disciplinary major, with teacher education pedagogy as a professional addition.",
+          "source": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/202603101597501371.pdf",
+          "fetchedOn": "2026-11-01",
+          "notes": "Research judgement. The NCET Eligibility PDF sets 10+2 with minimum 50% aggregate and does not map streams to B.Sc., B.A. or B.Com. tracks."
+        }
+      ]
+    },
+    {
+      "id": "commerce_ca",
+      "label": "Commerce with Computer Applications",
+      "subjects": [
+        "accountancy",
+        "business_studies",
+        "economics",
+        "computer_applications"
+      ],
+      "yes": [
+        {
+          "courseId": "ca",
+          "reason": "Accountancy, business studies, and economics provide core subject grounding for ICAI curricula.",
+          "source": "https://www.icai.org/post/new-scheme-of-education-and-training",
+          "fetchedOn": "2026-11-01",
+          "notes": "Direct alignment with chartered accountancy curriculum under ICAI New Scheme."
+        },
+        {
+          "courseId": "baecon",
+          "reason": "Economics connects directly to micro/macroeconomics and public finance, with new quantitative methods.",
+          "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+          "fetchedOn": "2026-11-01",
+          "notes": "Direct alignment with economics study."
+        }
+      ],
+      "partly": [
+        {
+          "courseId": "itep",
+          "reason": "Commerce subjects support B.Com. B.Ed. disciplinary major, with teacher education pedagogy as a professional addition.",
+          "source": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/202603101597501371.pdf",
+          "fetchedOn": "2026-11-01",
+          "notes": "Research judgement. The NCET Eligibility PDF sets 10+2 with minimum 50% aggregate and does not map streams to B.Sc., B.A. or B.Com. tracks."
+        }
+      ]
+    },
+    {
+      "id": "humanities",
+      "label": "Humanities",
+      "subjects": [
+        "history",
+        "political_science",
+        "economics",
+        "sociology",
+        "psychology"
+      ],
+      "yes": [
+        {
+          "courseId": "baecon",
+          "reason": "Economics, political science, and social sciences provide strong contextual grounding for economic policy and development.",
+          "source": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf",
+          "fetchedOn": "2026-11-01",
+          "notes": "Direct alignment with BA Economics."
+        }
+      ],
+      "partly": [
+        {
+          "courseId": "itep",
+          "reason": "Humanities subjects (history, politics, sociology) provide the disciplinary major foundation for B.A. B.Ed., with teacher education pedagogy as a professional addition.",
+          "source": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/202603101597501371.pdf",
+          "fetchedOn": "2026-11-01",
+          "notes": "Research judgement. The NCET Eligibility PDF sets 10+2 with minimum 50% aggregate and does not map streams to B.Sc., B.A. or B.Com. tracks."
+        },
+        {
+          "courseId": "ca",
+          "reason": "Economics provides conceptual context, but accounting, financial management, and taxation are new disciplines.",
+          "source": "https://www.icai.org/post/new-scheme-of-education-and-training",
+          "fetchedOn": "2026-11-01",
+          "notes": "Open eligibility under ICAI rules; crossover path."
+        }
+      ]
+    },
+    {
+      "id": "pc_cs",
+      "label": "Physics + Chemistry + CS (no Maths/Biology)",
+      "subjects": [
+        "physics",
+        "chemistry",
+        "computer_science"
+      ],
+      "yes": [],
+      "partly": [
+        {
+          "courseId": "itep",
+          "reason": "Science subjects; the NCET Eligibility PDF names no stream restriction, so this is a research judgement.",
+          "source": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/202603101597501371.pdf",
+          "fetchedOn": "2026-11-01",
+          "notes": "Research judgement. The NCET Eligibility PDF sets 10+2 with minimum 50% aggregate and does not map streams to B.Sc., B.A. or B.Com. tracks."
+        },
+        {
+          "courseId": "ca",
+          "reason": "Analytical science background provides problem-solving skills, with commercial subjects entirely new.",
+          "source": "https://www.icai.org/post/new-scheme-of-education-and-training",
+          "fetchedOn": "2026-11-01",
+          "notes": "Open eligibility under ICAI rules; crossover."
+        },
+        {
+          "courseId": "baecon",
+          "reason": "Eligible under general university rules, but introduces social science and economic theory as new fields.",
+          "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+          "fetchedOn": "2026-11-01",
+          "notes": "Open eligibility under university rules; crossover."
+        }
+      ]
+    },
+    {
+      "id": "commerce_plain",
+      "label": "Plain Commerce (no Maths)",
+      "subjects": [
+        "accountancy",
+        "business_studies",
+        "economics"
+      ],
+      "yes": [
+        {
+          "courseId": "ca",
+          "reason": "Accountancy, business studies, and economics align directly with ICAI core syllabus and financial reporting.",
+          "source": "https://www.icai.org/post/new-scheme-of-education-and-training",
+          "fetchedOn": "2026-11-01",
+          "notes": "Direct alignment with chartered accountancy curriculum under ICAI New Scheme."
+        },
+        {
+          "courseId": "baecon",
+          "reason": "Economics and business studies connect directly to economic theory and market dynamics.",
+          "source": "https://cap.mgu.ac.in/collegeinfo/eligibility.jsp",
+          "fetchedOn": "2026-11-01",
+          "notes": "Direct alignment with economics study."
+        }
+      ],
+      "partly": [
+        {
+          "courseId": "itep",
+          "reason": "Commerce subjects support B.Com. B.Ed. disciplinary major, with teacher education pedagogy as a professional addition.",
+          "source": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/202603101597501371.pdf",
+          "fetchedOn": "2026-11-01",
+          "notes": "Research judgement. The NCET Eligibility PDF sets 10+2 with minimum 50% aggregate and does not map streams to B.Sc., B.A. or B.Com. tracks."
+        }
+      ]
+    },
+    {
+      "id": "humanities_maths",
+      "label": "Humanities with Maths",
+      "subjects": [
+        "history",
+        "political_science",
+        "economics",
+        "sociology",
+        "psychology",
+        "maths"
+      ],
+      "yes": [
+        {
+          "courseId": "baecon",
+          "reason": "Economics and mathematics provide the exact combination for advanced theoretical, quantitative, and econometric study.",
+          "source": "https://admissions.keralauniversity.ac.in/fyugp2026/pdfs/FYUGP_Prospectus_2026.pdf",
+          "fetchedOn": "2026-11-01",
+          "notes": "Direct alignment with economics honours curriculum."
+        }
+      ],
+      "partly": [
+        {
+          "courseId": "itep",
+          "reason": "Social science subjects and mathematics provide the disciplinary major foundation for B.A. B.Ed., with teacher education pedagogy as a professional addition.",
+          "source": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/202603101597501371.pdf",
+          "fetchedOn": "2026-11-01",
+          "notes": "Research judgement. The NCET Eligibility PDF sets 10+2 with minimum 50% aggregate and does not map streams to B.Sc., B.A. or B.Com. tracks."
+        },
+        {
+          "courseId": "ca",
+          "reason": "Mathematics and economics support financial analytics and law, with financial accounting new.",
+          "source": "https://www.icai.org/post/new-scheme-of-education-and-training",
+          "fetchedOn": "2026-11-01",
+          "notes": "Open eligibility under ICAI rules; crossover route."
+        }
+      ]
+    }
+  ]
+}
